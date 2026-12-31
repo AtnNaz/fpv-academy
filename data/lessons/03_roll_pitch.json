@@ -1,0 +1,117 @@
+{
+  "id": "roll_pitch",
+  "order": 3,
+  "map": "hall",
+  "drone": "micro",
+  "mode": "angle",
+  "par_time_s": 60,
+  "title": {
+    "tr": "Roll ve Pitch",
+    "en": "Roll and Pitch"
+  },
+  "intro": {
+    "tr": "Pitch ileri-geri, roll sağa-sola hareket ettirir. Durmak için ters yöne kısa bir düzeltme yap: drone momentumunu korur.",
+    "en": "Pitch moves you forward and back, roll left and right. To stop, give a short correction the other way: the drone keeps its momentum."
+  },
+  "goals": {
+    "tr": "Dört yöndeki hedeflere uç\nBaşlangıca dön ve in",
+    "en": "Fly to targets in four directions\nReturn and land"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.2,
+      "max": 2.8,
+      "hold_s": 2,
+      "text": {
+        "tr": "Gazı yavaşça artır, yaklaşık 2 metreye çık.",
+        "en": "Raise the throttle slowly and climb to about 2 metres."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0,
+        2,
+        -9
+      ],
+      "radius": 1.6,
+      "text": {
+        "tr": "İleri uç, kırmızı küreye ulaş.",
+        "en": "Fly forward to the red sphere."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "radius": 1.6,
+      "text": {
+        "tr": "Geri gel.",
+        "en": "Come back."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        -8,
+        2,
+        0
+      ],
+      "radius": 1.6,
+      "text": {
+        "tr": "Burnunu çevirmeden sola kay.",
+        "en": "Slide left without turning the nose."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        8,
+        2,
+        0
+      ],
+      "radius": 1.6,
+      "text": {
+        "tr": "Şimdi sağa kay.",
+        "en": "Now slide right."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "radius": 1.6,
+      "text": {
+        "tr": "Ortaya dön.",
+        "en": "Return to the middle."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 3.0,
+      "text": {
+        "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+        "en": "Land gently inside the white ring and disarm."
+      }
+    }
+  ]
+}

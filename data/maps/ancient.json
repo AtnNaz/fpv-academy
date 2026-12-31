@@ -1,0 +1,400 @@
+{
+ "id": "ancient",
+ "name_key": "MAP_ANCIENT",
+ "info_key": "MAP_ANCIENT_INFO",
+ "spawn": {
+  "position": [
+   0,
+   30
+  ],
+  "heading_deg": 0
+ },
+ "script": "res://scripts/environment/ancient/ancient_environment.gd",
+ "seed": 52,
+ "bounds_radius_m": 210,
+ "ceiling_m": 130,
+ "mission_radius_m": 105,
+ "grass": 0.8,
+ "vegetation": {
+  "trees": 420,
+  "mix": {
+   "poplar": 3,
+   "pine": 2,
+   "oak": 2
+  },
+  "bushes": 220,
+  "far_mix": {
+   "pine": 3,
+   "oak": 2
+  }
+ },
+ "sky": {
+  "horizon": "dfd5c0",
+  "fog_color": "d2c6ae",
+  "color": "ffe6bf",
+  "energy": 2.05
+ },
+ "buildings": [
+  {
+   "type": "street",
+   "position": [
+    0,
+    20
+   ],
+   "heading_deg": 0,
+   "pad_radius": 14
+  },
+  {
+   "type": "street",
+   "position": [
+    0,
+    -10
+   ],
+   "heading_deg": 0,
+   "pad_radius": 14
+  },
+  {
+   "type": "street",
+   "position": [
+    0,
+    -40
+   ],
+   "heading_deg": 0,
+   "pad_radius": 14
+  },
+  {
+   "type": "temple",
+   "position": [
+    -52,
+    -42
+   ],
+   "heading_deg": 0,
+   "pad_radius": 20
+  },
+  {
+   "type": "theatre",
+   "position": [
+    62,
+    -2
+   ],
+   "heading_deg": 0,
+   "pad_radius": 30
+  },
+  {
+   "type": "gate",
+   "position": [
+    0,
+    -70
+   ],
+   "heading_deg": 0,
+   "pad_radius": 9
+  }
+ ],
+ "hard_areas": [
+  [
+   0,
+   -21.5,
+   6.2,
+   51.5
+  ]
+ ],
+ "temple": [
+  -52,
+  -42,
+  0
+ ],
+ "theatre": [
+  62,
+  -10,
+  0
+ ],
+ "gateway": [
+  0,
+  -72,
+  0
+ ],
+ "aqueduct": [
+  -60,
+  -112,
+  0,
+  18,
+  -1.0
+ ],
+ "clear_areas": [
+  [
+   -64,
+   -112,
+   9
+  ],
+  [
+   -52,
+   -112,
+   9
+  ],
+  [
+   -40,
+   -112,
+   9
+  ],
+  [
+   -28,
+   -112,
+   9
+  ],
+  [
+   -16,
+   -112,
+   9
+  ],
+  [
+   -4,
+   -112,
+   9
+  ],
+  [
+   8,
+   -112,
+   9
+  ],
+  [
+   20,
+   -112,
+   9
+  ],
+  [
+   32,
+   -112,
+   9
+  ],
+  [
+   44,
+   -112,
+   9
+  ],
+  [
+   56,
+   -112,
+   9
+  ],
+  [
+   68,
+   -112,
+   9
+  ],
+  [
+   80,
+   -112,
+   9
+  ],
+  [
+   0,
+   -80,
+   14
+  ],
+  [
+   0,
+   -66,
+   14
+  ],
+  [
+   0,
+   -52,
+   14
+  ],
+  [
+   0,
+   -38,
+   14
+  ],
+  [
+   0,
+   -24,
+   14
+  ],
+  [
+   0,
+   -10,
+   14
+  ],
+  [
+   0,
+   4,
+   14
+  ],
+  [
+   0,
+   18,
+   14
+  ],
+  [
+   0,
+   32,
+   14
+  ]
+ ],
+ "paths": [
+  {
+   "width": 4,
+   "points": [
+    [
+     0,
+     150
+    ],
+    [
+     4,
+     90
+    ],
+    [
+     0,
+     34
+    ]
+   ]
+  },
+  {
+   "width": 2.6,
+   "points": [
+    [
+     8,
+     -30
+    ],
+    [
+     -20,
+     -36
+    ],
+    [
+     -40,
+     -40
+    ]
+   ]
+  },
+  {
+   "width": 2.6,
+   "points": [
+    [
+     8,
+     -4
+    ],
+    [
+     30,
+     -10
+    ],
+    [
+     46,
+     -14
+    ]
+   ]
+  },
+  {
+   "width": 3,
+   "points": [
+    [
+     0,
+     -68
+    ],
+    [
+     0,
+     -110
+    ],
+    [
+     6,
+     -170
+    ]
+   ]
+  }
+ ],
+ "birds": [
+  {
+   "at": [
+    -40,
+    30,
+    -40
+   ],
+   "radius": 42,
+   "count": 14
+  }
+ ],
+ "flags": [
+  [
+   -3,
+   2
+  ],
+  [
+   3,
+   -30
+  ]
+ ],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    16
+   ],
+   "heading_deg": -34.1
+  },
+  {
+   "type": "square",
+   "position": [
+    0,
+    -14
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "arch",
+   "position": [
+    0,
+    -44
+   ],
+   "heading_deg": 10.9
+  },
+  {
+   "type": "square",
+   "position": [
+    -16,
+    -84
+   ],
+   "heading_deg": 53.9
+  },
+  {
+   "type": "arch",
+   "position": [
+    -44,
+    -86
+   ],
+   "heading_deg": 105.6
+  },
+  {
+   "type": "square",
+   "position": [
+    -78,
+    -62
+   ],
+   "heading_deg": 154.0
+  },
+  {
+   "type": "square",
+   "position": [
+    -76,
+    -20
+   ],
+   "heading_deg": -155.1
+  },
+  {
+   "type": "tower",
+   "position": [
+    -48,
+    6
+   ],
+   "heading_deg": -127.8
+  },
+  {
+   "type": "square",
+   "position": [
+    -20,
+    24
+   ],
+   "heading_deg": -95.5
+  }
+ ]
+}

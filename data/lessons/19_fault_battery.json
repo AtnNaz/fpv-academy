@@ -1,0 +1,60 @@
+{
+ "id": "fault_battery",
+ "order": 19,
+ "course": "emergency",
+ "map": "park",
+ "drone": "trainer",
+ "mode": "angle",
+ "par_time_s": 75,
+ "title": {
+  "tr": "Batarya Bitiyor",
+  "en": "Battery Running Out"
+ },
+ "intro": {
+  "tr": "Batarya bir anda zayıflayabilir: eski, soğuk veya az şarjlı olabilir. Voltaj düşünce motorlar güç kaybeder. Kural basit: hemen dön, hızlı ama sakin uç, son metrelerde gazı kesme.",
+  "en": "A battery can weaken suddenly: it may be old, cold or badly charged. As the voltage drops the motors lose power. The rule is simple: turn back at once, fly briskly but calmly, and do not cut the throttle in the last metres."
+ },
+ "goals": {
+  "tr": "Uzaktaki noktaya git\nBatarya uyarısında geri dön\nBitmeden in",
+  "en": "Fly to the far point\nTurn back at the battery warning\nLand before it is empty"
+ },
+ "steps": [
+  {
+   "type": "arm",
+   "text": {
+    "tr": "Motorları aç.",
+    "en": "Arm the motors."
+   }
+  },
+  {
+   "type": "reach",
+   "at": [
+    0,
+    9,
+    -45
+   ],
+   "radius": 4,
+   "text": {
+    "tr": "45 metre ilerideki küreye git.",
+    "en": "Fly to the sphere 45 metres ahead."
+   }
+  },
+  {
+   "type": "land",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 4.0,
+   "text": {
+    "tr": "Batarya bitiyor! Hemen dön, halkaya in ve motorları kapat.",
+    "en": "The battery is running out! Turn back, land in the ring and disarm."
+   },
+   "fault": {
+    "type": "battery",
+    "charge": 0.07
+   }
+  }
+ ]
+}

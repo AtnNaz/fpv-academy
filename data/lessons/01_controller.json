@@ -1,0 +1,108 @@
+{
+  "id": "controller",
+  "order": 1,
+  "map": "hall",
+  "drone": "micro",
+  "mode": "angle",
+  "par_time_s": 45,
+  "title": {
+    "tr": "Kumandayı Tanı",
+    "en": "Meet the Controller"
+  },
+  "intro": {
+    "tr": "Drone dört kanalla uçar: gaz, yaw, pitch ve roll. Bu derste her kanalın hangi çubukta olduğunu öğreneceksin. Motorlar kapalı, drone yerde duruyor; ekranın altındaki çubuk göstergelerini izle.",
+    "en": "A drone flies on four channels: throttle, yaw, pitch and roll. Here you learn which stick moves which channel. The motors are off and the drone stays on the ground; watch the stick display at the bottom."
+  },
+  "goals": {
+    "tr": "Dört kanalı iki yöne de hareket ettir\nMotorları aç ve kapat",
+    "en": "Move all four channels both ways\nArm and disarm the motors"
+  },
+  "steps": [
+    {
+      "type": "stick",
+      "channel": "throttle",
+      "direction": 1,
+      "text": {
+        "tr": "Gazı yukarı it. Gaz, drone'u yükseltir.",
+        "en": "Push the throttle up. Throttle makes the drone climb."
+      }
+    },
+    {
+      "type": "stick",
+      "channel": "throttle",
+      "direction": -1,
+      "text": {
+        "tr": "Gazı en aşağı çek. Drone alçalır.",
+        "en": "Pull the throttle all the way down. The drone descends."
+      }
+    },
+    {
+      "type": "stick",
+      "channel": "yaw",
+      "direction": -1,
+      "text": {
+        "tr": "Yaw'ı sola it. Drone'un burnu sola döner.",
+        "en": "Push yaw left. The nose turns left."
+      }
+    },
+    {
+      "type": "stick",
+      "channel": "yaw",
+      "direction": 1,
+      "text": {
+        "tr": "Yaw'ı sağa it. Burun sağa döner.",
+        "en": "Push yaw right. The nose turns right."
+      }
+    },
+    {
+      "type": "stick",
+      "channel": "pitch",
+      "direction": 1,
+      "text": {
+        "tr": "Pitch'i ileri it. Drone öne eğilir ve ileri gider.",
+        "en": "Push pitch forward. The drone leans and moves forward."
+      }
+    },
+    {
+      "type": "stick",
+      "channel": "pitch",
+      "direction": -1,
+      "text": {
+        "tr": "Pitch'i geri çek. Drone geri gider.",
+        "en": "Pull pitch back. The drone moves backward."
+      }
+    },
+    {
+      "type": "stick",
+      "channel": "roll",
+      "direction": -1,
+      "text": {
+        "tr": "Roll'u sola it. Drone sola yatar.",
+        "en": "Push roll left. The drone leans left."
+      }
+    },
+    {
+      "type": "stick",
+      "channel": "roll",
+      "direction": 1,
+      "text": {
+        "tr": "Roll'u sağa it. Drone sağa yatar.",
+        "en": "Push roll right. The drone leans right."
+      }
+    },
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Şimdi motorları aç. Gaza dokunma.",
+        "en": "Now arm the motors. Leave the throttle alone."
+      }
+    },
+    {
+      "type": "disarm",
+      "text": {
+        "tr": "Motorları kapat. Tehlikede de aynı tuşu kullan.",
+        "en": "Disarm the motors. Use the same button in an emergency."
+      }
+    }
+  ]
+}

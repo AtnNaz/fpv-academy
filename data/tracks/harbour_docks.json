@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "id": "harbour_docks",
+ "name": "TRACK_HARBOUR_DOCKS",
+ "map": "harbour",
+ "start": {
+  "position": [
+   52,
+   -3
+  ],
+  "heading_deg": 90
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    40,
+    0,
+    -3
+   ],
+   "heading_deg": 84.2
+  },
+  {
+   "type": "square",
+   "position": [
+    -18,
+    0,
+    -3
+   ],
+   "heading_deg": 93.6
+  },
+  {
+   "type": "arch",
+   "position": [
+    -74,
+    0,
+    4
+   ],
+   "heading_deg": 123.1
+  },
+  {
+   "type": "square",
+   "position": [
+    -86,
+    0,
+    24
+   ],
+   "heading_deg": -162.1
+  },
+  {
+   "type": "square",
+   "position": [
+    -58,
+    0,
+    36
+   ],
+   "heading_deg": -101.6
+  },
+  {
+   "type": "tower",
+   "position": [
+    -14,
+    0,
+    36
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "square",
+   "position": [
+    34,
+    0,
+    36
+   ],
+   "heading_deg": -86.3
+  },
+  {
+   "type": "arch",
+   "position": [
+    80,
+    0,
+    30
+   ],
+   "heading_deg": -46.0
+  },
+  {
+   "type": "square",
+   "position": [
+    84,
+    0,
+    6
+   ],
+   "heading_deg": 34.5
+  }
+ ]
+}

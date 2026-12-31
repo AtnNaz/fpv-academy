@@ -1,0 +1,202 @@
+{
+ "id": "stadium",
+ "name_key": "MAP_STADIUM",
+ "info_key": "MAP_STADIUM_INFO",
+ "spawn": {
+  "position": [
+   -9,
+   20
+  ],
+  "heading_deg": -90
+ },
+ "script": "res://scripts/environment/stadium/stadium_environment.gd",
+ "seed": 5,
+ "bounds_radius_m": 170,
+ "ceiling_m": 90,
+ "usual_weather": "night",
+ "mission_radius_m": 52,
+ "level_yard": {
+  "half_size": [
+   104,
+   96
+  ],
+  "paved": false
+ },
+ "flight_field": {
+  "center": [
+   0,
+   0
+  ],
+  "half_size": [
+   55,
+   35
+  ]
+ },
+ "clear_areas": [
+  [
+   0,
+   0,
+   112
+  ]
+ ],
+ "vegetation": {
+  "trees": 520
+ },
+ "paths": [
+  {
+   "width": 9,
+   "points": [
+    [
+     -90,
+     80
+    ],
+    [
+     -30,
+     80
+    ],
+    [
+     40,
+     80
+    ],
+    [
+     90,
+     80
+    ]
+   ]
+  },
+  {
+   "width": 5,
+   "points": [
+    [
+     90,
+     80
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     170,
+     160
+    ]
+   ]
+  },
+  {
+   "width": 4,
+   "points": [
+    [
+     -90,
+     80
+    ],
+    [
+     -93,
+     0
+    ],
+    [
+     -90,
+     -76
+    ],
+    [
+     0,
+     -78
+    ],
+    [
+     90,
+     -76
+    ],
+    [
+     93,
+     0
+    ],
+    [
+     90,
+     80
+    ]
+   ]
+  }
+ ],
+ "flags": [
+  [
+   14,
+   2
+  ],
+  [
+   -22,
+   -2
+  ]
+ ],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    2,
+    20
+   ],
+   "heading_deg": -89.8
+  },
+  {
+   "type": "square",
+   "position": [
+    28,
+    17
+   ],
+   "heading_deg": -59.3
+  },
+  {
+   "type": "arch",
+   "position": [
+    40,
+    0
+   ],
+   "heading_deg": 1.3
+  },
+  {
+   "type": "square",
+   "position": [
+    26,
+    -18
+   ],
+   "heading_deg": 76.1
+  },
+  {
+   "type": "tower",
+   "position": [
+    6,
+    -9
+   ],
+   "heading_deg": 86.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -12,
+    -20
+   ],
+   "heading_deg": 78.2
+  },
+  {
+   "type": "arch",
+   "position": [
+    -34,
+    -17
+   ],
+   "heading_deg": 128.8
+  },
+  {
+   "type": "square",
+   "position": [
+    -41,
+    2
+   ],
+   "heading_deg": -167.6
+  },
+  {
+   "type": "square",
+   "position": [
+    -26,
+    17
+   ],
+   "heading_deg": -115.6
+  }
+ ]
+}

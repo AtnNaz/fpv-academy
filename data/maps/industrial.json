@@ -1,0 +1,101 @@
+{
+ "id": "industrial",
+ "name_key": "MAP_INDUSTRIAL",
+ "info_key": "MAP_INDUSTRIAL_INFO",
+ "script": "res://scripts/environment/industrial/industrial_environment.gd",
+ "seed": 77,
+ "bounds_radius_m": 215,
+ "ceiling_m": 160,
+ "spawn": {
+  "position": [
+   0,
+   40
+  ],
+  "heading_deg": 0
+ },
+ "level_yard": {
+  "half_size": [
+   112,
+   96
+  ]
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    28
+   ],
+   "heading_deg": 0
+  },
+  {
+   "type": "square",
+   "position": [
+    0,
+    0
+   ],
+   "heading_deg": 0
+  },
+  {
+   "type": "arch",
+   "position": [
+    14,
+    -24
+   ],
+   "heading_deg": -60
+  },
+  {
+   "type": "square",
+   "position": [
+    40,
+    -30
+   ],
+   "heading_deg": -110
+  },
+  {
+   "type": "tower",
+   "position": [
+    52,
+    -6
+   ],
+   "heading_deg": -170
+  },
+  {
+   "type": "square",
+   "position": [
+    46,
+    24
+   ],
+   "heading_deg": 165
+  },
+  {
+   "type": "square",
+   "position": [
+    -14,
+    -62
+   ],
+   "heading_deg": 30
+  }
+ ],
+ "flags": [
+  [
+   10,
+   20
+  ],
+  [
+   -10,
+   20
+  ]
+ ],
+ "birds": [
+  {
+   "at": [
+    10,
+    38,
+    10
+   ],
+   "radius": 50,
+   "count": 12
+  }
+ ]
+}

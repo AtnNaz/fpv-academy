@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "id": "garage_loop",
+ "name": "TRACK_GARAGE_LOOP",
+ "map": "garage",
+ "start": {
+  "position": [
+   -7,
+   13
+  ],
+  "heading_deg": -90
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    0,
+    13
+   ],
+   "heading_deg": -90.1
+  },
+  {
+   "type": "square",
+   "position": [
+    15,
+    0,
+    12
+   ],
+   "heading_deg": -48.4
+  },
+  {
+   "type": "start",
+   "position": [
+    18,
+    0,
+    -4
+   ],
+   "heading_deg": 21.3
+  },
+  {
+   "type": "square",
+   "position": [
+    6,
+    0,
+    -13
+   ],
+   "heading_deg": 71.6
+  },
+  {
+   "type": "start",
+   "position": [
+    -10,
+    0,
+    -13
+   ],
+   "heading_deg": 119.2
+  },
+  {
+   "type": "square",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "heading_deg": 173.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -14,
+    0,
+    12
+   ],
+   "heading_deg": -127.8
+  }
+ ]
+}

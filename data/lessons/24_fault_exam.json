@@ -1,0 +1,76 @@
+{
+ "id": "fault_exam",
+ "order": 24,
+ "course": "emergency",
+ "map": "park",
+ "drone": "trainer",
+ "mode": "angle",
+ "par_time_s": 95,
+ "title": {
+  "tr": "Acil Durum Sınavı",
+  "en": "Emergency Exam"
+ },
+ "intro": {
+  "tr": "Bu kez neyin bozulacağını söylemiyoruz: batarya, motor ya da rüzgâr olabilir. Belirtileri oku: voltaj mı düşüyor, drone mu yatıyor, yana mı sürükleniyor? Sonra güvenle in.",
+  "en": "This time we do not say what will go wrong: battery, motor or wind. Read the signs: is the voltage falling, is the drone leaning, is it drifting? Then land safely."
+ },
+ "goals": {
+  "tr": "Turu uç\nArızayı kendin tanı\nGüvenle in",
+  "en": "Fly the round\nRecognise the fault yourself\nLand safely"
+ },
+ "steps": [
+  {
+   "type": "arm",
+   "text": {
+    "tr": "Motorları aç.",
+    "en": "Arm the motors."
+   }
+  },
+  {
+   "type": "reach",
+   "at": [
+    0,
+    8,
+    -38
+   ],
+   "radius": 4,
+   "text": {
+    "tr": "38 metre ilerideki küreye git.",
+    "en": "Fly to the sphere 38 metres ahead."
+   }
+  },
+  {
+   "type": "reach",
+   "at": [
+    -16,
+    8,
+    -52
+   ],
+   "radius": 4,
+   "text": {
+    "tr": "Soldaki küreye geç.",
+    "en": "Go on to the sphere on the left."
+   }
+  },
+  {
+   "type": "land",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 4.0,
+   "text": {
+    "tr": "Bir şey ters gitti. Ne olduğunu anla, geri dön ve halkaya in.",
+    "en": "Something has gone wrong. Work out what, turn back and land in the ring."
+   },
+   "fault": {
+    "type": "surprise",
+    "health": 0.42,
+    "charge": 0.09,
+    "speed": 9.0,
+    "delay_s": 1
+   }
+  }
+ ]
+}

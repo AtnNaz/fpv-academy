@@ -1,0 +1,112 @@
+{
+  "id": "yaw",
+  "order": 4,
+  "map": "hall",
+  "drone": "micro",
+  "mode": "angle",
+  "par_time_s": 55,
+  "title": {
+    "tr": "Yaw Kontrolü",
+    "en": "Yaw Control"
+  },
+  "intro": {
+    "tr": "Yaw, drone'un burnunu döndürür ama yerini değiştirmez. Dönerken irtifanı ve konumunu koru.",
+    "en": "Yaw turns the nose without moving the drone. Keep your altitude and position while you turn."
+  },
+  "goals": {
+    "tr": "Dört yöne dön\nDönerken yerinde kal",
+    "en": "Turn to four headings\nStay in place while turning"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.2,
+      "max": 2.8,
+      "hold_s": 2,
+      "text": {
+        "tr": "Gazı yavaşça artır, yaklaşık 2 metreye çık.",
+        "en": "Raise the throttle slowly and climb to about 2 metres."
+      }
+    },
+    {
+      "type": "heading",
+      "degrees": 90,
+      "tolerance": 15,
+      "hold_s": 1,
+      "text": {
+        "tr": "Sağa 90° dön ve bekle.",
+        "en": "Turn 90° right and hold."
+      }
+    },
+    {
+      "type": "heading",
+      "degrees": 180,
+      "tolerance": 15,
+      "hold_s": 1,
+      "text": {
+        "tr": "90° daha sağa dön: arkan önün oldu.",
+        "en": "Turn another 90° right: you now face back."
+      }
+    },
+    {
+      "type": "heading",
+      "degrees": 90,
+      "tolerance": 15,
+      "hold_s": 1,
+      "text": {
+        "tr": "Sola dön.",
+        "en": "Turn left."
+      }
+    },
+    {
+      "type": "heading",
+      "degrees": 0,
+      "tolerance": 15,
+      "hold_s": 1,
+      "text": {
+        "tr": "Başlangıç yönüne dön.",
+        "en": "Return to the first heading."
+      }
+    },
+    {
+      "type": "heading",
+      "degrees": -90,
+      "tolerance": 15,
+      "hold_s": 1,
+      "text": {
+        "tr": "Sola 90° dön.",
+        "en": "Turn 90° left."
+      }
+    },
+    {
+      "type": "heading",
+      "degrees": 0,
+      "tolerance": 15,
+      "hold_s": 1,
+      "text": {
+        "tr": "Tekrar öne dön.",
+        "en": "Face forward again."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 3.0,
+      "text": {
+        "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+        "en": "Land gently inside the white ring and disarm."
+      }
+    }
+  ]
+}

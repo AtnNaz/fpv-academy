@@ -1,0 +1,97 @@
+{
+ "id": "trick_flip",
+ "order": 14,
+ "course": "tricks",
+ "map": "park",
+ "drone": "freestyle",
+ "mode": "angle",
+ "par_time_s": 80,
+ "title": {
+  "tr": "Öne Takla",
+  "en": "Front Flip"
+ },
+ "intro": {
+  "tr": "Fıçı tonosuyla aynı zamanlama, bu kez Pitch ile. Ters dönünce yer ile gök karışır: gözün ufukta olsun, ufuk geri gelince çubuğu bırak.",
+  "en": "The same timing as a barrel roll, this time with pitch. Upside down, sky and ground change places: watch for the horizon and let go when it returns."
+ },
+ "goals": {
+  "tr": "Örnek uçuşu izle\nİki takla at\nDengele ve güvenle in",
+  "en": "Watch the demonstration\nFly two flips\nLevel out and land safely"
+ },
+ "steps": [
+  {
+   "type": "demo",
+   "trick": "TRICK_FLIP",
+   "text": {
+    "tr": "Örnek uçuşu izle. Alttaki çubuklar pilotun ellerini gösterir.",
+    "en": "Watch the demonstration. The sticks below show the pilot's hands."
+   }
+  },
+  {
+   "type": "arm",
+   "text": {
+    "tr": "Motorları aç.",
+    "en": "Arm the motors."
+   }
+  },
+  {
+   "type": "altitude",
+   "min": 8,
+   "max": 18,
+   "hold_s": 1,
+   "text": {
+    "tr": "Güvenli yükseklik için 8 ile 18 metre arasına çık.",
+    "en": "Climb to between 8 and 18 metres for a safe height."
+   }
+  },
+  {
+   "type": "mode",
+   "mode": "acro",
+   "text": {
+    "tr": "ACRO moduna geç.",
+    "en": "Switch to ACRO mode."
+   }
+  },
+  {
+   "type": "trick",
+   "trick": "TRICK_FLIP",
+   "count": 2,
+   "text": {
+    "tr": "Kısa gaz ver, gazı kes, Pitch'i tam ileri it. İki kez yap.",
+    "en": "Short burst, cut the throttle, full pitch forward. Do it twice."
+   }
+  },
+  {
+   "type": "level",
+   "max_tilt_deg": 25,
+   "min": 3,
+   "max": 60,
+   "hold_s": 2,
+   "text": {
+    "tr": "Drone'u düzelt ve dengele.",
+    "en": "Level the drone and stabilise."
+   }
+  },
+  {
+   "type": "mode",
+   "mode": "angle",
+   "text": {
+    "tr": "ANGLE moduna dön.",
+    "en": "Switch back to ANGLE mode."
+   }
+  },
+  {
+   "type": "land",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 15.0,
+   "text": {
+    "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+    "en": "Land gently inside the white ring and disarm."
+   }
+  }
+ ]
+}

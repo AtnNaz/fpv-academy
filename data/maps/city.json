@@ -1,0 +1,184 @@
+{
+ "id": "city",
+ "name_key": "MAP_CITY",
+ "info_key": "MAP_CITY_INFO",
+ "spawn": {
+  "position": [
+   0,
+   0
+  ],
+  "heading_deg": 0
+ },
+ "script": "res://scripts/environment/city/city_environment.gd",
+ "seed": 8,
+ "bounds_radius_m": 165,
+ "ceiling_m": 120,
+ "mission_radius_m": 118,
+ "level_yard": {
+  "half_size": [
+   136,
+   136
+  ]
+ },
+ "vegetation": {
+  "trees": 160,
+  "bushes": 40,
+  "far_trees": 1500,
+  "far_mix": {
+   "oak": 2,
+   "poplar": 1
+  }
+ },
+ "far_hills": [
+  10,
+  90
+ ],
+ "extra_trees": [
+  [
+   "oak",
+   -12,
+   -12,
+   0.62
+  ],
+  [
+   "oak",
+   12,
+   -12,
+   0.62
+  ],
+  [
+   "oak",
+   -12,
+   12,
+   0.62
+  ],
+  [
+   "oak",
+   12,
+   12,
+   0.62
+  ],
+  [
+   "birch",
+   -6,
+   -14,
+   0.6
+  ],
+  [
+   "birch",
+   14,
+   -5,
+   0.6
+  ],
+  [
+   "birch",
+   6,
+   14,
+   0.6
+  ],
+  [
+   "birch",
+   -14,
+   5,
+   0.6
+  ],
+  [
+   "poplar",
+   -68,
+   44,
+   0.6
+  ],
+  [
+   "poplar",
+   -44,
+   44,
+   0.6
+  ],
+  [
+   "poplar",
+   -68,
+   68,
+   0.6
+  ],
+  [
+   "poplar",
+   -44,
+   68,
+   0.6
+  ]
+ ],
+ "clear_areas": [
+  [
+   0,
+   0,
+   150
+  ]
+ ],
+ "flags": [],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    2,
+    28
+   ],
+   "heading_deg": -73.4
+  },
+  {
+   "type": "square",
+   "position": [
+    28,
+    4
+   ],
+   "heading_deg": -8.3
+  },
+  {
+   "type": "arch",
+   "position": [
+    9,
+    -28
+   ],
+   "heading_deg": 24.3
+  },
+  {
+   "type": "square",
+   "position": [
+    0,
+    -56
+   ],
+   "heading_deg": 20.5
+  },
+  {
+   "type": "square",
+   "position": [
+    -12,
+    -84
+   ],
+   "heading_deg": 84.8
+  },
+  {
+   "type": "arch",
+   "position": [
+    -28,
+    -60
+   ],
+   "heading_deg": 163.2
+  },
+  {
+   "type": "tower",
+   "position": [
+    -28,
+    -14
+   ],
+   "heading_deg": -175.5
+  },
+  {
+   "type": "square",
+   "position": [
+    -22,
+    24
+   ],
+   "heading_deg": -135.2
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Gamepad (Mode 2)",
+  "throttle_mode": "self_centering",
+  "channels": {
+    "roll":     { "axis": 2, "invert": false, "deadzone": 0.06, "expo": 0.25, "sensitivity": 1.0 },
+    "pitch":    { "axis": 3, "invert": true,  "deadzone": 0.06, "expo": 0.25, "sensitivity": 1.0 },
+    "yaw":      { "axis": 0, "invert": false, "deadzone": 0.06, "expo": 0.25, "sensitivity": 1.0 },
+    "throttle": { "axis": 1, "invert": true,  "deadzone": 0.06, "expo": 0.30, "sensitivity": 1.0 }
+  },
+  "actions": {
+    "flight_arm":     { "button": 0 },
+    "flight_mode":    { "button": 1 },
+    "flight_recover": { "button": 2 },
+    "flight_camera":  { "button": 3 },
+    "flight_reset":   { "button": 4 },
+    "flight_pause":   { "button": 6 },
+    "flight_osd":     { "button": 12 }
+  }
+}

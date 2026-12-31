@@ -1,0 +1,107 @@
+{
+  "id": "micro",
+  "name_key": "DRONE_MICRO",
+  "info_key": "DRONE_MICRO_INFO",
+  "_note": "Plausible estimates. Not validated against measured reference data.",
+  "accent": "red",
+  "frames": [
+    "micro_ducted",
+    "micro_open"
+  ],
+  "tuning": {
+    "frame": "micro_ducted",
+    "dry_mass_g": 31,
+    "motor_thrust_g": 33,
+    "motor_rpm": 38000,
+    "motor_response_ms": 30,
+    "prop_blades": 3,
+    "prop_pitch_in": 1.2,
+    "battery_cells": 1,
+    "battery_mah": 450,
+    "camera_tilt": 12,
+    "rate_roll": 460,
+    "rate_pitch": 460,
+    "rate_yaw": 360,
+    "pid_roll_p": 100,
+    "pid_roll_i": 100,
+    "pid_roll_d": 100,
+    "pid_pitch_p": 100,
+    "pid_pitch_i": 100,
+    "pid_pitch_d": 100,
+    "pid_yaw_p": 100,
+    "pid_yaw_i": 100,
+    "pid_yaw_d": 100
+  },
+  "motor": {
+    "spin_down_factor": 1.4,
+    "idle_command": 0.06,
+    "rotor_inertia_kg_m2": 2e-08,
+    "torque_per_thrust_m": 0.006
+  },
+  "propeller": {
+    "zero_thrust_pitch_factor": 1.2,
+    "in_plane_drag": 1.6e-05
+  },
+  "aero": {
+    "angular_drag": 2e-07
+  },
+  "battery": {
+    "internal_resistance_ohm": 0.05,
+    "motor_max_power_w": 9.5,
+    "avionics_power_w": 1.0
+  },
+  "rates_deg_s": {
+    "roll": {
+      "center": 150,
+      "expo": 0.25
+    },
+    "pitch": {
+      "center": 150,
+      "expo": 0.25
+    },
+    "yaw": {
+      "center": 130,
+      "expo": 0.25
+    }
+  },
+  "angle_mode": {
+    "level_gain": 5.5,
+    "max_level_rate_deg_s": 260,
+    "yaw_rate_deg_s": 130
+  },
+  "pid": {
+    "roll": {
+      "p": 0.0185,
+      "i": 0.05,
+      "d": 0.0004,
+      "ff": 0.00024,
+      "i_limit": 0.2
+    },
+    "pitch": {
+      "p": 0.02,
+      "i": 0.055,
+      "d": 0.00044,
+      "ff": 0.00026,
+      "i_limit": 0.2
+    },
+    "yaw": {
+      "p": 0.1,
+      "i": 0.2,
+      "d": 0,
+      "ff": 0,
+      "i_limit": 0.25
+    },
+    "d_filter_hz": 60
+  },
+  "impact": {
+    "count_speed_ms": 1.2,
+    "crash_speed_ms": 8.0
+  },
+  "camera": {
+    "position_m": [
+      0,
+      0.016,
+      -0.034
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "slalom",
+  "order": 12,
+  "map": "campus",
+  "drone": "freestyle",
+  "mode": "angle",
+  "par_time_s": 100,
+  "title": {
+    "tr": "Slalom ve Kapılar",
+    "en": "Slalom and Gates"
+  },
+  "intro": {
+    "tr": "Yarışın temeli, bir sonraki kapıya bakmaktır. Bir hedefi geçmeden önce burnunu sonrakine çevirmeye başla; böylece virajlar akıcı olur.",
+    "en": "The key to racing is looking at the next gate. Start turning towards the next target before you have passed the current one, and the bends will flow."
+  },
+  "goals": {
+    "tr": "Hedefleri sırayla geç\nÜç kapıdan geç\nÇarpmadan bitir",
+    "en": "Pass the targets in order\nFly through three gates\nFinish without a collision"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.2,
+      "max": 3.5,
+      "hold_s": 1.5,
+      "text": {
+        "tr": "1.2 ile 3.5 metre arasına çık.",
+        "en": "Climb to between 1.2 and 3.5 metres."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        3.0,
+        2.2,
+        -7
+      ],
+      "radius": 1.7,
+      "text": {
+        "tr": "Sıradaki hedefe geç.",
+        "en": "On to the next target."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        -3.0,
+        2.2,
+        -13
+      ],
+      "radius": 1.7,
+      "text": {
+        "tr": "Sıradaki hedefe geç.",
+        "en": "On to the next target."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "square",
+      "at": [
+        0,
+        0,
+        8
+      ],
+      "heading_deg": 180,
+      "text": {
+        "tr": "Geri dön ve kapıdan geç.",
+        "en": "Turn round and fly through the gate."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "arch",
+      "at": [
+        -9,
+        0,
+        14
+      ],
+      "heading_deg": 90,
+      "text": {
+        "tr": "Sola dön, kemerden geç.",
+        "en": "Turn left, through the arch."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "square",
+      "at": [
+        -14,
+        0,
+        5
+      ],
+      "heading_deg": 0,
+      "text": {
+        "tr": "Son kapı ileride.",
+        "en": "The last gate is ahead."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 3,
+      "text": {
+        "tr": "Başlangıca dön, beyaz halkaya in ve motorları kapat.",
+        "en": "Return, land inside the white ring and disarm."
+      }
+    }
+  ]
+}

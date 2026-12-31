@@ -1,0 +1,87 @@
+{
+ "version": 1,
+ "id": "city_circuit",
+ "name": "TRACK_CITY_CIRCUIT",
+ "map": "city",
+ "start": {
+  "position": [
+   -10,
+   28
+  ],
+  "heading_deg": -90
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    2,
+    0,
+    28
+   ],
+   "heading_deg": -73.4
+  },
+  {
+   "type": "square",
+   "position": [
+    28,
+    0,
+    4
+   ],
+   "heading_deg": -8.3
+  },
+  {
+   "type": "arch",
+   "position": [
+    9,
+    0,
+    -28
+   ],
+   "heading_deg": 24.3
+  },
+  {
+   "type": "square",
+   "position": [
+    0,
+    0,
+    -56
+   ],
+   "heading_deg": 20.5
+  },
+  {
+   "type": "square",
+   "position": [
+    -12,
+    0,
+    -84
+   ],
+   "heading_deg": 84.8
+  },
+  {
+   "type": "arch",
+   "position": [
+    -28,
+    0,
+    -60
+   ],
+   "heading_deg": 163.2
+  },
+  {
+   "type": "tower",
+   "position": [
+    -28,
+    0,
+    -14
+   ],
+   "heading_deg": -175.5
+  },
+  {
+   "type": "square",
+   "position": [
+    -22,
+    0,
+    24
+   ],
+   "heading_deg": -135.2
+  }
+ ]
+}

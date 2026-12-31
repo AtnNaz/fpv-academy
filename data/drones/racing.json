@@ -1,0 +1,107 @@
+{
+  "id": "racing",
+  "name_key": "DRONE_RACING",
+  "info_key": "DRONE_RACING_INFO",
+  "_note": "Plausible estimates. Not validated against measured reference data.",
+  "accent": "white",
+  "frames": [
+    "race_x",
+    "freestyle_x"
+  ],
+  "tuning": {
+    "frame": "race_x",
+    "dry_mass_g": 375,
+    "motor_thrust_g": 1750,
+    "motor_rpm": 31000,
+    "motor_response_ms": 20,
+    "prop_blades": 3,
+    "prop_pitch_in": 5.1,
+    "battery_cells": 6,
+    "battery_mah": 1200,
+    "camera_tilt": 35,
+    "rate_roll": 850,
+    "rate_pitch": 850,
+    "rate_yaw": 650,
+    "pid_roll_p": 100,
+    "pid_roll_i": 100,
+    "pid_roll_d": 100,
+    "pid_pitch_p": 100,
+    "pid_pitch_i": 100,
+    "pid_pitch_d": 100,
+    "pid_yaw_p": 100,
+    "pid_yaw_i": 100,
+    "pid_yaw_d": 100
+  },
+  "motor": {
+    "spin_down_factor": 1.35,
+    "idle_command": 0.055,
+    "rotor_inertia_kg_m2": 6e-06,
+    "torque_per_thrust_m": 0.0145
+  },
+  "propeller": {
+    "zero_thrust_pitch_factor": 1.2,
+    "in_plane_drag": 0.00014
+  },
+  "aero": {
+    "angular_drag": 2e-05
+  },
+  "battery": {
+    "internal_resistance_ohm": 0.02,
+    "motor_max_power_w": 800,
+    "avionics_power_w": 6
+  },
+  "rates_deg_s": {
+    "roll": {
+      "center": 240,
+      "expo": 0.4
+    },
+    "pitch": {
+      "center": 240,
+      "expo": 0.4
+    },
+    "yaw": {
+      "center": 200,
+      "expo": 0.4
+    }
+  },
+  "angle_mode": {
+    "level_gain": 8.0,
+    "max_level_rate_deg_s": 420,
+    "yaw_rate_deg_s": 180
+  },
+  "pid": {
+    "roll": {
+      "p": 0.0185,
+      "i": 0.05,
+      "d": 0.0003,
+      "ff": 0.00024,
+      "i_limit": 0.2
+    },
+    "pitch": {
+      "p": 0.02,
+      "i": 0.055,
+      "d": 0.00034,
+      "ff": 0.00027,
+      "i_limit": 0.2
+    },
+    "yaw": {
+      "p": 0.12,
+      "i": 0.22,
+      "d": 0,
+      "ff": 0,
+      "i_limit": 0.25
+    },
+    "d_filter_hz": 80
+  },
+  "impact": {
+    "count_speed_ms": 1.5,
+    "crash_speed_ms": 7.0
+  },
+  "camera": {
+    "position_m": [
+      0,
+      0.032,
+      -0.072
+    ]
+  }
+}

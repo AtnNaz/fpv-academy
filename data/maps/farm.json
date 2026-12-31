@@ -1,0 +1,418 @@
+{
+ "id": "farm",
+ "name_key": "MAP_FARM",
+ "info_key": "MAP_FARM_INFO",
+ "spawn": {
+  "position": [
+   0,
+   20
+  ],
+  "heading_deg": 0
+ },
+ "script": "res://scripts/environment/farm/farm_environment.gd",
+ "seed": 63,
+ "bounds_radius_m": 215,
+ "ceiling_m": 140,
+ "mission_radius_m": 105,
+ "vegetation": {
+  "trees": 330,
+  "mix": {
+   "poplar": 4,
+   "oak": 3,
+   "birch": 1
+  },
+  "bushes": 160,
+  "far_mix": {
+   "oak": 3,
+   "poplar": 2,
+   "pine": 1
+  }
+ },
+ "sky": {
+  "horizon": "d6dcd4",
+  "fog_color": "cdd3c6",
+  "color": "ffedcc",
+  "energy": 2.0
+ },
+ "buildings": [
+  {
+   "type": "barn",
+   "position": [
+    -34,
+    -10
+   ],
+   "heading_deg": 90,
+   "pad_radius": 14
+  },
+  {
+   "type": "farmhouse",
+   "position": [
+    -38,
+    34
+   ],
+   "heading_deg": 200,
+   "pad_radius": 11
+  },
+  {
+   "type": "windmill",
+   "position": [
+    62,
+    -66
+   ],
+   "heading_deg": 20,
+   "pad_radius": 7
+  },
+  {
+   "type": "windmill",
+   "position": [
+    84,
+    -52
+   ],
+   "heading_deg": 30,
+   "pad_radius": 7
+  },
+  {
+   "type": "windmill",
+   "position": [
+    98,
+    -32
+   ],
+   "heading_deg": 45,
+   "pad_radius": 7
+  },
+  {
+   "type": "turbine",
+   "position": [
+    -104,
+    -120
+   ],
+   "heading_deg": 10,
+   "pad_radius": 6
+  },
+  {
+   "type": "turbine",
+   "position": [
+    -52,
+    -152
+   ],
+   "heading_deg": 0,
+   "pad_radius": 6
+  },
+  {
+   "type": "turbine",
+   "position": [
+    8,
+    -168
+   ],
+   "heading_deg": -5,
+   "pad_radius": 6
+  },
+  {
+   "type": "turbine",
+   "position": [
+    66,
+    -150
+   ],
+   "heading_deg": -10,
+   "pad_radius": 6
+  }
+ ],
+ "sunflowers": [
+  62,
+  28,
+  24,
+  22
+ ],
+ "wheat": [
+  -86,
+  40,
+  20,
+  26
+ ],
+ "hard_areas": [
+  [
+   62,
+   28,
+   25,
+   23
+  ],
+  [
+   -86,
+   40,
+   21,
+   27
+  ]
+ ],
+ "tractor": [
+  [
+   -60,
+   8
+  ],
+  [
+   -60,
+   72
+  ],
+  [
+   -112,
+   72
+  ],
+  [
+   -112,
+   8
+  ]
+ ],
+ "hay": [
+  [
+   -20,
+   -84
+  ],
+  [
+   -12,
+   -92
+  ],
+  [
+   -30,
+   -90
+  ],
+  [
+   -4,
+   -82
+  ],
+  [
+   40,
+   -84
+  ],
+  [
+   -58,
+   -78
+  ],
+  [
+   -14,
+   -24
+  ],
+  [
+   -12,
+   -26
+  ],
+  [
+   30,
+   40
+  ],
+  [
+   -60,
+   -4
+  ]
+ ],
+ "fences": [
+  [
+   36,
+   4,
+   88,
+   4
+  ],
+  [
+   36,
+   4,
+   36,
+   52
+  ],
+  [
+   -22,
+   22,
+   -22,
+   52
+  ],
+  [
+   -22,
+   52,
+   -54,
+   52
+  ]
+ ],
+ "clear_areas": [
+  [
+   62,
+   28,
+   34
+  ],
+  [
+   -86,
+   40,
+   38
+  ],
+  [
+   -34,
+   -10,
+   22
+  ],
+  [
+   4,
+   8,
+   14
+  ]
+ ],
+ "paths": [
+  {
+   "width": 3.6,
+   "points": [
+    [
+     0,
+     160
+    ],
+    [
+     4,
+     90
+    ],
+    [
+     0,
+     40
+    ],
+    [
+     -6,
+     14
+    ],
+    [
+     -20,
+     -4
+    ]
+   ]
+  },
+  {
+   "width": 2.6,
+   "points": [
+    [
+     -4,
+     44
+    ],
+    [
+     -20,
+     40
+    ],
+    [
+     -28,
+     36
+    ]
+   ]
+  },
+  {
+   "width": 2.6,
+   "points": [
+    [
+     -6,
+     14
+    ],
+    [
+     20,
+     -10
+    ],
+    [
+     44,
+     -40
+    ],
+    [
+     60,
+     -56
+    ],
+    [
+     82,
+     -42
+    ],
+    [
+     94,
+     -24
+    ]
+   ]
+  }
+ ],
+ "birds": [
+  {
+   "at": [
+    30,
+    26,
+    -20
+   ],
+   "radius": 44,
+   "count": 18
+  }
+ ],
+ "flags": [
+  [
+   10,
+   -16
+  ]
+ ],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    4,
+    4
+   ],
+   "heading_deg": 75.7
+  },
+  {
+   "type": "square",
+   "position": [
+    -16,
+    -10
+   ],
+   "heading_deg": 72.5
+  },
+  {
+   "type": "square",
+   "position": [
+    -52,
+    -10
+   ],
+   "heading_deg": 63.4
+  },
+  {
+   "type": "arch",
+   "position": [
+    -70,
+    -34
+   ],
+   "heading_deg": -2.8
+  },
+  {
+   "type": "square",
+   "position": [
+    -48,
+    -58
+   ],
+   "heading_deg": -63.1
+  },
+  {
+   "type": "tower",
+   "position": [
+    -12,
+    -62
+   ],
+   "heading_deg": -96.5
+  },
+  {
+   "type": "square",
+   "position": [
+    22,
+    -50
+   ],
+   "heading_deg": -132.3
+  },
+  {
+   "type": "arch",
+   "position": [
+    34,
+    -24
+   ],
+   "heading_deg": -180.0
+  },
+  {
+   "type": "square",
+   "position": [
+    22,
+    2
+   ],
+   "heading_deg": 125.8
+  }
+ ]
+}

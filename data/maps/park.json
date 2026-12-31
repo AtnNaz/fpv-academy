@@ -1,0 +1,316 @@
+{
+ "id": "park",
+ "name_key": "MAP_PARK",
+ "script": "res://scripts/environment/park/park_environment.gd",
+ "seed": 2024,
+ "bounds_radius_m": 245,
+ "ceiling_m": 180,
+ "spawn": {
+  "position": [
+   0,
+   0
+  ],
+  "heading_deg": 0
+ },
+ "flight_field": {
+  "center": [
+   0,
+   -62
+  ],
+  "half_size": [
+   34,
+   48
+  ]
+ },
+ "buildings": [
+  {
+   "type": "clubhouse",
+   "position": [
+    -34,
+    20
+   ],
+   "heading_deg": 60,
+   "pad_radius": 16
+  },
+  {
+   "type": "hangar",
+   "position": [
+    62,
+    -30
+   ],
+   "heading_deg": 20,
+   "pad_radius": 20
+  },
+  {
+   "type": "tower",
+   "position": [
+    -62,
+    -86
+   ],
+   "heading_deg": 15,
+   "pad_radius": 8
+  },
+  {
+   "type": "pavilion",
+   "position": [
+    36,
+    26
+   ],
+   "heading_deg": -35,
+   "pad_radius": 9
+  },
+  {
+   "type": "pavilion",
+   "position": [
+    -74,
+    -22
+   ],
+   "heading_deg": 40,
+   "pad_radius": 9
+  }
+ ],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    -20
+   ],
+   "heading_deg": 0
+  },
+  {
+   "type": "square",
+   "position": [
+    10,
+    -58
+   ],
+   "heading_deg": -25
+  },
+  {
+   "type": "arch",
+   "position": [
+    30,
+    -92
+   ],
+   "heading_deg": -60
+  },
+  {
+   "type": "square",
+   "position": [
+    84,
+    -96
+   ],
+   "heading_deg": -150
+  },
+  {
+   "type": "tower",
+   "position": [
+    92,
+    -48
+   ],
+   "heading_deg": 175
+  },
+  {
+   "type": "square",
+   "position": [
+    28,
+    -4
+   ],
+   "heading_deg": 75
+  },
+  {
+   "type": "arch",
+   "position": [
+    -30,
+    -34
+   ],
+   "heading_deg": 40
+  },
+  {
+   "type": "square",
+   "position": [
+    -38,
+    -112
+   ],
+   "heading_deg": -10
+  },
+  {
+   "type": "tower",
+   "position": [
+    2,
+    -134
+   ],
+   "heading_deg": -90
+  }
+ ],
+ "flags": [
+  [
+   -22,
+   -28
+  ],
+  [
+   22,
+   -28
+  ],
+  [
+   -22,
+   -96
+  ],
+  [
+   22,
+   -96
+  ],
+  [
+   0,
+   -108
+  ]
+ ],
+ "paths": [
+  {
+   "width": 3.4,
+   "points": [
+    [
+     -150,
+     78
+    ],
+    [
+     -92,
+     60
+    ],
+    [
+     -52,
+     38
+    ],
+    [
+     -24,
+     12
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     26,
+     14
+    ],
+    [
+     44,
+     2
+    ],
+    [
+     58,
+     -14
+    ],
+    [
+     70,
+     -52
+    ],
+    [
+     92,
+     -74
+    ],
+    [
+     128,
+     -96
+    ],
+    [
+     170,
+     -150
+    ]
+   ]
+  },
+  {
+   "width": 2.4,
+   "points": [
+    [
+     -24,
+     12
+    ],
+    [
+     -46,
+     -4
+    ],
+    [
+     -66,
+     -20
+    ],
+    [
+     -72,
+     -50
+    ],
+    [
+     -62,
+     -78
+    ],
+    [
+     -52,
+     -100
+    ],
+    [
+     -30,
+     -128
+    ],
+    [
+     6,
+     -152
+    ],
+    [
+     48,
+     -142
+    ],
+    [
+     82,
+     -116
+    ],
+    [
+     92,
+     -74
+    ]
+   ]
+  },
+  {
+   "width": 2.2,
+   "points": [
+    [
+     26,
+     14
+    ],
+    [
+     36,
+     22
+    ],
+    [
+     60,
+     48
+    ],
+    [
+     98,
+     66
+    ],
+    [
+     140,
+     110
+    ]
+   ]
+  }
+ ],
+ "clear_areas": [
+  [
+   9,
+   -6,
+   16
+  ]
+ ],
+ "info_key": "MAP_PARK_INFO",
+ "birds": [
+  {
+   "at": [
+    -20,
+    32,
+    -60
+   ],
+   "radius": 46,
+   "count": 16
+  }
+ ]
+}

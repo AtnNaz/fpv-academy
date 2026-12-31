@@ -1,0 +1,72 @@
+{
+  "id": "throttle",
+  "order": 2,
+  "map": "hall",
+  "drone": "micro",
+  "mode": "angle",
+  "par_time_s": 50,
+  "title": {
+    "tr": "Temel Gaz Kontrolü",
+    "en": "Basic Throttle Control"
+  },
+  "intro": {
+    "tr": "Gaz, irtifayı belirler. Küçük ve yumuşak hareketler yap: drone gecikmeli tepki verir, bu yüzden hedefe varmadan gazı düzelt.",
+    "en": "Throttle controls altitude. Make small, smooth movements: the drone reacts with a delay, so correct the throttle before you reach the target."
+  },
+  "goals": {
+    "tr": "2 metrede kal\n4 metreye çık ve kal\nYumuşak iniş yap",
+    "en": "Hold 2 metres\nClimb to 4 metres and hold\nLand softly"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.2,
+      "max": 2.8,
+      "hold_s": 4,
+      "text": {
+        "tr": "2 metreye çık ve 4 saniye kal.",
+        "en": "Climb to 2 metres and hold for 4 seconds."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 3.2,
+      "max": 4.8,
+      "hold_s": 4,
+      "text": {
+        "tr": "4 metreye çık ve 4 saniye kal.",
+        "en": "Climb to 4 metres and hold for 4 seconds."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.2,
+      "max": 2.8,
+      "hold_s": 3,
+      "text": {
+        "tr": "Yavaşça 2 metreye in.",
+        "en": "Descend slowly to 2 metres."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 8.0,
+      "text": {
+        "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+        "en": "Land gently inside the white ring and disarm."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "hall",
+ "name_key": "MAP_HALL",
+ "info_key": "MAP_HALL_INFO",
+ "script": "res://scripts/environment/hall/hall_environment.gd",
+ "indoor": true,
+ "bounds_half_size_m": [
+  33,
+  23
+ ],
+ "ceiling_m": 14,
+ "spawn": {
+  "position": [
+   0,
+   14
+  ],
+  "heading_deg": 0
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    2
+   ],
+   "heading_deg": 0
+  },
+  {
+   "type": "square",
+   "position": [
+    -14,
+    -10
+   ],
+   "heading_deg": 70
+  },
+  {
+   "type": "arch",
+   "position": [
+    -22,
+    2
+   ],
+   "heading_deg": 180
+  },
+  {
+   "type": "tower",
+   "position": [
+    14,
+    -12
+   ],
+   "heading_deg": -90
+  }
+ ],
+ "flags": []
+}

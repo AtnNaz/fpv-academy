@@ -1,0 +1,97 @@
+{
+ "id": "trick_roll",
+ "order": 13,
+ "course": "tricks",
+ "map": "park",
+ "drone": "freestyle",
+ "mode": "angle",
+ "par_time_s": 80,
+ "title": {
+  "tr": "Fıçı Tonosu",
+  "en": "Barrel Roll"
+ },
+ "intro": {
+  "tr": "Drone kendi ekseni etrafında yana döner. Önce kısa bir gaz verip drone'u yukarı fırlatırsın, sonra gazı kesip Roll'u sonuna kadar itersin. Tur bitmeden az önce çubuğu bırak.",
+  "en": "The drone turns sideways about its own axis. A short burst of throttle throws it upwards first; then cut the throttle and push roll all the way. Let go just before the turn is complete."
+ },
+ "goals": {
+  "tr": "Örnek uçuşu izle\nİki fıçı tonosu at\nDengele ve güvenle in",
+  "en": "Watch the demonstration\nFly two barrel rolls\nLevel out and land safely"
+ },
+ "steps": [
+  {
+   "type": "demo",
+   "trick": "TRICK_ROLL",
+   "text": {
+    "tr": "Örnek uçuşu izle. Alttaki çubuklar pilotun ellerini gösterir.",
+    "en": "Watch the demonstration. The sticks below show the pilot's hands."
+   }
+  },
+  {
+   "type": "arm",
+   "text": {
+    "tr": "Motorları aç.",
+    "en": "Arm the motors."
+   }
+  },
+  {
+   "type": "altitude",
+   "min": 8,
+   "max": 18,
+   "hold_s": 1,
+   "text": {
+    "tr": "Güvenli yükseklik için 8 ile 18 metre arasına çık.",
+    "en": "Climb to between 8 and 18 metres for a safe height."
+   }
+  },
+  {
+   "type": "mode",
+   "mode": "acro",
+   "text": {
+    "tr": "ACRO moduna geç.",
+    "en": "Switch to ACRO mode."
+   }
+  },
+  {
+   "type": "trick",
+   "trick": "TRICK_ROLL",
+   "count": 2,
+   "text": {
+    "tr": "Kısa gaz ver, gazı kes, Roll'u tam it. İki kez yap.",
+    "en": "Short burst, cut the throttle, full roll. Do it twice."
+   }
+  },
+  {
+   "type": "level",
+   "max_tilt_deg": 25,
+   "min": 3,
+   "max": 60,
+   "hold_s": 2,
+   "text": {
+    "tr": "Drone'u düzelt ve dengele.",
+    "en": "Level the drone and stabilise."
+   }
+  },
+  {
+   "type": "mode",
+   "mode": "angle",
+   "text": {
+    "tr": "ANGLE moduna dön.",
+    "en": "Switch back to ANGLE mode."
+   }
+  },
+  {
+   "type": "land",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 15.0,
+   "text": {
+    "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+    "en": "Land gently inside the white ring and disarm."
+   }
+  }
+ ]
+}

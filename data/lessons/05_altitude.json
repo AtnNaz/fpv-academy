@@ -1,0 +1,98 @@
+{
+  "id": "altitude",
+  "order": 5,
+  "map": "hall",
+  "drone": "micro",
+  "mode": "angle",
+  "par_time_s": 70,
+  "title": {
+    "tr": "Sabit İrtifa",
+    "en": "Holding Altitude"
+  },
+  "intro": {
+    "tr": "İyi pilot irtifayı sürekli küçük gaz düzeltmeleriyle korur. Drone öne eğilince kaldırma azalır, biraz gaz ekle.",
+    "en": "Good pilots hold altitude with constant small throttle corrections. Leaning forward costs lift, so add a little throttle."
+  },
+  "goals": {
+    "tr": "Kürenin içinde bekle\nİrtifanı koruyarak ilerle",
+    "en": "Hold inside the sphere\nMove while keeping altitude"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        0,
+        2,
+        -4
+      ],
+      "radius": 1.6,
+      "hold_s": 6,
+      "text": {
+        "tr": "Kürenin içinde 6 saniye kal.",
+        "en": "Stay inside the sphere for 6 seconds."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        -8,
+        2,
+        -10
+      ],
+      "radius": 1.6,
+      "hold_s": 4,
+      "text": {
+        "tr": "Aynı irtifada sıradaki küreye geç, 4 saniye bekle.",
+        "en": "Move to the next sphere at the same altitude and hold for 4 seconds."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        8,
+        4,
+        -10
+      ],
+      "radius": 1.6,
+      "hold_s": 4,
+      "text": {
+        "tr": "Yüksel ve sağdaki kürede bekle.",
+        "en": "Climb and hold in the sphere on the right."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        0,
+        2,
+        -4
+      ],
+      "radius": 1.6,
+      "hold_s": 4,
+      "text": {
+        "tr": "Alçalarak geri dön ve bekle.",
+        "en": "Descend back and hold."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 3.0,
+      "text": {
+        "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+        "en": "Land gently inside the white ring and disarm."
+      }
+    }
+  ]
+}

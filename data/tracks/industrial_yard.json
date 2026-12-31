@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "industrial_yard",
+  "name": "TRACK_INDUSTRIAL",
+  "map": "industrial",
+  "start": {
+    "position": [
+      0,
+      40
+    ],
+    "heading_deg": 0
+  },
+  "gates": [
+    {
+      "type": "start",
+      "position": [
+        0,
+        0,
+        28
+      ],
+      "heading_deg": 0
+    },
+    {
+      "type": "square",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "heading_deg": 0
+    },
+    {
+      "type": "arch",
+      "position": [
+        14,
+        0,
+        -24
+      ],
+      "heading_deg": -60
+    },
+    {
+      "type": "square",
+      "position": [
+        40,
+        0,
+        -30
+      ],
+      "heading_deg": -110
+    },
+    {
+      "type": "tower",
+      "position": [
+        52,
+        0,
+        -6
+      ],
+      "heading_deg": -170
+    },
+    {
+      "type": "square",
+      "position": [
+        46,
+        0,
+        24
+      ],
+      "heading_deg": 165
+    },
+    {
+      "type": "arch",
+      "position": [
+        22,
+        0,
+        38
+      ],
+      "heading_deg": 90
+    }
+  ]
+}

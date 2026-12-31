@@ -1,0 +1,377 @@
+{
+  "_note": "inertia_factor k: I = k * mass * arm_length^2. Estimates, not measurements.",
+  "micro_ducted": {
+    "name_key": "FRAME_MICRO_DUCTED",
+    "arm_length_m": 0.0375,
+    "inertia_factor": [
+      0.43,
+      0.74,
+      0.4
+    ],
+    "drag_area_m2": [
+      0.0018,
+      0.0036,
+      0.0018
+    ],
+    "collision_size_m": [
+      0.088,
+      0.032,
+      0.088
+    ],
+    "ducts": true,
+    "model": "micro_ducted",
+    "bulk": 1.4
+  },
+  "micro_open": {
+    "name_key": "FRAME_MICRO_OPEN",
+    "arm_length_m": 0.042,
+    "inertia_factor": [
+      0.36,
+      0.62,
+      0.33
+    ],
+    "drag_area_m2": [
+      0.0012,
+      0.0024,
+      0.0011
+    ],
+    "collision_size_m": [
+      0.08,
+      0.028,
+      0.08
+    ],
+    "ducts": false,
+    "model": "micro_open",
+    "bulk": 1.0
+  },
+  "freestyle_x": {
+    "name_key": "FRAME_FREESTYLE_X",
+    "arm_length_m": 0.11,
+    "inertia_factor": [
+      0.432,
+      0.737,
+      0.381
+    ],
+    "drag_area_m2": [
+      0.011,
+      0.022,
+      0.01
+    ],
+    "collision_size_m": [
+      0.21,
+      0.055,
+      0.21
+    ],
+    "ducts": false,
+    "model": "freestyle_x",
+    "bulk": 1.0
+  },
+  "race_x": {
+    "name_key": "FRAME_RACE_X",
+    "arm_length_m": 0.105,
+    "inertia_factor": [
+      0.39,
+      0.68,
+      0.33
+    ],
+    "drag_area_m2": [
+      0.008,
+      0.019,
+      0.0075
+    ],
+    "collision_size_m": [
+      0.2,
+      0.045,
+      0.2
+    ],
+    "ducts": false,
+    "model": "race_x",
+    "bulk": 1.0
+  },
+  "cruiser": {
+    "name_key": "FRAME_CRUISER",
+    "arm_length_m": 0.125,
+    "inertia_factor": [
+      0.47,
+      0.8,
+      0.42
+    ],
+    "drag_area_m2": [
+      0.013,
+      0.025,
+      0.011
+    ],
+    "collision_size_m": [
+      0.235,
+      0.06,
+      0.235
+    ],
+    "ducts": false,
+    "model": "cruiser",
+    "bulk": 1.0
+  },
+  "toothpick": {
+    "name_key": "FRAME_TOOTHPICK",
+    "arm_length_m": 0.067,
+    "inertia_factor": [
+      0.37,
+      0.64,
+      0.34
+    ],
+    "drag_area_m2": [
+      0.0036,
+      0.0072,
+      0.0032
+    ],
+    "collision_size_m": [
+      0.128,
+      0.04,
+      0.128
+    ],
+    "ducts": false,
+    "model": "micro_open",
+    "bulk": 1.0
+  },
+  "trainer_guard": {
+    "name_key": "FRAME_TRAINER_GUARD",
+    "arm_length_m": 0.115,
+    "inertia_factor": [
+      0.52,
+      0.92,
+      0.48
+    ],
+    "drag_area_m2": [
+      0.016,
+      0.034,
+      0.016
+    ],
+    "collision_size_m": [
+      0.305,
+      0.07,
+      0.305
+    ],
+    "ducts": false,
+    "model": "trainer_guard",
+    "bulk": 1.35
+  },
+  "cine_ducted": {
+    "name_key": "FRAME_CINE_DUCTED",
+    "arm_length_m": 0.082,
+    "inertia_factor": [
+      0.5,
+      0.86,
+      0.46
+    ],
+    "drag_area_m2": [
+      0.013,
+      0.025,
+      0.013
+    ],
+    "collision_size_m": [
+      0.225,
+      0.062,
+      0.225
+    ],
+    "ducts": true,
+    "model": "cine_ducted",
+    "bulk": 1.35
+  },
+  "long_range": {
+    "name_key": "FRAME_LONG_RANGE",
+    "arm_length_m": 0.155,
+    "inertia_factor": [
+      0.5,
+      0.8,
+      0.42
+    ],
+    "drag_area_m2": [
+      0.017,
+      0.036,
+      0.014
+    ],
+    "collision_size_m": [
+      0.3,
+      0.075,
+      0.3
+    ],
+    "ducts": false,
+    "model": "cruiser",
+    "bulk": 1.0
+  },
+  "bullet": {
+    "name_key": "FRAME_BULLET",
+    "arm_length_m": 0.11,
+    "inertia_factor": [
+      0.46,
+      0.62,
+      0.46
+    ],
+    "drag_area_m2": [
+      0.0125,
+      0.0032,
+      0.0125
+    ],
+    "collision_size_m": [
+      0.19,
+      0.18,
+      0.19
+    ],
+    "ducts": false,
+    "model": "bullet",
+    "bulk": 1.25
+  },
+  "cargo": {
+    "name_key": "FRAME_CARGO",
+    "arm_length_m": 0.235,
+    "inertia_factor": [
+      0.52,
+      0.9,
+      0.47
+    ],
+    "drag_area_m2": [
+      0.05,
+      0.095,
+      0.045
+    ],
+    "collision_size_m": [
+      0.44,
+      0.185,
+      0.44
+    ],
+    "ducts": false,
+    "model": "cargo",
+    "bulk": 1.1
+  },
+  "nano_ducted": {
+    "name_key": "FRAME_NANO_DUCTED",
+    "arm_length_m": 0.0325,
+    "inertia_factor": [
+      0.43,
+      0.74,
+      0.4
+    ],
+    "drag_area_m2": [
+      0.0014,
+      0.0028,
+      0.0014
+    ],
+    "collision_size_m": [
+      0.077,
+      0.022,
+      0.077
+    ],
+    "ducts": true,
+    "model": "nano_ducted",
+    "bulk": 1.4
+  },
+  "light_x": {
+    "name_key": "FRAME_LIGHT_X",
+    "arm_length_m": 0.078,
+    "inertia_factor": [
+      0.38,
+      0.66,
+      0.34
+    ],
+    "drag_area_m2": [
+      0.005,
+      0.0098,
+      0.0045
+    ],
+    "collision_size_m": [
+      0.148,
+      0.032,
+      0.148
+    ],
+    "ducts": false,
+    "model": "light_x",
+    "bulk": 1.0
+  },
+  "folding": {
+    "name_key": "FRAME_FOLDING",
+    "arm_length_m": 0.15,
+    "inertia_factor": [
+      0.42,
+      0.74,
+      0.36
+    ],
+    "drag_area_m2": [
+      0.013,
+      0.03,
+      0.012
+    ],
+    "collision_size_m": [
+      0.27,
+      0.122,
+      0.29
+    ],
+    "ducts": false,
+    "model": "folding",
+    "bulk": 1.25
+  },
+  "rescue": {
+    "name_key": "FRAME_RESCUE",
+    "arm_length_m": 0.16,
+    "inertia_factor": [
+      0.5,
+      0.82,
+      0.43
+    ],
+    "drag_area_m2": [
+      0.02,
+      0.04,
+      0.016
+    ],
+    "collision_size_m": [
+      0.3,
+      0.148,
+      0.3
+    ],
+    "ducts": false,
+    "model": "rescue",
+    "bulk": 1.15
+  },
+  "sprayer": {
+    "name_key": "FRAME_SPRAYER",
+    "arm_length_m": 0.3,
+    "inertia_factor": [
+      0.5,
+      0.86,
+      0.46
+    ],
+    "drag_area_m2": [
+      0.08,
+      0.15,
+      0.075
+    ],
+    "collision_size_m": [
+      0.56,
+      0.41,
+      0.56
+    ],
+    "ducts": false,
+    "model": "sprayer",
+    "bulk": 1.15
+  },
+  "cinelift": {
+    "name_key": "FRAME_CINELIFT",
+    "arm_length_m": 0.19,
+    "inertia_factor": [
+      0.5,
+      0.86,
+      0.45
+    ],
+    "drag_area_m2": [
+      0.034,
+      0.066,
+      0.03
+    ],
+    "collision_size_m": [
+      0.36,
+      0.075,
+      0.36
+    ],
+    "ducts": false,
+    "model": "cinelift",
+    "bulk": 1.15
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "scout",
+  "name_key": "DRONE_SCOUT",
+  "info_key": "DRONE_SCOUT_INFO",
+  "_note": "Plausible estimates. Not validated against measured reference data.",
+  "accent": "black",
+  "frames": [
+    "folding"
+  ],
+  "tuning": {
+    "frame": "folding",
+    "dry_mass_g": 430,
+    "motor_thrust_g": 620,
+    "motor_rpm": 10500,
+    "motor_response_ms": 46,
+    "prop_blades": 2,
+    "prop_pitch_in": 4.4,
+    "battery_cells": 4,
+    "battery_mah": 2400,
+    "camera_tilt": 5,
+    "rate_roll": 200,
+    "rate_pitch": 200,
+    "rate_yaw": 140,
+    "pid_roll_p": 100,
+    "pid_roll_i": 100,
+    "pid_roll_d": 100,
+    "pid_pitch_p": 100,
+    "pid_pitch_i": 100,
+    "pid_pitch_d": 100,
+    "pid_yaw_p": 100,
+    "pid_yaw_i": 100,
+    "pid_yaw_d": 100
+  },
+  "motor": {
+    "spin_down_factor": 1.4,
+    "idle_command": 0.055,
+    "rotor_inertia_kg_m2": 4.117e-05,
+    "torque_per_thrust_m": 0.0232
+  },
+  "propeller": {
+    "zero_thrust_pitch_factor": 1.2,
+    "in_plane_drag": 0.0007226
+  },
+  "aero": {
+    "angular_drag": 0.0001218
+  },
+  "battery": {
+    "internal_resistance_ohm": 0.02,
+    "motor_max_power_w": 190,
+    "avionics_power_w": 6
+  },
+  "rates_deg_s": {
+    "roll": {
+      "center": 80.0,
+      "expo": 0.25
+    },
+    "pitch": {
+      "center": 80.0,
+      "expo": 0.25
+    },
+    "yaw": {
+      "center": 56.0,
+      "expo": 0.25
+    }
+  },
+  "angle_mode": {
+    "level_gain": 4.6,
+    "max_level_rate_deg_s": 160.0,
+    "yaw_rate_deg_s": 95,
+    "max_tilt_deg": 28
+  },
+  "pid": {
+    "roll": {
+      "p": 0.03579,
+      "i": 0.05252,
+      "d": 0.00135,
+      "ff": 0.0008956,
+      "i_limit": 0.2
+    },
+    "pitch": {
+      "p": 0.04176,
+      "i": 0.06127,
+      "d": 0.001575,
+      "ff": 0.001045,
+      "i_limit": 0.2
+    },
+    "yaw": {
+      "p": 0.1955,
+      "i": 0.3519,
+      "d": 0.0,
+      "ff": 0.0,
+      "i_limit": 0.3
+    },
+    "d_filter_hz": 38
+  },
+  "impact": {
+    "count_speed_ms": 1.5,
+    "crash_speed_ms": 6
+  },
+  "camera": {
+    "position_m": [
+      0,
+      -0.022,
+      -0.122
+    ]
+  }
+}

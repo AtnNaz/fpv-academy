@@ -1,0 +1,131 @@
+{
+  "id": "climb_descend",
+  "order": 11,
+  "map": "park",
+  "drone": "trainer",
+  "mode": "angle",
+  "par_time_s": 95,
+  "title": {
+    "tr": "Tırmanış ve Alçalış",
+    "en": "Climbing and Descending"
+  },
+  "intro": {
+    "tr": "İleri giderken yükselip alçalmak, gaz ile eğimi birlikte kullanmayı ister. Alçalırken gazı tamamen kesme: drone sallanır ve durması uzun sürer.",
+    "en": "Climbing and descending while moving forward needs throttle and pitch together. Do not cut the throttle fully when descending: the drone wobbles and takes long to stop."
+  },
+  "goals": {
+    "tr": "Farklı irtifalardaki hedeflerden geç\nKontrollü alçal\nYumuşak in",
+    "en": "Pass targets at different heights\nDescend under control\nLand softly"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.5,
+      "max": 4,
+      "hold_s": 1.5,
+      "text": {
+        "tr": "1.5 ile 4 metre arasına çık.",
+        "en": "Climb to between 1.5 and 4 metres."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0,
+        5,
+        -12
+      ],
+      "radius": 2.0,
+      "text": {
+        "tr": "İleri giderken 5 metreye tırman.",
+        "en": "Climb to 5 metres while moving forward."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0,
+        10,
+        -24
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Tırmanmayı sürdür: 10 metre.",
+        "en": "Keep climbing: 10 metres."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        0,
+        10,
+        -24
+      ],
+      "radius": 2.2,
+      "hold_s": 3,
+      "text": {
+        "tr": "Burada 3 saniye asılı kal.",
+        "en": "Hover here for 3 seconds."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        8,
+        6,
+        -30
+      ],
+      "radius": 2.0,
+      "text": {
+        "tr": "Sağa dönerek 6 metreye alçal.",
+        "en": "Descend to 6 metres in a right turn."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        14,
+        2.5,
+        -20
+      ],
+      "radius": 2.0,
+      "text": {
+        "tr": "Yavaşça 2,5 metreye in.",
+        "en": "Come down slowly to 2.5 metres."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        10,
+        2.5,
+        -8
+      ],
+      "radius": 2.0,
+      "text": {
+        "tr": "Bu yükseklikte geri dön.",
+        "en": "Fly back at this height."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 2.5,
+      "text": {
+        "tr": "Başlangıca dön, beyaz halkaya in ve motorları kapat.",
+        "en": "Return, land inside the white ring and disarm."
+      }
+    }
+  ]
+}

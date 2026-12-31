@@ -1,0 +1,169 @@
+{
+  "id": "turns",
+  "order": 6,
+  "map": "park",
+  "drone": "freestyle",
+  "mode": "angle",
+  "par_time_s": 70,
+  "title": {
+    "tr": "Temel Dönüşler",
+    "en": "Basic Turns"
+  },
+  "intro": {
+    "tr": "Akıcı dönüş için burnunu yaw ile çevirirken aynı yöne roll ver. Hızını koru, noktadan noktaya durmadan geç.",
+    "en": "For a smooth turn, yaw the nose and roll the same way at once. Keep your speed and flow from point to point."
+  },
+  "goals": {
+    "tr": "Sekiz noktalı çemberi tamamla\nDurmadan uç",
+    "en": "Complete the eight-point circle\nFly without stopping"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.7,
+      "max": 3.3,
+      "hold_s": 2,
+      "text": {
+        "tr": "Gazı yavaşça artır, yaklaşık 2.5 metreye çık.",
+        "en": "Raise the throttle slowly and climb to about 2.5 metres."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0,
+        2.5,
+        -6
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "İlk noktaya uç.",
+        "en": "Fly to the first point."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        2.64,
+        2.5,
+        -12.36
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Yaw ve roll'u birlikte kullan, sağa kavisli dön.",
+        "en": "Use yaw and roll together for a curved right turn."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        9.0,
+        2.5,
+        -15.0
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Dönüşe devam et.",
+        "en": "Keep turning."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        15.36,
+        2.5,
+        -12.36
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Dönüşe devam et.",
+        "en": "Keep turning."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        18.0,
+        2.5,
+        -6.0
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Dönüşe devam et.",
+        "en": "Keep turning."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        15.36,
+        2.5,
+        0.36
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Dönüşe devam et.",
+        "en": "Keep turning."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        9.0,
+        2.5,
+        3.0
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Dönüşe devam et.",
+        "en": "Keep turning."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        2.64,
+        2.5,
+        0.36
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Dönüşe devam et.",
+        "en": "Keep turning."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0.0,
+        2.5,
+        -6.0
+      ],
+      "radius": 2.2,
+      "text": {
+        "tr": "Dönüşe devam et.",
+        "en": "Keep turning."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 3.0,
+      "text": {
+        "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+        "en": "Land gently inside the white ring and disarm."
+      }
+    }
+  ]
+}

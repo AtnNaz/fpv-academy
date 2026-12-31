@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "id": "stadium_night",
+ "name": "TRACK_STADIUM_NIGHT",
+ "map": "stadium",
+ "start": {
+  "position": [
+   -9,
+   20
+  ],
+  "heading_deg": -90
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    2,
+    0,
+    20
+   ],
+   "heading_deg": -89.8
+  },
+  {
+   "type": "square",
+   "position": [
+    28,
+    0,
+    17
+   ],
+   "heading_deg": -59.3
+  },
+  {
+   "type": "arch",
+   "position": [
+    40,
+    0,
+    0
+   ],
+   "heading_deg": 1.3
+  },
+  {
+   "type": "square",
+   "position": [
+    26,
+    0,
+    -18
+   ],
+   "heading_deg": 76.1
+  },
+  {
+   "type": "tower",
+   "position": [
+    6,
+    0,
+    -9
+   ],
+   "heading_deg": 86.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -12,
+    0,
+    -20
+   ],
+   "heading_deg": 78.2
+  },
+  {
+   "type": "arch",
+   "position": [
+    -34,
+    0,
+    -17
+   ],
+   "heading_deg": 128.8
+  },
+  {
+   "type": "square",
+   "position": [
+    -41,
+    0,
+    2
+   ],
+   "heading_deg": -167.6
+  },
+  {
+   "type": "square",
+   "position": [
+    -26,
+    0,
+    17
+   ],
+   "heading_deg": -115.6
+  }
+ ]
+}

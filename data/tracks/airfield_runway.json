@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "id": "airfield_runway",
+ "name": "TRACK_AIRFIELD_RUNWAY",
+ "map": "airfield",
+ "start": {
+  "position": [
+   0,
+   46
+  ],
+  "heading_deg": 0
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    0,
+    34
+   ],
+   "heading_deg": 4.5
+  },
+  {
+   "type": "square",
+   "position": [
+    0,
+    0,
+    2
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "tower",
+   "position": [
+    0,
+    0,
+    -30
+   ],
+   "heading_deg": -16.8
+  },
+  {
+   "type": "square",
+   "position": [
+    20,
+    0,
+    -60
+   ],
+   "heading_deg": -56.2
+  },
+  {
+   "type": "arch",
+   "position": [
+    40,
+    0,
+    -64
+   ],
+   "heading_deg": -129.3
+  },
+  {
+   "type": "square",
+   "position": [
+    40,
+    0,
+    -18
+   ],
+   "heading_deg": 176.3
+  },
+  {
+   "type": "square",
+   "position": [
+    34,
+    0,
+    28
+   ],
+   "heading_deg": 169.6
+  },
+  {
+   "type": "arch",
+   "position": [
+    24,
+    0,
+    70
+   ],
+   "heading_deg": 131.5
+  },
+  {
+   "type": "square",
+   "position": [
+    6,
+    0,
+    72
+   ],
+   "heading_deg": 52.7
+  }
+ ]
+}

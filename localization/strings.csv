@@ -1,0 +1,917 @@
+keys,tr,en
+APP_TAGLINE,FPV uçuş simülasyonu ve eğitim platformu,FPV flight simulation and training platform
+LOADING,Yükleniyor,Loading
+MENU_FREE_FLIGHT,Serbest Uçuş,Free Flight
+MENU_SETTINGS,Ayarlar,Settings
+MENU_QUIT,Çıkış,Quit
+MENU_BACK,Geri,Back
+MENU_MAP,Harita,Map
+MENU_DRONE,Drone,Drone
+MAP_PARK,Açık Hava Eğitim Parkı,Outdoor Training Park
+DRONE_FREESTYLE,Freestyle 5″,Freestyle 5″
+INPUT_KEYBOARD,Klavye,Keyboard
+PAUSE_TITLE,Duraklatıldı,Paused
+PAUSE_RESUME,Uçuşa Dön,Resume
+PAUSE_RESET,Başlangıca Dön,Back to Start
+PAUSE_CONTROLS,Kontroller,Controls
+CTRL_THROTTLE,Gaz,Throttle
+CTRL_YAW,Yaw (dönüş),Yaw
+CTRL_PITCH,Pitch (ileri / geri),Pitch (forward / back)
+CTRL_ROLL,Roll (sağa / sola yatış),Roll (left / right)
+CTRL_ARM,Motorları aç / kapat,Arm / disarm motors
+CTRL_MODE,ACRO / ANGLE değiştir,Switch ACRO / ANGLE
+CTRL_CAMERA,Kamera değiştir,Change camera
+CTRL_RECOVER,Ters dönen drone'u düzelt,Turn drone upright
+CTRL_RESET,Başlangıca dön,Return to start
+CTRL_OSD,OSD göster / gizle,Show / hide OSD
+CTRL_PAUSE,Duraklat,Pause
+CTRL_KEYBOARD,Klavye,Keyboard
+CTRL_GAMEPAD,Gamepad,Gamepad
+STICK_LEFT_V,Sol çubuk ↕,Left stick ↕
+STICK_LEFT_H,Sol çubuk ↔,Left stick ↔
+STICK_RIGHT_V,Sağ çubuk ↕,Right stick ↕
+STICK_RIGHT_H,Sağ çubuk ↔,Right stick ↔
+KEY_SPACE_NAME,Boşluk,Space
+SET_GRAPHICS,Grafik,Graphics
+SET_CAMERA,Kamera,Camera
+SET_FLIGHT,Uçuş,Flight
+SET_OSD,OSD,OSD
+SET_QUALITY,Grafik kalitesi,Graphics quality
+SET_QUALITY_AUTO,Kasarsa kaliteyi kendisi düşürsün,Lower quality when it stutters
+SET_SHOW_FPS,FPS göster,Show FPS
+QUALITY_LOWERED,Daha akıcı olsun diye grafik kalitesi düşürüldü: %s,Graphics quality lowered for a smoother flight: %s
+QUALITY_VERY_LOW,Çok Düşük,Very low
+QUALITY_LOW,Düşük,Low
+QUALITY_MEDIUM,Orta,Medium
+QUALITY_HIGH,Yüksek,High
+QUALITY_ULTRA,Ultra,Ultra
+SET_FULLSCREEN,Tam ekran,Fullscreen
+SET_VSYNC,VSync,VSync
+SET_FPS_LIMIT,FPS sınırı,FPS limit
+FPS_UNLIMITED,Sınırsız,Unlimited
+SET_LANGUAGE,Dil,Language
+SET_CAMERA_TILT,FPV kamera açısı,FPV camera angle
+SET_CAMERA_FOV,FPV görüş alanı,FPV field of view
+SET_CAMERA_SMOOTHING,Kamera yumuşatma,Camera smoothing
+SET_CAMERA_VIBRATION,Kamera titreşimi,Camera vibration
+SET_FLIGHT_MODE,Başlangıç uçuş modu,Initial flight mode
+SET_MAX_TILT,ANGLE azami yatış,ANGLE maximum tilt
+SET_INFINITE_BATTERY,Sınırsız batarya,Unlimited battery
+SET_VIDEO_LOSS,Gerçekçi görüntü kaybı,Realistic picture loss
+SET_VIDEO_LOSS_NOTE,"Başlangıç noktası ile drone arasına bina, tepe ya da ağaç girince FPV görüntüsü parazitlenir ama kaybolmaz. Mesafe etkilemez. Derslerde kapalıdır.","The FPV picture gets noisy, but never disappears, when a building, a hill or trees stand between the starting point and the drone. Distance does not matter. It is off in lessons."
+SET_SENSITIVITY,Çubuk hassasiyeti,Stick sensitivity
+SET_OSD_ENABLED,OSD'yi göster,Show OSD
+SET_OSD_HORIZON,Yapay ufuk,Artificial horizon
+SET_OSD_TIMER,Uçuş süresi,Flight timer
+SET_OSD_SPEED,Hız,Speed
+SET_OSD_ALTITUDE,İrtifa,Altitude
+SET_OSD_BATTERY,Batarya,Battery
+SET_OSD_MODE,Uçuş modu,Flight mode
+SET_OSD_STICKS,Çubuk konumları,Stick positions
+SET_DEFAULTS,Varsayılana Dön,Restore Defaults
+HUD_SPEED,HIZ,SPEED
+HUD_PICTURE,GÖRÜNTÜ %%%d,PICTURE %d%%
+HUD_ALTITUDE,İRTİFA,ALTITUDE
+HUD_ARMED,MOTOR AÇIK,ARMED
+HUD_DISARMED,MOTOR KAPALI,DISARMED
+MSG_PRESS_ARM,Motorları açmak için %s,Press %s to arm
+MSG_RAISE_THROTTLE,Kalkış için gazı yükselt,Raise throttle to take off
+MSG_CRASHED,Çarpışma,Crash
+MSG_CRASHED_HELP,%s ile düzelt · %s ile başlangıca dön,%s to turn upright · %s to restart
+MSG_THROTTLE_HIGH,Önce gazı sıfıra indir,Lower the throttle first
+MSG_ON_BACK,Roll veya yaw çubuğunu yana it: drone kendini çevirir · %s ile düzelt · %s ile başa dön,Push roll or yaw to one side: the drone rolls over · %s to turn upright · %s to restart
+MSG_FLIPPED,Drone ters. Önce düzelt.,The drone is upside down. Turn it upright first.
+MSG_OUT_OF_BOUNDS,Uçuş alanının dışına çıktın,You left the flying area
+MSG_BATTERY_LOW,Batarya zayıf,Battery low
+MSG_BATTERY_EMPTY,Batarya bitti,Battery empty
+MSG_DEVICE_LOST,Kontrolcü bağlantısı koptu,Controller disconnected
+VIEW_FPV,FPV kamera,FPV camera
+VIEW_CHASE,Takip kamerası,Chase camera
+VIEW_INSPECT,İnceleme kamerası,Inspection camera
+MENU_ACADEMY,Eğitim Akademisi,Training Academy
+MENU_RACE,Yarış Modu,Race Mode
+MENU_WORKSHOP,Drone Atölyesi,Drone Workshop
+MENU_MAPS,Harita Seçimi,Map Selection
+MENU_STATS,Uçuş İstatistikleri,Flight Statistics
+MENU_CONTROLLER,Kumanda,Controller
+MENU_PILOT,Pilot,Pilot
+MENU_DEVELOPERS,GELİŞTİRİCİLER,DEVELOPERS
+MENU_EDITOR,Parkur Editörü,Track Editor
+MAP_PARK_INFO,"Çimenlik uçuş alanı, orman, binalar ve yarış kapıları.","Open flying field, forest, buildings and racing gates."
+MAP_INDUSTRIAL,Sanayi Eğitim Sahası,Industrial Training Area
+MAP_INDUSTRIAL_INFO,"Depolar, silolar, vinç ve farklı yüksekliklerde yapılar.","Warehouses, silos, a crane and structures at many heights."
+MAP_HALL,Eğitim Salonu,Training Facility
+MAP_HALL_INFO,"Rüzgârsız, geniş kapalı salon. Yeni başlayanlar için.",Large indoor hall without wind. For beginners.
+MAP_INDOOR_NOTE,Kapalı salonda hava durumu ve rüzgâr etkisizdir.,Weather and wind have no effect in the indoor hall.
+MAP_WEATHER,Hava durumu,Weather
+WEATHER_CLEAR,Açık,Clear
+WEATHER_OVERCAST,Kapalı,Overcast
+WEATHER_SUNSET,Gün batımı,Sunset
+WEATHER_MIST,Sisli,Mist
+WEATHER_NIGHT,Gece,Night
+MAP_STADIUM,Gece Stadyumu,Night Stadium
+MAP_STADIUM_INFO,"Projektörler altında tribünlü yarış arenası.","Race arena with stands under floodlights."
+MAP_CANYON,Çöl Kanyonu,Desert Canyon
+MAP_CANYON_INFO,"Kaya kemerleri, eski maden ve ahşap demiryolu köprüsü.","Rock arches, an old mine and a timber railway bridge."
+MAP_MOUNTAIN,Karlı Dağ,Snowy Mountain
+MAP_MOUNTAIN_INFO,"Kayak pisti, çalışan teleferik, dağ evleri ve kar yağışı.","Ski slope, running cable car, chalets and falling snow."
+MAP_COSB,Çerkezköy OSB Lisesi,Çerkezköy OSB School
+MAP_COSB_INFO,"Özel Çerkezköy OSB Mesleki ve Teknik Anadolu Lisesi: ön bahçe, halı saha ve basketbol sahası.","Çerkezköy OSB Vocational High School: forecourt, football cage and basketball court."
+MAP_COSB_ULTRA,ÇOSB MTAL Ultra,ÇOSB MTAL Ultra
+MAP_COSB_ULTRA_INFO,"Aynı okul ve aynı parkur; ayrıntılı ön giriş, kuleler ve doğu cephesi. Güçlü bilgisayarlar için.","The same school and the same course with a detailed entrance, towers and east side. For powerful computers."
+TRACK_COSB_LAP,Okul Turu,School Lap
+MAP_FARM,Köy ve Çiftlik,Village Farm
+MAP_FARM_INFO,"Dönen değirmenler, rüzgâr türbinleri, ambar ve ayçiçekleri.","Turning mills, wind turbines, a barn and sunflowers."
+MAP_AIRFIELD,Havaalanı,Airfield
+MAP_AIRFIELD_INFO,"Pist, yolcu uçağı, hangarlar ve tur atan bir uçak.","Runway, a jet, hangars and an aeroplane flying circuits."
+MAP_ANCIENT,Antik Kent,Ancient City
+MAP_ANCIENT_INFO,"Sütunlu cadde, tapınak, tiyatro ve iki katlı su kemeri.","Colonnaded street, temple, theatre and a two-storey aqueduct."
+TRACK_FARM_FIELDS,Tarla Turu,Field Lap
+TRACK_BANDO_RUN,Harabe Turu,Ruin Run
+TRACK_AIRFIELD_RUNWAY,Pist Turu,Runway Lap
+TRACK_ANCIENT_RUINS,Harabe Turu,Ruins Run
+MAP_CITY,Şehir Merkezi,City Centre
+MAP_CITY_INFO,"Gökdelenler, inşaat alanı ve içinden geçilen bina.","Towers, a building site and a block to fly through."
+MAP_HARBOUR,Konteyner Limanı,Container Port
+MAP_HARBOUR_INFO,"Dev vinçler, yük gemisi, konteyner labirenti ve fener.","Huge cranes, a freighter, a container maze and a lighthouse."
+MAP_CAMPUS,Okul Kampüsü,School Campus
+MAP_CAMPUS_INFO,"Sonbaharda okul binası, spor sahaları ve pratik alanı.","School building, sports fields and practice area in autumn."
+MAP_BANDO,Terk Edilmiş Tesis,Abandoned Works
+MAP_BANDO_INFO,"Beş katlı harabe, kırık camlar, tuğla salon, hangar, borular ve vinç. Bina içinden geçmek için.","A five-storey ruin, broken glass, a brick hall, a hangar, pipes and a crane. Made for flying through buildings."
+MAP_GARAGE,Kapalı Otopark,Car Park
+MAP_GARAGE_INFO,"Alçak tavanlı üç kat, sütunlar ve ortada boşluk.","Three low storeys, pillars and a shaft in the middle."
+TRACK_CITY_CIRCUIT,Şehir Turu,City Circuit
+TRACK_HARBOUR_DOCKS,Rıhtım Parkuru,Dockside
+TRACK_CAMPUS_LAP,Kampüs Turu,Campus Lap
+TRACK_GARAGE_LOOP,Otopark Turu,Garage Loop
+TRACK_CANYON_RUN,Kanyon Turu,Canyon Run
+TRACK_MOUNTAIN_SLALOM,Dağ Slalomu,Mountain Slalom
+TRACK_STADIUM_NIGHT,Gece Yarışı,Night Race
+MAP_WIND,Rüzgâr hızı,Wind speed
+MAP_WIND_DIRECTION,Rüzgâr yönü,Wind direction
+WIND_AWAY,İleri doğru,Tailwind
+WIND_RIGHT,Sağa doğru,Towards the right
+WIND_TOWARDS,Sana doğru,Headwind
+WIND_LEFT,Sola doğru,Towards the left
+MAP_GUSTS,Rüzgâr hamlesi,Gusts
+MAP_FLY,Uçuşa Başla,Start Flying
+DRONE_RACING,Racing 5″,Racing 5″
+DRONE_MICRO,Micro 75 mm,Micro 75 mm
+DRONE_FREESTYLE_INFO,Dengeli ve çevik. Her tür uçuş için genel amaçlı.,Balanced and responsive. A general-purpose setup.
+DRONE_RACING_INFO,Yüksek ivme ve hızlı dönüş. Deneyimli pilotlar için.,High acceleration and fast rotation. For experienced pilots.
+DRONE_MICRO_INFO,Hafif ve korumalı pervaneli. Başlangıç için en uygunu.,"Light, with guarded propellers. The best choice to start with."
+FRAME_MICRO_DUCTED,Korumalı micro,Ducted micro
+FRAME_MICRO_OPEN,Açık micro,Open micro
+FRAME_FREESTYLE_X,Freestyle X,Freestyle X
+FRAME_RACE_X,Yarış X,Race X
+FRAME_CRUISER,Uzun menzil,Long range
+TUNE_PARTS,Parçalar,Parts
+TUNE_FRAME,Gövde,Frame
+TUNE_MASS,Ağırlık (bataryasız),Weight without battery
+TUNE_THRUST,Motor itkisi,Motor thrust
+TUNE_RPM,Azami motor devri,Maximum motor RPM
+TUNE_RESPONSE,Motor tepki süresi,Motor response time
+TUNE_BLADES,Pervane kanat sayısı,Propeller blades
+TUNE_PITCH,Pervane hatvesi,Propeller pitch
+TUNE_CELLS,Batarya hücresi,Battery cells
+TUNE_CAPACITY,Batarya kapasitesi,Battery capacity
+TUNE_RATES,ACRO azami dönüş hızı,ACRO maximum rate
+TUNE_RATE_ROLL,Roll hızı,Roll rate
+TUNE_RATE_PITCH,Pitch hızı,Pitch rate
+TUNE_RATE_YAW,Yaw hızı,Yaw rate
+TUNE_PID,PID ayarları,PID gains
+TUNE_RESET,Orijinal Ayarlara Sıfırla,Reset to Original Settings
+TUNE_ORIGINAL,Orijinal ayarlarda,Original settings
+TUNE_RESET_OK,Sıfırla,Reset
+TUNE_RESET_CONFIRM,"%s orijinal ayarlarına dönsün mü? Bu drone'da yaptığın değişiklikler silinir.",Return %s to its original settings? Your changes to this drone will be lost.
+STAT_MASS_G,Toplam ağırlık,Total weight
+STAT_THRUST_RATIO,İtki / ağırlık,Thrust to weight
+STAT_HOVER_PERCENT,Asılı gaz,Hover throttle
+STAT_FLIGHT_MINUTES,Asılı süre,Hover time
+STAT_TOP_SPEED_KMH,Azami hız,Top speed
+INPUT_DEVICE,Cihaz,Device
+INPUT_AXIS,Eksen,Axis
+INPUT_BUTTON,Düğme,Button
+INPUT_BUTTONS,Düğmeler,Buttons
+INPUT_ALL_AXES,Tüm eksenler,All axes
+INPUT_KEYBOARD_NOTE,Bir gamepad ya da USB kumanda bağla. Bağlandığında burada kanal eşleme ve kalibrasyon ayarları açılır. Klavye tuşları sabittir; listesi duraklatma menüsünde.,Connect a gamepad or USB radio. Channel mapping and calibration appear here once it is connected. Keyboard keys are fixed and listed in the pause menu.
+INPUT_NO_AXES,"Kumanda bağlı ama çubuk sinyali gelmiyor. Bir çubuğu oynat. Bu yazı kaybolmazsa kumandada (EdgeTX) Model Ayarları > USB Joystick bölümünü aç, modu Classic yap ve kabloyu çıkarıp yeniden tak.","The controller is connected but sends no stick signal. Move a stick. If this message stays, open Model Settings > USB Joystick on the radio (EdgeTX), set the mode to Classic and reconnect the cable."
+INPUT_SHARED_AXIS,İki kanal aynı ekseni kullanıyor: %s ve %s. Kurulum Sihirbazı'nı çalıştır.,Two channels use the same axis: %s and %s. Run the Setup Wizard.
+MSG_NO_AXES,Kumandadan çubuk sinyali gelmiyor. Ayarlar > Kumanda bölümüne bak.,No stick signal from the controller. See Settings > Controller.
+INPUT_THROTTLE_MODE,Gaz çubuğu tipi,Throttle stick type
+THROTTLE_CENTERING,Ortaya dönen,Self-centring
+THROTTLE_FULL,Yerinde kalan,Stays in place
+INPUT_INVERT,Yönü ters çevir,Reverse direction
+INPUT_DEADZONE,Ölü bölge,Deadzone
+INPUT_EXPO,Expo,Expo
+INPUT_SENSITIVITY,Hassasiyet,Sensitivity
+INPUT_ACTIONS,Düğmeler ve anahtarlar,Buttons and switches
+INPUT_AS_SWITCH,   Anahtar konumunu izle,   Follow switch position
+INPUT_PRESS_NOW,Şimdi bas,Press now
+INPUT_UNASSIGNED,Atanmadı,Not assigned
+PROFILE_SAVED,Kayıtlı profiller,Saved profiles
+PROFILE_CHOOSE,Profil seç,Choose profile
+PROFILE_NAME,Profil adı,Profile name
+PROFILE_SAVE,Profili Kaydet,Save Profile
+PROFILE_DEFAULT,Varsayılan Eşleme,Default Mapping
+WIZARD_START,Kurulum Sihirbazı,Setup Wizard
+WIZARD_NEXT,Devam,Continue
+WIZARD_CANCEL,Vazgeç,Cancel
+WIZARD_REST,Çubukları serbest bırak,Release the sticks
+WIZARD_REST_HELP,Çubuklar ortada dursun. RC kumandada gaz çubuğunu en aşağı indir. Hazır olunca Devam'a bas.,"Leave the sticks centred. On an RC radio, pull the throttle all the way down. Press Continue when ready."
+WIZARD_RANGE,İki çubuğu da köşelere kadar çevir,Move both sticks to every corner
+WIZARD_RANGE_HELP,"Her çubukla birkaç tam daire çiz, sonra bırak. Algılanan eksen: %d / 4","Make a few full circles with each stick, then release. Axes detected: %d / 4"
+WIZARD_THROTTLE,Gazı en yukarı it ve tut,Push the throttle fully up and hold
+WIZARD_YAW,Yaw'ı en sağa it ve tut,Push yaw fully right and hold
+WIZARD_PITCH,Pitch'i en ileri it ve tut,Push pitch fully forward and hold
+WIZARD_ROLL,Roll'u en sağa it ve tut,Push roll fully right and hold
+WIZARD_HOLD,Çubuk dolunca sıradaki adıma geçilir.,The next step starts when the bar is full.
+WIZARD_RELEASE,Önce çubukları serbest bırak.,Release the sticks first.
+SET_AUDIO,Ses,Audio
+SET_VOLUME_MASTER,Genel ses,Master volume
+SET_VOLUME_MOTOR,Motor ve pervane,Motors and propellers
+SET_VOLUME_AMBIENCE,Rüzgâr,Wind
+SET_VOLUME_EFFECTS,Efektler,Effects
+SET_VOLUME_UI,Menü sesleri,Menu sounds
+SET_RESOLUTION,Pencere boyutu,Window size
+SET_MOTION_EFFECTS,Hız efekti,Speed effect
+PAUSE_END,Uçuşu Bitir,End Flight
+PAUSE_RESTART_RACE,Yarışı Yeniden Başlat,Restart Race
+PAUSE_RESTART_LESSON,Dersi Yeniden Başlat,Restart Lesson
+MSG_CRASHED_RACE,%s ile son kapıdan devam et (+3 sn) · %s ile yeniden başlat,%s to continue from the last gate (+3 s) · %s to restart
+LESSON_PROGRESS,%s: %d / %d ders tamamlandı,%s: %d of %d lessons completed
+LESSON_PAR,Hedef süre %d sn,Target time %d s
+LESSON_GOALS,HEDEFLER,GOALS
+LESSON_START,Derse Başla,Start Lesson
+LESSON_NOT_TRIED,Bu dersi henüz denemedin.,You have not tried this lesson yet.
+LESSON_BEST,En iyi puan %d · %d deneme,Best score %d · %d attempts
+TRACK_PARK_BEGINNER,Park Başlangıç,Park Beginner
+TRACK_PARK_FOREST,Park Turu,Park Tour
+TRACK_HALL_SPRINT,Salon Sprint,Hall Sprint
+TRACK_INDUSTRIAL,Sanayi Sahası,Industrial Yard
+RACE_LAPS,Tur sayısı,Laps
+RACE_OPPONENT,Bilgisayar rakip sayısı,Computer rivals
+RACE_RIVALS_0,Yok,None
+RACE_LEVEL,Rakip seviyesi,Rival level
+RACE_GHOST,Kendi en iyi turunun hayaleti,Ghost of my best lap
+TRACK_DAILY,Günün Parkuru,Track of the Day
+TRACK_RANDOM,Rastgele Parkur,Random Track
+CUP_START,Şampiyona Başlat,Start a Championship
+CUP_ITEM,%s   (%d yarış),%s   (%d races)
+CUP_BEST,"   en iyi: %d.","   best: %d."
+CUP_ROOKIE,Çaylak Kupası,Rookie Cup
+CUP_CITY,Beton Kupası,Concrete Cup
+CUP_EXTREME,Ekstrem Kupa,Extreme Cup
+CUP_RACE,"%s, yarış %d / %d","%s, race %d of %d"
+CUP_PLACE,%d. sıra,Place %d
+CUP_STANDINGS,Puan durumu,Standings
+CUP_OVER,%s bitti,%s is over
+CUP_WON,Şampiyon oldun!,You are the champion!
+CUP_NEXT,Sonraki Yarış,Next Race
+CUP_YOU,Sen,You
+CUP_RIVAL_1,Kartal,Eagle
+CUP_RIVAL_2,Şahin,Hawk
+CUP_RIVAL_3,Atmaca,Falcon
+RESULT_NEW_BEST_PLACE,Yeni en iyi derecen!,Your best place yet!
+RACE_RULES,"Kapılardan sırayla ve işaretli yönde geç. Her çarpma +2 saniye, kapıdan devam etme +3 saniyedir.","Pass the gates in order and in the marked direction. Each collision adds 2 seconds, continuing from a gate adds 3."
+RACE_START,Yarışa Başla,Start Race
+RACE_INFO,%s   ·   %d kapı   ·   yaklaşık %d m,%s   ·   %d gates   ·   about %d m
+RACE_BEST,En iyi turun: %s,Your best lap: %s
+RACE_NO_BEST,Bu parkurda henüz tur derecen yok.,You have no lap time on this track yet.
+RACE_STATUS,TUR %d / %d   ·   KAPI %d / %d,LAP %d / %d   ·   GATE %d / %d
+RACE_POSITION,%d. SIRA,POSITION %d
+RACE_LAP,Tur: %s,Lap: %s
+RACE_LAP_BEST,En iyi tur: %s,Best lap: %s
+RACE_PENALTY,+%d saniye ceza,+%d second penalty
+RACE_WRONG_WAY,Ters yön,Wrong way
+RACE_GO,BAŞLA,GO
+LAN_TITLE,Sınıf Yarışı,Class Race
+LAN_CREATE,Oda Kur,Open a Room
+LAN_ROOMS,Açık odalar,Open rooms
+LAN_SEARCHING,Ağdaki odalar aranıyor…,Looking for rooms in the network…
+LAN_JOINING,Odaya bağlanılıyor…,Joining the room…
+LAN_JOIN,Katıl,Join
+LAN_BY_ADDRESS,ODA GÖRÜNMÜYORSA ADRESİNİ YAZ,TYPE ITS ADDRESS IF A ROOM IS MISSING
+LAN_ROOM,%s   ·   %d / %d pilot,%s   ·   %d / %d pilots
+LAN_RACING,yarış sürüyor,race in progress
+LAN_OTHER_VERSION,farklı sürüm (%s),other version (%s)
+LAN_HELP,"Bilgisayarların aynı ağda olması yeter, internet gerekmez. Bir kişi oda kurar, diğerleri katılır.","The computers only need to share a network, not the internet. One person opens a room, the others join."
+LAN_OWN_ROOM,Senin odan,Your room
+LAN_ROOM_OF,%s odası,Room of %s
+LAN_YOUR_ADDRESS,Pilotlar odanı listede görür. Görmeyenler bu adresi yazsın: %s,Pilots see your room in their list. If not they can type this address: %s
+LAN_NO_NETWORK,Bu bilgisayar bir ağa bağlı görünmüyor.,This computer does not seem to be on a network.
+LAN_WAIT_FOR_OWNER,Oda sahibi yarışı başlatınca otomatik katılacaksın.,You join automatically when the owner starts the race.
+LAN_RACE_RUNS,Yarış sürüyor. Bitince yenisi başlatılabilir.,A race is running. The next one can start when it is over.
+LAN_PILOTS,PİLOTLAR,PILOTS
+LAN_YOU,sen,you
+LAN_TRACK,Parkur,Track
+LAN_SAME_DRONE,Herkes aynı drone ile uçsun,Everybody flies the same drone
+LAN_OWNER_FLIES,Ben de uçuyorum,I fly too
+LAN_START,Yarışı Başlat,Start the Race
+LAN_END_RACE,Yarışı Bitir,End the Race
+LAN_LEAVE,Odadan Çık,Leave the Room
+LAN_TO_ROOM,Odaya Dön,Back to the Room
+LAN_GIVE_UP,Yarıştan Çık,Leave the Race
+LAN_PAUSE_NOTE,"Yarış sürüyor, diğer pilotlar uçmaya devam ediyor.","The race goes on, the other pilots keep flying."
+LAN_WAITING_OTHERS,Diğer pilotlar bekleniyor,Waiting for the other pilots
+LAN_OTHERS_FLY,Diğerleri uçuyor. Sıralama değişebilir.,Others are still flying. The order may change.
+LAN_ENDED,Yarış bitti,The race is over
+LAN_PLACE_LOBBY,odada,in the room
+LAN_PLACE_LOADING,harita yükleniyor,loading the map
+LAN_PLACE_READY,hazır,ready
+LAN_PLACE_FLYING,%d kapı geçti,%d gates passed
+LAN_PLACE_GONE,yarıştan çıktı,left the race
+LAN_CLOSED,Oda kapandı ya da bağlantı koptu.,The room was closed or the connection was lost.
+LAN_ERR_PORT,Oda açılamadı. Bu bilgisayarda başka bir oda açık olabilir.,The room could not be opened. Another one may be open on this computer.
+LAN_ERR_ADDRESS,Bu bir ağ adresi değil. Örnek: 192.168.1.20,This is not a network address. Example: 192.168.1.20
+LAN_ERR_NO_ANSWER,Odadan yanıt gelmedi. Aynı ağda mısınız? Güvenlik duvarı FPV Academy'ye izin vermeli.,The room did not answer. Are you on the same network? The firewall must allow FPV Academy.
+LAN_ERR_VERSION,Oda başka bir FPV Academy sürümü kullanıyor. Senin sürümün: %s,The room uses another version of FPV Academy. Your version: %s
+LAN_ERR_FULL,Oda dolu.,The room is full.
+LAN_ERR_ALONE,Odada uçacak kimse yok.,There is nobody in the room to fly.
+MSG_CRASHED_SHARED,%s ile son kapıdan devam et (+3 sn),%s to continue from the last gate (+3 s)
+RACE_TOTAL_FOR,%d tur %s,%d laps %s
+RESULT_RETRY,Tekrar Dene,Try Again
+RESULT_NEXT,Sonraki Ders,Next Lesson
+RESULT_MENU,Menüye Dön,Back to Menu
+RESULT_FLIGHT,Uçuş Özeti,Flight Summary
+RESULT_SCORE,%d puan,%d points
+RESULT_PASSED,Ders tamamlandı.,Lesson completed.
+RESULT_FAILED,Geçmek için en az %d puan gerekiyor.,You need at least %d points to pass.
+RESULT_NEW_BEST,Yeni en iyi puanın!,Your new best score!
+RESULT_NEW_RECORD,Yeni rekor!,New record!
+RESULT_WON,Yarışı kazandın.,You won the race.
+RESULT_PLACE,%d. sırada bitirdin (%d drone).,You finished in place %d of %d.
+RESULT_TIME,Süre,Time
+RESULT_ACCURACY,Hassasiyet,Accuracy
+RESULT_BEST_LAP,En iyi tur,Best lap
+RESULT_LAP,%d. tur,Lap %d
+RESULT_PENALTY,Ceza,Penalty
+RESULT_CHECKPOINTS,Geçilen kapı,Gates passed
+STATS_SUMMARY,Özet,Summary
+STATS_HISTORY,Uçuş Geçmişi,Flight History
+STATS_RACES,Yarış Dereceleri,Race Times
+STATS_CLASS,Öğrenciler,Students
+STATS_FLIGHTS,Uçuş sayısı,Flights
+STATS_TIME,Uçuş süresi,Flight time
+STATS_DISTANCE,Mesafe,Distance
+STATS_MAX_SPEED,Azami hız,Maximum speed
+STATS_AVG_SPEED,Ortalama hız,Average speed
+STATS_MAX_ALTITUDE,Azami irtifa,Maximum altitude
+STATS_COLLISIONS,Çarpma,Collisions
+STATS_LESSONS,Tamamlanan ders,Lessons completed
+STATS_AVG_SCORE,Ortalama ders puanı,Average lesson score
+STATS_LESSON_SCORES,Ders puanları,Lesson scores
+STATS_EMPTY,Henüz kayıt yok.,Nothing recorded yet.
+STATS_CLASS_NOTE,Bütün kayıtlar yalnızca bu bilgisayarda tutulur. Uçuşlar seçili öğrenciye yazılır.,All records stay on this computer. Flights are recorded for the selected student.
+COL_LESSON,DERS,LESSON
+COL_SCORE,PUAN,SCORE
+COL_ATTEMPTS,DENEME,ATTEMPTS
+COL_DATE,TARİH,DATE
+COL_ACTIVITY,TÜR,TYPE
+COL_TIME,SÜRE,TIME
+COL_MAX,AZAMİ KM/H,MAX KM/H
+COL_AVG,ORT. KM/H,AVG KM/H
+COL_ALTITUDE,İRTİFA M,ALTITUDE M
+COL_COLLISIONS,ÇARPMA,COLLISIONS
+COL_TRACK,PARKUR,TRACK
+COL_BEST_LAP,EN İYİ TUR,BEST LAP
+COL_BEST_TOTAL,EN İYİ TOPLAM,BEST TOTAL
+COL_RACES,YARIŞ,RACES
+COL_STUDENT,ÖĞRENCİ,STUDENT
+COL_LESSONS,DERSLER,LESSONS
+COL_AVG_SCORE,ORT. PUAN,AVG SCORE
+COL_FLIGHTS,UÇUŞ,FLIGHTS
+COL_MINUTES,DAKİKA,MINUTES
+COL_LAST_FLIGHT,SON UÇUŞ,LAST FLIGHT
+ACTIVITY_FREE,Serbest,Free
+ACTIVITY_LESSON,Ders,Lesson
+ACTIVITY_RACE,Yarış,Race
+STUDENT_ACTIVE,Seçili,Selected
+STUDENT_SELECT,Seç,Select
+STUDENT_NAME,Öğrenci adı ya da takma adı,Student name or nickname
+STUDENT_ADD,Öğrenci Ekle,Add Student
+STUDENT_EXPORT,CSV Kaydet,Save CSV
+STUDENT_EXPORTED,Kaydedildi: %s,Saved: %s
+STUDENT_DELETE,Öğrenciyi Sil,Delete Student
+STUDENT_DELETE_CONFIRM,%s ve bütün kayıtları kalıcı olarak silinsin mi?,Permanently delete %s and all their records?
+DELETE,Sil,Delete
+GATE_SQUARE,Kare kapı,Square gate
+GATE_ARCH,Kemer,Arch
+GATE_TOWER,İki katlı kapı,Double gate
+GATE_WIDE,Geniş kapı,Wide gate
+EDITOR_NEW,Yeni Parkur Çiz,Create New Track
+EDITOR_EDIT,Düzenle,Edit
+EDITOR_DELETE_TRACK,Parkuru Sil,Delete Track
+EDITOR_DELETE_CONFIRM,"""%s"" kalıcı olarak silinsin mi?","Permanently delete ""%s""?"
+EDITOR_NAME,Parkur adı,Track name
+EDITOR_UNTITLED,Adsız parkur,Untitled track
+EDITOR_OPEN,Kayıtlı parkur aç,Open saved track
+EDITOR_SELECT,Seç,Select
+EDITOR_PLACE,Kapı Koy,Place Gate
+EDITOR_START,Başlangıç,Start
+EDITOR_EARLIER,Öne Al,Earlier
+EDITOR_LATER,Sona Al,Later
+EDITOR_ROTATE_LEFT,Sola Döndür,Rotate Left
+EDITOR_ROTATE_RIGHT,Sağa Döndür,Rotate Right
+EDITOR_RAISE,Yükselt,Raise
+EDITOR_LOWER,Alçalt,Lower
+EDITOR_DELETE,Kapıyı Sil,Delete Gate
+EDITOR_SAVE,Kaydet,Save
+EDITOR_TEST,Dene,Test
+EDITOR_SAVED,Parkur kaydedildi.,Track saved.
+EDITOR_SAVE_FAILED,Kaydedilemedi. Disk alanını ve izinleri kontrol et.,Could not save. Check disk space and permissions.
+EDITOR_DETAILS,Yön %d°   ·   Yükseklik %.2f m,Heading %d°   ·   Height %.2f m
+EDITOR_HELP,"Sol tık: koy, seç, sürükle   ·   Sağ tık: etrafa bak   ·   WASD: gez   ·   Q / E: döndür   ·   R / F: yükselt, alçalt   ·   Delete: sil","Left click: place, select, drag   ·   Right click: look   ·   WASD: move   ·   Q / E: rotate   ·   R / F: raise, lower   ·   Delete: remove"
+TRACK_VALID,Parkur yarışa hazır.,The track is ready to race.
+TRACK_ERR_GATES,En az 3 kapı koy.,Place at least 3 gates.
+TRACK_ERR_START_BOUNDS,Başlangıç noktası uçuş alanının dışında.,The start is outside the flying area.
+TRACK_ERR_GATE_BOUNDS,Bir kapı uçuş alanının dışında.,A gate is outside the flying area.
+TRACK_ERR_SPACING,Art arda gelen iki kapı birbirine çok yakın. En az 5 m bırak.,Two consecutive gates are too close. Leave at least 5 m.
+TRACK_ERR_START_SIDE,"Başlangıç, 1. kapının giriş tarafında ve en az 4 m uzakta olmalı.",The start must be on the entry side of gate 1 and at least 4 m away.
+EDITOR_UNSAVED,Kaydedilmemiş değişiklikler silinsin mi?,Discard unsaved changes?
+EDITOR_DISCARD,Değişiklikleri Sil,Discard Changes
+DRONE_TRAINER,Eğitim 5″,Trainer 5″
+DRONE_TRAINER_INFO,Pervane korumalı ve sakin. Okulda ilk uçuşlar için.,Guarded propellers and calm handling. For first flights at school.
+DRONE_TOOTHPICK,Toothpick 3″,Toothpick 3″
+DRONE_TOOTHPICK_INFO,109 gramlık çevik drone. Dar alanda akrobasi için.,An agile 109-gram drone. For acrobatics in tight spaces.
+DRONE_CINEWHOOP,Sinema 3.5″,Cinewhoop 3.5″
+DRONE_CINEWHOOP_INFO,"Korumalı ve kameralı. Yavaş, akıcı çekimler için.","Ducted, with a camera on board. For slow, flowing shots."
+DRONE_LONGRANGE,Uzun Menzil 7″,Long Range 7″
+DRONE_LONGRANGE_INFO,Büyük batarya ve pervaneler. Uzun ve sakin uçuşlar için.,"Large battery and propellers. For long, relaxed flights."
+DRONE_SPEED,Hız Rekoru,Speed Record
+DRONE_SPEED_INFO,Mermi gövdeli hız makinesi. Yalnızca açık haritalarda uç.,A bullet-shaped speed machine. Fly it only on open maps.
+DRONE_CARGO,Kargo 10″,Cargo 10″
+DRONE_CARGO_INFO,"Yaklaşık 3 kg. Yük taşır, geç tepki verir, erken fren ister.","About 3 kg. Carries loads, reacts slowly, needs early braking."
+DRONE_NANO,Mini Whoop 65 mm,Mini Whoop 65 mm
+DRONE_NANO_INFO,27 gram. Sınıfta ve otoparkta güvenle uçurulacak kadar küçük.,27 grams. Small enough to fly safely in a classroom or car park.
+DRONE_LIGHT,Hafif 3.5″,Lightweight 3.5″
+DRONE_LIGHT_INFO,221 gram. İskelet gövdeli ve çok çevik.,221 grams. Skeleton frame and very nimble.
+DRONE_SCOUT,Kameralı Drone,Camera Drone
+DRONE_SCOUT_INFO,"Sakin ve dengeli. Haritalama, keşif ve düzgün çekim için.","Calm and stable. For mapping, scouting and smooth shots."
+DRONE_RESCUE,Arama Kurtarma 7″,Search and Rescue 7″
+DRONE_RESCUE_INFO,Arama ışıkları ve malzeme kutusu taşır. Uzun süre havada kalır.,Carries search lights and a supply pod. Stays in the air for a long time.
+DRONE_CINELIFT,Sinema Taşıyıcı 8″,Cinelifter 8″
+DRONE_CINELIFT_INFO,Büyük sinema kamerası taşır. Güçlü ama ağır.,Carries a large cinema camera. Powerful but heavy.
+DRONE_SPRAYER,Tarım 13″,Farm 13″
+DRONE_SPRAYER_INFO,"Yaklaşık 4,7 kg. Su deposu ve püskürtme memeleri var, çok ağır tepki verir.","About 4.7 kg. Has a tank and spray nozzles, and reacts very slowly."
+FRAME_NANO_DUCTED,Mini korumalı,Mini ducted
+FRAME_LIGHT_X,Hafif iskelet,Light skeleton
+FRAME_FOLDING,Katlanır gövde,Folding body
+FRAME_RESCUE,Kurtarma gövdesi,Rescue frame
+FRAME_CINELIFT,Taşıyıcı gövde,Lifter frame
+FRAME_SPRAYER,Tarım gövdesi,Farm frame
+FRAME_TOOTHPICK,Toothpick,Toothpick
+FRAME_TRAINER_GUARD,Pervane korumalı,Propeller guards
+FRAME_CINE_DUCTED,Sinema gövdesi,Cinema ducts
+FRAME_LONG_RANGE,Uzun menzil 7″,Long range 7″
+FRAME_BULLET,Mermi gövde,Bullet body
+FRAME_CARGO,Kargo gövdesi,Cargo frame
+MENU_MISSIONS,Görev Modları,Missions
+MISSION_TRICKS,Akrobasi Puanı,Trick Score
+MISSION_TRICKS_INFO,"Takla, ters uçuş, dalış ve dar geçişlerle puan topla. Numaraları 3 saniye içinde zincirle, çarpan büyüsün. Çarparsan bekleyen puan gider.","Score with flips, inverted flight, dives and narrow gaps. Chain tricks within 3 seconds to raise the multiplier. A crash loses the pending points."
+MISSION_BALLOONS,Balon Avı,Balloon Hunt
+MISSION_BALLOONS_INFO,Haritaya dağılmış balonları süre dolmadan patlat. Kalan her saniye bonus getirir.,Pop the balloons scattered over the map before time runs out. Every second left is a bonus.
+MISSION_RINGS,Sonsuz Halkalar,Endless Rings
+MISSION_RINGS_INFO,"Halkalardan sırayla geç. Her halka süre kazandırır, ama kazandığın süre giderek azalır.","Fly through ring after ring. Each one adds time, but less and less of it."
+MISSION_DELIVERY,Kargo Teslimatı,Cargo Delivery
+MISSION_DELIVERY_INFO,"Başlangıçtan paket al, işaretli noktaya götür ve üstünde yavaşla. Yük gerçekten ağırdır: daha çok gaz, daha erken fren ister.","Collect a parcel at the start, bring it to the marked pad and slow down above it. The load is really heavy: more throttle, earlier braking."
+MISSION_RESCUE,Arama Kurtarma,Search and Rescue
+MISSION_RESCUE_INFO,"Kayıp kişileri bul. Hedef gösterilmez; sinyal gücünü ve bip sesini izle. Kişinin üstünde 2,5 saniye bekle.",Find the missing people. No marker is shown: follow the signal strength and the beeps. Hold above a person for 2.5 seconds.
+MISSION_INSPECTION,Denetim Çekimi,Inspection Shots
+MISSION_INSPECTION_INFO,"Yapıların üstündeki numaralı levhaları FPV kamerayla ortala, yaklaş ve sabit tut. Ne kadar düzgün çekersen o kadar puan.","Centre the numbered plates on the structures in the FPV camera, get close and hold still. The cleaner the shot, the higher the score."
+MISSION_LANDING,Hassas İniş,Precision Landing
+MISSION_LANDING_INFO,Giderek küçülen pistlere in. Merkeze yakınlık ve yumuşak temas puan getirir.,Land on pads that keep getting smaller. Accuracy and a soft touch score points.
+MISSION_CHASE,Kovalamaca,Pursuit
+MISSION_CHASE_INFO,"Sarı drone'u takip et. Doğru mesafede kaldığın sürece puan işler, yakınken iki katı.","Follow the yellow drone. Points flow while you keep the right distance, twice as fast when close."
+MISSION_SPEED,Hız Tuzağı,Speed Trap
+MISSION_SPEED_INFO,"İki kapı arasındaki ortalama hızın ölçülür. Üç geçiş hakkın var, en iyisi sayılır.",Your average speed between two gates is measured. You have three runs and the best one counts.
+MISSION_FIRE,Yangın Söndürme,Fire Fighting
+MISSION_FIRE_INFO,"Başlangıçta depoyu doldur, yangının üstünde kal ve suyu boşalt. Dolu depo ağırdır, boşaldıkça drone hafifler. Yarım kalan yangın yeniden büyür.","Fill the tank at the start, stay above the fire and pour. A full tank is heavy and gets lighter as it empties. A fire left half done grows again."
+MISSION_SURVEY,Alan Tarama,Aerial Survey
+MISSION_SURVEY_INFO,"Kırmızı karelerin hepsinin üstünden doğru yükseklikte geç. Düz ve eşit aralıklı hatlar en hızlı yoldur; gerçek haritalama uçuşları da böyledir.","Fly over every red square at the right height. Straight, evenly spaced lines are quickest, just like real survey flights."
+MISSION_PYLONS,Direk Turu,Pylon Turns
+MISSION_PYLONS_INFO,"Kırmızı direğin çevresinde sola, mavi direğin çevresinde sağa dön. Sekiz çizerek iki yöne de temiz viraj almayı öğretir.",Circle the red post to the left and the blue post to the right. The figure of eight teaches clean turns on both sides.
+MISSION_LIMBO,Limbo,Limbo
+MISSION_LIMBO_INFO,"Giderek alçalan çubukların altından geç. Alçak uçuşta gazı çok ince ayarlaman gerekir.",Fly under bars that hang lower and lower. Low flight needs a very fine throttle hand.
+MISSION_DRAWING,Gökyüzü Çizimi,Sky Drawing
+MISSION_DRAWING_INFO,"Noktaları sırayla birleştirip gökyüzüne yıldız, kalp, ev ve sekiz çiz. Drone'un geçtiği yerde ışıklı bir çizgi kalır.","Join the dots in order and draw a star, a heart, a house and an eight in the sky. A glowing line stays where the drone has passed."
+MISSION_LEVEL,Zorluk,Difficulty
+LEVEL_0,Kolay,Easy
+LEVEL_1,Normal,Normal
+LEVEL_2,Zor,Hard
+MISSION_OWN_DRONE,Kendi drone'umla uç,Fly my own drone
+MISSION_DRONE,Önerilen drone: %s,Suggested drone: %s
+MISSION_BEST,En iyi puanın: %d,Your best score: %d
+MISSION_NO_BEST,Bu zorlukta henüz puanın yok.,No score at this difficulty yet.
+MISSION_START,Göreve Başla,Start Mission
+MISSION_OUTDOOR,Bu görev kapalı salonda oynanmaz.,This mission cannot be flown indoors.
+MISSION_DONE,Görev tamamlandı.,Mission complete.
+MISSION_FAILED,Görev yarım kaldı.,Mission not completed.
+MISSION_SCORE_TIME,PUAN %d   ·   SÜRE %d sn,SCORE %d   ·   TIME %d s
+MISSION_TIME_LEFT,Kalan süre %.1f sn,%.1f s left
+MISSION_TIME_BONUS,Süre bonusu,Time bonus
+TRICK_ROLL,Fıçı tonosu,Barrel roll
+TRICK_FLIP,Takla,Flip
+TRICK_LOOP,Power loop,Power loop
+TRICK_SPIN,Tam dönüş,Full spin
+TRICK_INVERTED,Ters uçuş,Inverted flight
+TRICK_LOW_PASS,Alçak geçiş,Low pass
+TRICK_DIVE,Dalış,Dive
+TRICK_GAP,Dar geçiş,Narrow gap
+TRICK_BANKED,Seri tamam x%d,Combo banked x%d
+TRICK_LOST,Seri bozuldu,Combo lost
+TRICK_COMBO,Bekleyen %d   x%d,Pending %d   x%d
+TRICK_HINT,"Numara yap, sonra zincirle","Do a trick, then chain another"
+BALLOON_STATUS,%d / %d balon,%d / %d balloons
+RING_TITLE,HALKA %d   ·   PUAN %d,RING %d   ·   SCORE %d
+DELIVERY_FETCH,Başlangıçta beyaz halkanın üstünde yavaşla ve paketi al,Slow down over the white ring at the start to take a parcel
+DELIVERY_GO,%d / %d. paketi kırmızı halkaya bırak,Drop parcel %d of %d on the red ring
+DELIVERY_PICKED,Paket alındı: %d gram,Parcel attached: %d grams
+DELIVERY_DONE,Teslim edildi,Delivered
+DELIVERY_LOST,Paket düştü. Yenisini al.,Parcel lost. Fetch another one.
+RESCUE_TITLE,BULUNAN %d / %d   ·   SÜRE %d sn,FOUND %d / %d   ·   TIME %d s
+RESCUE_SIGNAL,Sinyal gücü %%%d,Signal strength %d%%
+RESCUE_HOLD,"Kişiyi gördün, üstünde bekle","Person in sight, hold above them"
+RESCUE_FOUND,Kişi bulundu,Person found
+INSPECT_GO,%d / %d. levhayı ortala ve sabit tut,Centre plate %d of %d and hold still
+INSPECT_SHOT,%d. levha çekildi,Plate %d captured
+LANDING_GO,%d / %d. piste in,Land on pad %d of %d
+LANDING_DONE,"Merkeze %d cm, temas %.1f m/s","%d cm off centre, touch %.1f m/s"
+CHASE_GOOD,"Mesafe %.0f m, iyi gidiyorsun","Distance %.0f m, keep it up"
+CHASE_FAR,"Mesafe %.0f m, yaklaş","Distance %.0f m, get closer"
+SPEED_TITLE,GEÇİŞ %d / 3   ·   SÜRE %d sn,RUN %d / 3   ·   TIME %d s
+SPEED_BEST,En iyi %.0f km/h,Best %.0f km/h
+SPEED_HINT,İki kapı arasında tam gaz: %d m,Full throttle between the two gates: %d m
+SPEED_RUN,%d. geçiş: %.0f km/h,Run %d: %.0f km/h
+SPEED_RESULT,En iyi hız,Best speed
+RESULT_TRICKS,Numara sayısı,Tricks
+RESULT_BEST_COMBO,En iyi seri,Best combo
+RESULT_BALLOONS,Patlatılan balon,Balloons popped
+RESULT_RINGS,Geçilen halka,Rings passed
+RESULT_PARCELS,Teslim edilen paket,Parcels delivered
+RESULT_LOAD,Paket ağırlığı,Parcel weight
+RESULT_FOUND,Bulunan kişi,People found
+RESULT_PHOTOS,Çekilen levha,Plates captured
+RESULT_LANDINGS,Başarılı iniş,Landings
+RESULT_CONTACT,Takip oranı,Time in range
+FIRE_FILLED,Depo dolu: %d g su,Tank full: %d g of water
+FIRE_FETCH,Depoyu doldur: başlangıç pistine in,Fill the tank at the start pad
+FIRE_GO,"Yangının üstünde kal: %d / %d söndü","Stay above the fire: %d / %d out"
+FIRE_OUT,Yangın söndü,Fire out
+SURVEY_GO,Taranan alan %%%d,Area covered %d%%
+SURVEY_HEIGHT,Yüksekliği %.1f - %.1f m arasında tut,Keep the height between %.1f and %.1f m
+PYLON_LEFT,%d / %d. kırmızı direğin çevresinde SOLA dön,%d / %d. circle the red post to the LEFT
+PYLON_RIGHT,%d / %d. mavi direğin çevresinde SAĞA dön,%d / %d. circle the blue post to the RIGHT
+PYLON_DONE,Tur %.1f sn,Turn in %.1f s
+LIMBO_GO,"%d / %d. çubuğun altından geç: %d cm","%d / %d. fly under the bar: %d cm"
+LIMBO_DONE,%d cm altından geçtin,Passed under %d cm
+DRAW_NOW,Şimdi çiz: %s,Now draw: %s
+DRAW_GO,"%d / %d. şekil: %s","Figure %d / %d: %s"
+DRAW_DONE,Şekil tamam,Figure complete
+SHAPE_STAR,yıldız,star
+SHAPE_HEART,kalp,heart
+SHAPE_HOUSE,ev,house
+SHAPE_EIGHT,sekiz,eight
+RESULT_FIGURES,Çizilen şekil,Figures drawn
+RESULT_FIRES,Söndürülen yangın,Fires put out
+RESULT_AREA,Taranan alan,Area covered
+RESULT_TURNS,Tamamlanan dönüş,Turns completed
+RESULT_FASTEST_TURN,En hızlı dönüş,Fastest turn
+RESULT_BARS,Geçilen çubuk,Bars passed
+RESULT_LOWEST,En alçak geçiş,Lowest pass
+RESULT_RUNS,Geçiş sayısı,Runs
+PAUSE_RESTART_MISSION,Görevi Yeniden Başlat,Restart Mission
+STATS_MISSIONS,Görev Puanları,Mission Scores
+COL_MISSION,GÖREV,MISSION
+COL_PLAYS,OYNAMA,PLAYS
+ACTIVITY_MISSION,Görev,Mission
+MAP_SALT,Tuz Gölü Hız Pisti,Salt Lake Speed Course
+MAP_SALT_INFO,"Yalnızca azami hız denemesi için: 2 km dümdüz tuz pisti. Ortadaki 200 metrede hızın ölçülür, her dronun rekoru saklanır. ANGLE modunda tam gaz ve tam ileri ver: drone yüksekliğini korur.","Made only for top speed: 2 km of dead straight salt. Your speed is measured over the middle 200 metres and every drone keeps its record. In ANGLE mode give full throttle and full forward: the drone keeps its height."
+MISSION_NOT_HERE,Bu haritada yalnızca Hız Tuzağı görevi oynanır.,Only the Speed Trap mission can be flown on this map.
+COURSE_TITLE,HIZ TESTİ   ·   %s   ·   REKOR %s,SPEED TEST   ·   %s   ·   RECORD %s
+COURSE_HINT,Tam gaz kırmızı kapılara: %d m boyunca ölçülür,Full throttle to the red portals: measured over %d m
+COURSE_LIVE,ÖLÇÜLÜYOR   %d km/h,MEASURING   %d km/h
+COURSE_LAST,Son %d km/h   ·   En yüksek %d km/h,Last %d km/h   ·   Peak %d km/h
+COURSE_TWO_WAY,Gidiş-dönüş %d km/h,Both ways %d km/h
+COURSE_PASS,%d km/h,%d km/h
+COURSE_RECORD,YENİ REKOR   %d km/h,NEW RECORD   %d km/h
+COURSE_WINDY,"%d km/h   (rüzgârlı, rekor sayılmaz)","%d km/h   (windy, not a record)"
+COURSE_IN,ÖLÇÜM BAŞLAR,TIMING STARTS
+COURSE_OUT,ÖLÇÜM BİTER,TIMING ENDS
+COURSE_BOARD_RECORD,REKOR %d km/h,RECORD %d km/h
+COURSE_BOARD_NONE,REKOR YOK,NO RECORD YET
+COURSE_ROW_PASS,Son geçiş (200 m ortalaması),Last pass (200 m average)
+COURSE_ROW_TWO_WAY,Gidiş-dönüş ortalaması,Average of both ways
+COURSE_ROW_RECORD,Bu dronun rekoru,Record of this drone
+MENU_DESIGN,Tasarım,Design
+DESIGN_INTRO,"Kendi haritanı ve kendi drone'unu tasarla. Tasarımların serbest uçuşta, yarışta ve görevlerde kullanılabilir. Dosyaları klasörden kopyalayarak başka bilgisayarlara taşıyabilirsin.","Design your own map and your own drone. Designs can be used in free flight, races and missions. Copy the files from the folder to take them to another computer."
+DESIGN_MAPS,Haritalarım,My maps
+DESIGN_DRONES,Drone'larım,My drones
+DESIGN_NEW_MAP,Yeni Harita,New Map
+DESIGN_NEW_DRONE,Yeni Drone,New Drone
+DESIGN_FLY,Uç,Fly
+DESIGN_COPY,Kopyala,Copy
+DESIGN_COPY_NAME,%s kopyası,Copy of %s
+DESIGN_FOLDER,Klasörü Aç,Open Folder
+DESIGN_EMPTY,Henüz tasarım yok,No designs yet
+DESIGN_NAME,Tasarımın adı,Name of the design
+DESIGN_UNNAMED,Adsız tasarım,Unnamed design
+DESIGN_UNNAMED_MAP,Haritam,My Map
+DESIGN_UNNAMED_DRONE,Drone'um,My Drone
+DESIGN_MAP,Harita Tasarımı,Map Designer
+DESIGN_DRONE,Drone Tasarımı,Drone Designer
+DESIGN_MAP_INFO,Kendi tasarladığın harita.,A map of your own design.
+DESIGN_DRONE_INFO,"Kendi tasarladığın drone. Parçaları tasarım ekranında değişir, uçuş ayarları burada.",A drone of your own design. Its parts are changed in the designer and its handling here.
+DESIGN_EDIT_PARTS,Parçaları Düzenle,Edit Parts
+DESIGN_DONE,Tamam,Done
+DESIGN_BODY,Gövde,Frame
+DESIGN_SIZE,Boyut,Size
+DESIGN_POWER,"Motor, pervane, batarya","Motor, propeller, battery"
+DESIGN_MOTOR,Motor,Motor
+DESIGN_KV,Motor KV değeri,Motor KV
+DESIGN_LOOK,Renkler,Colours
+DESIGN_COLOR_ACCENT,Ana renk,Main colour
+DESIGN_COLOR_BODY,Gövde rengi,Frame colour
+DESIGN_COLOR_LED,LED rengi,LED colour
+DESIGN_EQUIPMENT,Ekipman,Equipment
+DESIGN_HANDLING,Kamera ve dönüş hızı,Camera and rates
+DESIGN_FACTS,Pervane %.1f″  ·  motor %d dev/dk  ·  motor başına %d g itki  ·  motor yükü %d%%  ·  batarya %d g,Propeller %.1f″  ·  motor %d rpm  ·  %d g thrust per motor  ·  motor load %d%%  ·  battery %d g
+DESIGN_WARN_NO_LIFT,Bu drone kalkamaz: itkisi ağırlığından az. Daha büyük motor veya daha hafif parçalar seç.,This drone cannot take off: its thrust is less than its weight. Choose bigger motors or lighter parts.
+DESIGN_WARN_WEAK,Güç az: drone zor kalkar ve ağır tepki verir.,Little power: the drone takes off slowly and reacts sluggishly.
+DESIGN_WARN_MOTOR,"Motor bu pervaneyi çeviremiyor. Daha düşük KV, daha az hücre veya daha büyük motor seç.","The motor cannot turn this propeller fast enough. Choose lower KV, fewer cells or a bigger motor."
+DESIGN_WARN_BATTERY,Batarya iki dakikadan kısa sürede biter. Kapasiteyi artır.,The battery lasts less than two minutes. Increase its capacity.
+DESIGN_WARN_WILD,Çok güçlü: kontrolü zor olabilir.,Very powerful: it may be hard to control.
+PART_ACTION_CAM,Aksiyon kamerası (60 g),Action camera (60 g)
+PART_GPS,GPS modülü (14 g),GPS module (14 g)
+PART_ANTENNA,Uzun menzil anteni (11 g),Long range antenna (11 g)
+PART_LEGS,İniş takımı (32 g),Landing legs (32 g)
+PART_LED_STRIP,LED şerit (9 g),LED strip (9 g)
+PART_THERMAL_CAM,Termal kamera (125 g),Thermal camera (125 g)
+PART_PARCEL,Kargo kutusu (400 g),Parcel (400 g)
+HUE_SAME,Ana renkle aynı,Same as main colour
+HUE_RED,Kırmızı,Red
+HUE_ORANGE,Turuncu,Orange
+HUE_YELLOW,Sarı,Yellow
+HUE_GREEN,Yeşil,Green
+HUE_CYAN,Turkuaz,Cyan
+HUE_BLUE,Mavi,Blue
+HUE_PURPLE,Mor,Purple
+HUE_PINK,Pembe,Pink
+HUE_WHITE,Beyaz,White
+HUE_BLACK,Siyah,Black
+HUE_CARBON,Karbon,Carbon
+MAP_DELETED,Silinmiş harita,Deleted map
+MAPEDIT_TAB_OBJECTS,Nesneler,Objects
+MAPEDIT_TAB_GROUND,Zemin,Ground
+MAPEDIT_TAB_LAND,Harita,Map
+MAPEDIT_SHAPE,Araziyi şekillendir,Shape the land
+MAPEDIT_PAINT,Boya,Paint
+MAPEDIT_UNDO,Geri Al,Undo
+MAPEDIT_REDO,Yinele,Redo
+MAPEDIT_TEST,Kaydet ve Uç,Save and Fly
+MAPEDIT_DUPLICATE,Çoğalt,Duplicate
+MAPEDIT_SNAP,1 m ızgaraya oturt,Snap to 1 m grid
+MAPEDIT_HINT_PLACE,"Haritaya tıklayıp yerleştir. Q / E döndürür, tekerlek boyutlandırır, Esc bırakır.","Click on the map to place it. Q / E turn, the wheel resizes, Esc stops."
+MAPEDIT_HINT_SELECT,Listeden bir nesne seç ya da haritadaki bir nesneye tıkla.,Choose an object from the list or click one on the map.
+MAPEDIT_HELP,"WASD hareket  ·  Sağ tuş basılı bak  ·  Shift hızlı
+Sol tık yerleştir / seç / sürükle  ·  Tekerlek boyut
+Q / E döndür  ·  R / F yükselt, alçalt  ·  Delete sil
+Ctrl+Z geri al  ·  Ctrl+Y yinele  ·  Ctrl+D çoğalt","WASD move  ·  Hold right button to look  ·  Shift faster
+Left click place / select / drag  ·  Wheel size
+Q / E turn  ·  R / F raise, lower  ·  Delete remove
+Ctrl+Z undo  ·  Ctrl+Y redo  ·  Ctrl+D duplicate"
+MAPEDIT_FULL_OBJECTS,Haritada en fazla %d nesne olabilir.,A map can hold at most %d objects.
+MAPEDIT_FULL_STROKES,Zemin fırçasının sınırına ulaşıldı.,The limit for ground brushes is reached.
+BRUSH_RAISE,Yükselt,Raise
+BRUSH_LOWER,Alçalt,Lower
+BRUSH_FLAT,Düzleştir,Flatten
+BRUSH_SMOOTH,Yumuşat,Smooth
+BRUSH_PATH,Toprak yol,Dirt path
+BRUSH_PAVED,Asfalt,Asphalt
+BRUSH_LAWN,Kısa çim,Mown lawn
+BRUSH_CLEAN,Boyayı sil,Erase paint
+BRUSH_CLEAR,Ağaçları sil,Remove trees
+BRUSH_RADIUS,Fırça,Brush
+BRUSH_STRENGTH,Güç,Strength
+BRUSH_HELP,"Fareyi basılı tutup sürükle. Düzleştir, ilk dokunduğun yerin yüksekliğini kullanır. Göl yapmak için Harita sekmesinden suyu aç ve zemini alçalt.","Hold the mouse button and drag. Flatten uses the height where you first touch. For a lake, turn on water in the Map tab and lower the ground."
+LAND_THEME,Zemin,Ground
+THEME_MEADOW,Çayır,Meadow
+THEME_AUTUMN,Sonbahar,Autumn
+THEME_DESERT,Çöl,Desert
+THEME_SNOW,Kar,Snow
+LAND_TIME,Hava,Weather
+LAND_RELIEF,Engebe,Relief
+LAND_TREES,Ağaç,Trees
+LAND_WATER,Su,Water
+LAND_LEVEL,Su seviyesi,Water level
+LAND_SHUFFLE,Araziyi Karıştır,Shuffle Land
+LAND_SPAWN,Kalkış Yerini Seç,Choose Start Point
+LAND_HELP,Kalkış yerini seçtikten sonra Q / E ile yönünü değiştir. Bu haritaya yarış parkuru çizmek için Yarış Modu'nda Yeni Parkur Çiz'i seç.,"After choosing the start point, Q / E turn it. To draw a race track on this map, choose Create New Track in Race Mode."
+OBJCAT_GATES,Kapılar,Gates
+OBJCAT_BLOCKS,Yapı blokları,Building blocks
+OBJCAT_TREES,Ağaçlar,Trees
+OBJCAT_BUILDINGS,Binalar,Buildings
+OBJCAT_NATURE,Doğa,Nature
+OBJCAT_VEHICLES,Araçlar,Vehicles
+OBJCAT_STREET,Sokak ve spor,Street and sports
+OBJCAT_INDUSTRY,Sanayi,Industry
+OBJ_WIDTH,Genişlik,Width
+OBJ_HEIGHT,Yükseklik,Height
+OBJ_DEPTH,Derinlik,Depth
+OBJ_SCALE,Boyut,Size
+OBJ_ABOVE,Yerden,Above ground
+OBJ_TURN,Yön,Direction
+OBJ_GATE_SQUARE,Kare kapı,Square gate
+OBJ_GATE_ARCH,Kemer kapı,Arch gate
+OBJ_GATE_TOWER,Çift kapı,Double gate
+OBJ_GATE_START,Start kapısı,Start gate
+OBJ_FLAG,Bayrak,Flag
+OBJ_BOX,Kutu,Box
+OBJ_RAMP,Rampa,Ramp
+OBJ_CYLINDER,Silindir,Cylinder
+OBJ_CONE_BLOCK,Koni blok,Cone block
+OBJ_RING,Halka,Ring
+OBJ_TUNNEL,Tünel,Tunnel
+OBJ_ARCH_BLOCK,Kemer,Arch
+OBJ_PLATFORM,Platform,Platform
+OBJ_OAK,Meşe,Oak
+OBJ_PINE,Çam,Pine
+OBJ_BIRCH,Huş,Birch
+OBJ_POPLAR,Kavak,Poplar
+OBJ_PALM,Palmiye,Palm
+OBJ_LINDEN,Ihlamur,Linden
+OBJ_BUSH,Çalı,Bush
+OBJ_FARMHOUSE,Çiftlik evi,Farmhouse
+OBJ_BARN,Ahır,Barn
+OBJ_CHALET,Dağ evi,Chalet
+OBJ_WINDMILL,Yel değirmeni,Windmill
+OBJ_LIGHTHOUSE,Deniz feneri,Lighthouse
+OBJ_CONTROL_TOWER,Uçuş kulesi,Control tower
+OBJ_WATER_TOWER,Su kulesi,Water tower
+OBJ_GRANDSTAND,Tribün,Grandstand
+OBJ_AQUEDUCT,Su kemeri,Aqueduct
+OBJ_COLUMN,Sütun,Column
+OBJ_COLUMN_BROKEN_A,Kırık sütun,Broken column
+OBJ_RUIN_BLOCK,Harabe taşı,Ruin stones
+OBJ_BOULDER_A,Kaya 1,Boulder 1
+OBJ_BOULDER_B,Kaya 2,Boulder 2
+OBJ_ROCK_ARCH,Kaya kemeri,Rock arch
+OBJ_ROCK_SPIRE,Kaya kulesi,Rock spire
+OBJ_CACTUS_A,Kaktüs 1,Cactus 1
+OBJ_CACTUS_B,Kaktüs 2,Cactus 2
+OBJ_HEDGE,Çit bitkisi,Hedge
+OBJ_SUNFLOWER,Ayçiçeği,Sunflower
+OBJ_HAY_ROUND,Saman balyası,Hay bale
+OBJ_SNOWMAN,Kardan adam,Snowman
+OBJ_CAR,Araba,Car
+OBJ_SUV,Arazi aracı,SUV
+OBJ_VAN,Minibüs,Van
+OBJ_BUS,Otobüs,Bus
+OBJ_TRUCK,Tır,Truck
+OBJ_TRACTOR,Traktör,Tractor
+OBJ_FORKLIFT,Forklift,Forklift
+OBJ_PLANE,Küçük uçak,Small plane
+OBJ_AIRLINER,Yolcu uçağı,Airliner
+OBJ_HELICOPTER,Helikopter,Helicopter
+OBJ_BOAT,Tekne,Boat
+OBJ_CARGO_SHIP,Yük gemisi,Cargo ship
+OBJ_STREET_LAMP,Sokak lambası,Street lamp
+OBJ_TRAFFIC_LIGHT,Trafik ışığı,Traffic light
+OBJ_BUS_STOP,Durak,Bus stop
+OBJ_BILLBOARD,Reklam panosu,Billboard
+OBJ_BENCH,Bank,Bench
+OBJ_LITTER_BIN,Çöp kutusu,Litter bin
+OBJ_BARRIER,Bariyer,Barrier
+OBJ_CONE,Trafik konisi,Traffic cone
+OBJ_GOAL,Kale,Goal
+OBJ_BASKET,Basket potası,Basketball hoop
+OBJ_FLOOD_TOWER,Projektör kulesi,Floodlight tower
+OBJ_CONTAINER,Konteyner,Container
+OBJ_CONTAINER_OPEN,Açık konteyner,Open container
+OBJ_TOWER_CRANE,Kule vinç,Tower crane
+OBJ_HARBOUR_CRANE,Liman vinci,Harbour crane
+OBJ_TURBINE,Rüzgâr türbini,Wind turbine
+OBJ_GENERATOR,Jeneratör,Generator
+OBJ_CHILLER,Soğutma ünitesi,Chiller
+OBJ_HEADFRAME,Maden kulesi,Mine headframe
+OBJ_PALLET_BOXES,Paletli koliler,Boxes on a pallet
+OBJ_BUOY,Şamandıra,Buoy
+COLOR_CAR_RED,Kırmızı,Red
+COLOR_CAR_WHITE,Beyaz,White
+COLOR_CAR_BLACK,Siyah,Black
+COLOR_CAR_SILVER,Gümüş,Silver
+COLOR_CAR_BLUE,Mavi,Blue
+COLOR_CAR_YELLOW,Sarı,Yellow
+COLOR_PAINT_GREEN,Yeşil,Green
+COLOR_CONCRETE,Beton,Concrete
+COLOR_BRICK,Tuğla,Brick
+COLOR_WOOD_LIGHT,Açık ahşap,Light wood
+COLOR_WOOD_DARK,Koyu ahşap,Dark wood
+COLOR_METAL_SHEET,Oluklu sac,Corrugated metal
+COLOR_STEEL,Çelik,Steel
+COLOR_LIMESTONE,Kesme taş,Limestone
+COLOR_ROCK,Kaya,Rock
+COLOR_SANDSTONE,Kum taşı,Sandstone
+COLOR_ASPHALT,Asfalt,Asphalt
+COLOR_FRONT_BRICK,Tuğla bina cephesi,Brick building front
+COLOR_FRONT_WHITE,Beyaz bina cephesi,White building front
+COLOR_FRONT_CREAM,Krem bina cephesi,Cream building front
+COLOR_FRONT_GLASS_BLUE,Cam bina cephesi,Glass building front
+COLOR_PAINT_RED,Kırmızı boya,Red paint
+COLOR_PAINT_WHITE,Beyaz boya,White paint
+COLOR_PAINT_YELLOW,Sarı boya,Yellow paint
+COLOR_PAINT_BLUE,Mavi boya,Blue paint
+COLOR_PAINT_DARK,Siyah boya,Black paint
+COLOR_GATE_FABRIC,Kırmızı-beyaz şerit,Red and white stripes
+COLOR_HEDGE,Yeşil çit,Green hedge
+COLOR_NEON_RED,Kırmızı neon,Red neon
+COLOR_NEON_WHITE,Beyaz neon,White neon
+TEMPLATE_TITLE,Yeni harita,New map
+TEMPLATE_INFO,"Boş araziyle ya da hazır bir örnekle başla. Örnekteki her şeyi değiştirebilir, taşıyabilir ve silebilirsin.","Start with empty land or with a finished example. Everything in an example can be changed, moved and deleted."
+TEMPLATE_EMPTY,Boş arazi,Empty land
+TEMPLATE_RACE,Yarış pisti,Race circuit
+TEMPLATE_OBSTACLES,Engel parkuru,Obstacle course
+TEMPLATE_LAKE,Göl kıyısı,Lakeside
+TEMPLATE_CITY,Şehir,City
+TEMPLATE_FARM,Çiftlik,Farm
+TEMPLATE_DESERT,Çöl üssü,Desert base
+TEMPLATE_SNOW,Karlı köy,Snowy village
+COURSE_BASIC,Temel,Basics
+COURSE_TRICKS,Numaralar,Tricks
+COURSE_EMERGENCY,Arıza,Emergency
+TRICK_SPLIT_S,Split-S,Split-S
+TRICK_COUNT,%s   %d / %d,%s   %d / %d
+TRICK_OTHER,Bu %s oldu. İstenen: %s,That was a %s. Wanted: %s
+REACTION_TIME,Tepki süren: %.2f sn,Your reaction time: %.2f s
+FAULT_BATTERY,BATARYA ZAYIF,BATTERY WEAK
+FAULT_MOTOR,MOTOR ARIZASI,MOTOR FAULT
+FAULT_WIND,ANİ RÜZGÂR,SUDDEN WIND
+FAULT_VIDEO,SİNYAL ZAYIFLIYOR,SIGNAL WEAKENING
+FAULT_SURPRISE,ARIZA!,FAULT!
+DEMO_SKIP,Geçmek için %s,%s to skip
+DEMO_START,"Yüksekte, dengede başla",Start high and level
+DEMO_PUNCH,Kısa ve güçlü gaz,"Short, strong throttle"
+DEMO_ROLL,"Gazı kes, Roll'u tam it","Cut throttle, full roll"
+DEMO_FLIP,"Gazı kes, Pitch'i tam ileri it","Cut throttle, full pitch forward"
+DEMO_CATCH,"Çubuğu bırak, gazla yakala",Let go and catch it with throttle
+DEMO_SPEED,İleri hızlan,Gain speed
+DEMO_PULL,Gazla birlikte Pitch'i geri çek,Pull pitch back with throttle
+DEMO_OVER_TOP,Tepede gazı azalt,Ease the throttle over the top
+DEMO_FORWARD,Yavaşça ileri uç,Fly forward gently
+DEMO_HALF_ROLL,Yarım tonos: sırtüstü dön,Half a roll onto the back
+DEMO_PULL_THROUGH,"Pitch'i geri çek, aşağıdan dön","Pull pitch back, round the bottom"
+DEMO_NOSE_DOWN,"Burnu aşağı ver, gazı kes","Nose down, cut the throttle"
+DEMO_FALL,Düşmeyi bekle,Let it fall
+DEMO_PULL_OUT,"Pitch'i geri çek, gaz ver",Pull back and add throttle
+COLOR_PROP_FRONT,Ön pervane rengi,Front propeller colour
+COLOR_PROP_REAR,Arka pervane rengi,Rear propeller colour
+HUE_FRONT,Öndekiyle aynı,Same as the front
+RESULT_REPLAY,Uçuşu İzle,Watch Replay
+STATS_REPLAYS,Uçuş Tekrarları,Replays
+REPLAY_EMPTY,"Kayıtlı tekrar yok. Uçuştan sonra Uçuşu İzle'yi aç, sonra Kaydet'e bas.","No saved replays. After a flight open Watch Replay, then press Save."
+REPLAY_DAMAGED,Bu kayıt açılamadı. Dosya bozuk olabilir.,This replay could not be opened. The file may be damaged.
+REPLAY_DELETE_CONFIRM,Bu tekrar silinsin mi? Geri alınamaz.,Delete this replay? This cannot be undone.
+REPLAY_WATCH,İzle,Watch
+REPLAY_TV,Yayın kamerası,TV camera
+REPLAY_TOP,Kuş bakışı,Top view
+REPLAY_ORBIT,Serbest kamera,Orbit camera
+REPLAY_TRAIL,Uçuş izi,Flight path
+REPLAY_SAVE,Kaydet,Save
+REPLAY_SAVED,Kaydedildi,Saved
+REPLAY_EXIT,Çık,Exit
+REPLAY_PLAY,Oynat,Play
+REPLAY_PAUSE,Duraklat,Pause
+REPLAY_SPEED,Hız: %s,Speed: %s
+REPLAY_HIDDEN,Geri getirmek için H,Press H to bring it back
+REPLAY_KEYS,"Boşluk: oynat / duraklat     ← →: 3 sn atla     ↑ ↓: hız     C: kamera     T: iz     H: paneli gizle     Esc: çık","Space: play / pause     ← →: skip 3 s     ↑ ↓: speed     C: camera     T: path     H: hide panel     Esc: exit"
+COL_FLIGHT,UÇUŞ,FLIGHT
+SET_UPDATE,Güncelleme,Updates
+SET_UPDATES,Yeni sürüm çıkınca,When a new version is out
+UPDATES_ASK,Bana sor,Ask me
+UPDATES_AUTO,Kendisi kursun,Install it by itself
+UPDATES_OFF,Denetleme,Do not check
+SET_VERSION,Kurulu sürüm,Installed version
+SET_UPDATE_CHECK,Yeni sürüm var mı?,Is there a new version?
+SET_UPDATE_NOTE,"Oyun açılışta GitHub'daki sürüm bilgisine bakar. Bilgisayarın ya da pilotlar hakkında bir şey göndermez.","At the start the game reads the release information on GitHub. It sends nothing about your computer or the pilots."
+UPDATE_CHECK_NOW,Şimdi Denetle,Check Now
+UPDATE_SHOW,Güncellemeyi Göster,Show Update
+UPDATE_CHECKING,Denetleniyor...,Checking...
+UPDATE_CURRENT,En yeni sürüm kurulu.,The newest version is installed.
+UPDATE_NOT_HERE,Bu kopya kendini güncelleyemez.,This copy cannot update itself.
+UPDATE_TITLE,Güncelleme Çıktı,Update Available
+UPDATE_FOUND,Sürüm %s çıktı. Sende %s kurulu.,Version %s is out. You have %s.
+UPDATE_ASK,"Kurayım mı? %d MB indirilir, sonra oyun kendisi yeniden açılır. Kayıtların ve ayarların kalır.","Shall I install it? It downloads %d MB, then the game restarts by itself. Your records and settings stay."
+UPDATE_INSTALL,Şimdi Kur,Install Now
+UPDATE_LATER,Sonra,Later
+UPDATE_CANCEL,Vazgeç,Cancel
+UPDATE_RETRY,Yeniden Dene,Try Again
+UPDATE_PAGE,İndirme Sayfası,Download Page
+UPDATE_LOADING,İndiriliyor: %d / %d MB,Downloading: %d / %d MB
+UPDATE_UNPACKING,Kuruluyor. Oyun birazdan yeniden açılacak.,Installing. The game will restart in a moment.
+UPDATE_ERR_OFFLINE,Sunucuya ulaşılamadı. İnternet bağlantısını denetle.,The server could not be reached. Check the internet connection.
+UPDATE_ERR_ANSWER,Sürüm bilgisi okunamadı. Daha sonra yeniden dene.,The release information could not be read. Try again later.
+UPDATE_ERR_DOWNLOAD,İndirme yarım kaldı. Yeniden dene.,The download was interrupted. Try again.
+UPDATE_ERR_DAMAGED,İnen dosya bozuk çıktı ve silindi. Yeniden dene.,The downloaded file was damaged and has been deleted. Try again.
+UPDATE_ERR_FOLDER,Oyunun klasörüne yazılamıyor. Oyunu başka bir klasöre taşı ya da yeni sürümü sayfasından indir.,The folder of the game cannot be written to. Move the game to another folder or download the new version from its page.
+UPDATE_ERR_MOVE,"Önce oyunu Uygulamalar klasörüne taşı, sonra yeniden dene.","Move the game to the Applications folder first, then try again."
+UPDATE_ERR_SPACE,Diskte yeterli yer yok.,There is not enough space on the disk.

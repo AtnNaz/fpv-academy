@@ -1,0 +1,156 @@
+{
+  "id": "figure_eight",
+  "order": 10,
+  "map": "stadium",
+  "drone": "trainer",
+  "mode": "angle",
+  "par_time_s": 85,
+  "title": {
+    "tr": "Sekiz Çizme",
+    "en": "Figure of Eight"
+  },
+  "intro": {
+    "tr": "Sekiz çizerken sırayla iki yöne de dönersin. Virajdan önce hafif yavaşla, burnu gideceğin yöne çevir ve irtifayı gazla koru.",
+    "en": "A figure of eight makes you turn both ways in turn. Slow down a little before the bend, point the nose where you are going and hold height with the throttle."
+  },
+  "goals": {
+    "tr": "İki yöne de temiz dön\nİrtifayı koru\nYumuşak in",
+    "en": "Turn cleanly both ways\nHold your height\nLand softly"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.5,
+      "max": 3.5,
+      "hold_s": 1.5,
+      "text": {
+        "tr": "1.5 ile 3.5 metre arasına çık.",
+        "en": "Climb to between 1.5 and 3.5 metres."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        5,
+        2.5,
+        -6
+      ],
+      "radius": 1.8,
+      "text": {
+        "tr": "Sağ öndeki hedefe git.",
+        "en": "Fly to the target ahead on the right."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        10,
+        2.5,
+        -1
+      ],
+      "radius": 1.8,
+      "text": {
+        "tr": "Sağa doğru dönmeye başla.",
+        "en": "Begin the turn to the right."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        5,
+        2.5,
+        4
+      ],
+      "radius": 1.8,
+      "text": {
+        "tr": "Virajı tamamla.",
+        "en": "Complete the bend."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0,
+        2.5,
+        -1
+      ],
+      "radius": 1.8,
+      "text": {
+        "tr": "Ortadan geç.",
+        "en": "Pass through the middle."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        -5,
+        2.5,
+        -6
+      ],
+      "radius": 1.8,
+      "text": {
+        "tr": "Şimdi diğer yöne: sol öne git.",
+        "en": "Now the other way: ahead on the left."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        -10,
+        2.5,
+        -1
+      ],
+      "radius": 1.8,
+      "text": {
+        "tr": "Sola dönmeyi sürdür.",
+        "en": "Keep turning left."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        -5,
+        2.5,
+        4
+      ],
+      "radius": 1.8,
+      "text": {
+        "tr": "Virajı tamamla.",
+        "en": "Complete the bend."
+      }
+    },
+    {
+      "type": "reach",
+      "at": [
+        0,
+        2.5,
+        -1
+      ],
+      "radius": 1.8,
+      "text": {
+        "tr": "Ortaya dön, sekiz tamam.",
+        "en": "Back to the middle: the eight is done."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 2.5,
+      "text": {
+        "tr": "Başlangıca dön, beyaz halkaya in ve motorları kapat.",
+        "en": "Return, land inside the white ring and disarm."
+      }
+    }
+  ]
+}

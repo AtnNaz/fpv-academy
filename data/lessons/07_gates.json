@@ -1,0 +1,122 @@
+{
+  "id": "gates",
+  "order": 7,
+  "map": "hall",
+  "drone": "micro",
+  "mode": "angle",
+  "par_time_s": 60,
+  "title": {
+    "tr": "Kapıdan Geçiş",
+    "en": "Gate Navigation"
+  },
+  "intro": {
+    "tr": "Kapıya karşıdan ve düz yaklaş. Gözün kapının çerçevesinde değil, içinden geçeceğin boşlukta olsun.",
+    "en": "Approach a gate straight on. Look at the opening you will fly through, not at the frame."
+  },
+  "goals": {
+    "tr": "Beş kapıdan sırayla geç\nÇerçeveye çarpma",
+    "en": "Pass five gates in order\nDo not hit the frames"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 1.4000000000000001,
+      "max": 3.0,
+      "hold_s": 2,
+      "text": {
+        "tr": "Gazı yavaşça artır, yaklaşık 2.2 metreye çık.",
+        "en": "Raise the throttle slowly and climb to about 2.2 metres."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "start",
+      "at": [
+        0,
+        0,
+        -7
+      ],
+      "heading_deg": 0,
+      "text": {
+        "tr": "Geniş kapıdan geç.",
+        "en": "Fly through the wide gate."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "square",
+      "at": [
+        -3,
+        0,
+        -16
+      ],
+      "heading_deg": 15,
+      "text": {
+        "tr": "Sıradaki kapı biraz solda.",
+        "en": "The next gate is slightly left."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "square",
+      "at": [
+        -13,
+        0,
+        -19
+      ],
+      "heading_deg": 90,
+      "text": {
+        "tr": "Sola dön ve kapıdan geç.",
+        "en": "Turn left and pass the gate."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "arch",
+      "at": [
+        -19,
+        0,
+        -10
+      ],
+      "heading_deg": 180,
+      "text": {
+        "tr": "Tekrar sola dön: kemerin içinden geç.",
+        "en": "Turn left again: fly through the arch."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "square",
+      "at": [
+        -11,
+        0,
+        -2
+      ],
+      "heading_deg": 270,
+      "text": {
+        "tr": "Son kapı: başlangıca doğru dön.",
+        "en": "Last gate: turn back towards the start."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 3.0,
+      "text": {
+        "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+        "en": "Land gently inside the white ring and disarm."
+      }
+    }
+  ]
+}

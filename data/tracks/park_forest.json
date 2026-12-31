@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "id": "park_forest",
+  "name": "TRACK_PARK_FOREST",
+  "map": "park",
+  "start": {
+    "position": [
+      0,
+      -8
+    ],
+    "heading_deg": 0
+  },
+  "gates": [
+    {
+      "type": "start",
+      "position": [
+        0,
+        0,
+        -20
+      ],
+      "heading_deg": 0
+    },
+    {
+      "type": "square",
+      "position": [
+        10,
+        0,
+        -58
+      ],
+      "heading_deg": -25
+    },
+    {
+      "type": "arch",
+      "position": [
+        30,
+        0,
+        -92
+      ],
+      "heading_deg": -60
+    },
+    {
+      "type": "square",
+      "position": [
+        60,
+        0,
+        -104
+      ],
+      "heading_deg": -90
+    },
+    {
+      "type": "tower",
+      "position": [
+        92,
+        0,
+        -84
+      ],
+      "heading_deg": -170
+    },
+    {
+      "type": "square",
+      "position": [
+        96,
+        0,
+        -48
+      ],
+      "heading_deg": 165
+    },
+    {
+      "type": "arch",
+      "position": [
+        74,
+        0,
+        -6
+      ],
+      "heading_deg": 100
+    },
+    {
+      "type": "square",
+      "position": [
+        28,
+        0,
+        -4
+      ],
+      "heading_deg": 85
+    }
+  ]
+}

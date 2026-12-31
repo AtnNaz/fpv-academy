@@ -1,0 +1,8 @@
+.godot/
+*.translation
+.DS_Store
+/build/
+/export/
+export_credentials.cfg
+__pycache__/
+*.pyc

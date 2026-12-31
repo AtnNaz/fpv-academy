@@ -1,0 +1,75 @@
+{
+ "id": "fault_motor",
+ "order": 21,
+ "course": "emergency",
+ "map": "park",
+ "drone": "trainer",
+ "mode": "angle",
+ "par_time_s": 80,
+ "title": {
+  "tr": "Motor Güç Kaybediyor",
+  "en": "A Motor Loses Power"
+ },
+ "intro": {
+  "tr": "Bir motor ısınır veya pervanesi hasar görürse itkisi düşer. Uçuş kontrolcüsü bunu diğer motorlarla dengeler ama payı azalır: sert gaz ve sert dönüş drone'u devirir. Yumuşak uç ve in.",
+  "en": "When a motor overheats or its propeller is damaged, it loses thrust. The flight controller makes up for it, but with little to spare: hard throttle and hard turns tip the drone over. Fly gently and land."
+ },
+ "goals": {
+  "tr": "Arızayı fark et\nYumuşak komutlarla uç\nGüvenle in",
+  "en": "Notice the fault\nFly with gentle inputs\nLand safely"
+ },
+ "steps": [
+  {
+   "type": "arm",
+   "text": {
+    "tr": "Motorları aç.",
+    "en": "Arm the motors."
+   }
+  },
+  {
+   "type": "hold",
+   "at": [
+    0,
+    6,
+    -28
+   ],
+   "radius": 3,
+   "hold_s": 2,
+   "text": {
+    "tr": "Kürenin içinde bekle.",
+    "en": "Wait inside the sphere."
+   }
+  },
+  {
+   "type": "hold",
+   "at": [
+    0,
+    6,
+    -28
+   ],
+   "radius": 4,
+   "hold_s": 4,
+   "fault": {
+    "type": "motor",
+    "health": 0.42
+   },
+   "text": {
+    "tr": "Bir motor güç kaybetti! Yumuşak komutlarla 4 saniye dengede kal.",
+    "en": "A motor has lost power! Stay balanced for 4 seconds with gentle inputs."
+   }
+  },
+  {
+   "type": "land",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 4.0,
+   "text": {
+    "tr": "Yavaşça geri dön, halkaya in ve motorları kapat.",
+    "en": "Fly back slowly, land in the ring and disarm."
+   }
+  }
+ ]
+}

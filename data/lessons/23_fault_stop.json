@@ -1,0 +1,53 @@
+{
+ "id": "fault_stop",
+ "order": 23,
+ "course": "emergency",
+ "map": "park",
+ "drone": "trainer",
+ "mode": "angle",
+ "par_time_s": 45,
+ "title": {
+  "tr": "Motor Durdu",
+  "en": "A Motor Has Stopped"
+ },
+ "intro": {
+  "tr": "Dört motorlu drone bir motoru tamamen durunca uçamaz, savrulmaya başlar. Yapılacak tek doğru şey motorları hemen kapatmaktır: dönen pervaneler çarpınca hem insana hem drone'a zarar verir.",
+  "en": "A quad cannot fly when one motor stops completely; it starts to tumble. The only right thing is to disarm at once: spinning propellers hurt people and wreck the drone on impact."
+ },
+ "goals": {
+  "tr": "Güvenli yükseklikte bekle\nMotor durunca hemen kapat\nTepki süreni öğren",
+  "en": "Wait at a safe height\nDisarm at once when a motor stops\nLearn your reaction time"
+ },
+ "steps": [
+  {
+   "type": "arm",
+   "text": {
+    "tr": "Motorları aç.",
+    "en": "Arm the motors."
+   }
+  },
+  {
+   "type": "altitude",
+   "min": 9,
+   "max": 25,
+   "hold_s": 1,
+   "text": {
+    "tr": "9 ile 25 metre arasına çık.",
+    "en": "Climb to between 9 and 25 metres."
+   }
+  },
+  {
+   "type": "cut",
+   "within_s": 2.0,
+   "fault": {
+    "type": "motor",
+    "health": 0.0,
+    "delay_s": 3.5
+   },
+   "text": {
+    "tr": "Elin motor kapatma tuşunda beklesin. Motor durduğu an kapat!",
+    "en": "Keep your finger on the disarm key. Cut the motors the moment one stops!"
+   }
+  }
+ ]
+}

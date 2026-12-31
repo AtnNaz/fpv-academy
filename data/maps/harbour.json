@@ -1,0 +1,140 @@
+{
+ "id": "harbour",
+ "name_key": "MAP_HARBOUR",
+ "info_key": "MAP_HARBOUR_INFO",
+ "spawn": {
+  "position": [
+   0,
+   14
+  ],
+  "heading_deg": 0
+ },
+ "script": "res://scripts/environment/harbour/harbour_environment.gd",
+ "seed": 17,
+ "bounds_radius_m": 200,
+ "ceiling_m": 140,
+ "mission_radius_m": 120,
+ "shape": "coast",
+ "shore_z": -20,
+ "water_level": -1.6,
+ "edge_height": 9,
+ "level_yard": {
+  "half_size": [
+   120,
+   78
+  ],
+  "center": [
+   0,
+   60
+  ]
+ },
+ "vegetation": {
+  "trees": 260,
+  "bushes": 60,
+  "far_trees": 3200,
+  "far_mix": {
+   "pine": 2,
+   "oak": 1
+  }
+ },
+ "sky": {
+  "horizon": "b9cfdc",
+  "fog_color": "b4c8d4"
+ },
+ "flags": [
+  [
+   -80,
+   14
+  ],
+  [
+   88,
+   18
+  ]
+ ],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    40,
+    -3
+   ],
+   "heading_deg": 84.2
+  },
+  {
+   "type": "square",
+   "position": [
+    -18,
+    -3
+   ],
+   "heading_deg": 93.6
+  },
+  {
+   "type": "arch",
+   "position": [
+    -74,
+    4
+   ],
+   "heading_deg": 123.1
+  },
+  {
+   "type": "square",
+   "position": [
+    -86,
+    24
+   ],
+   "heading_deg": -162.1
+  },
+  {
+   "type": "square",
+   "position": [
+    -58,
+    36
+   ],
+   "heading_deg": -101.6
+  },
+  {
+   "type": "tower",
+   "position": [
+    -14,
+    36
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "square",
+   "position": [
+    34,
+    36
+   ],
+   "heading_deg": -86.3
+  },
+  {
+   "type": "arch",
+   "position": [
+    80,
+    30
+   ],
+   "heading_deg": -46.0
+  },
+  {
+   "type": "square",
+   "position": [
+    84,
+    6
+   ],
+   "heading_deg": 34.5
+  }
+ ],
+ "birds": [
+  {
+   "at": [
+    30,
+    26,
+    -60
+   ],
+   "radius": 44,
+   "count": 26,
+   "color": "e9ebee"
+  }
+ ]
+}

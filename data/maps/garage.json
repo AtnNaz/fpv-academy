@@ -1,0 +1,79 @@
+{
+ "id": "garage",
+ "name_key": "MAP_GARAGE",
+ "info_key": "MAP_GARAGE_INFO",
+ "spawn": {
+  "position": [
+   -7,
+   13
+  ],
+  "heading_deg": -90
+ },
+ "script": "res://scripts/environment/garage/garage_environment.gd",
+ "indoor": true,
+ "bounds_half_size_m": [
+  35.8,
+  25.8
+ ],
+ "ceiling_m": 13,
+ "air_top_m": 3.0,
+ "flags": [],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    13
+   ],
+   "heading_deg": -90.1
+  },
+  {
+   "type": "square",
+   "position": [
+    15,
+    12
+   ],
+   "heading_deg": -48.4
+  },
+  {
+   "type": "start",
+   "position": [
+    18,
+    -4
+   ],
+   "heading_deg": 21.3
+  },
+  {
+   "type": "square",
+   "position": [
+    6,
+    -13
+   ],
+   "heading_deg": 71.6
+  },
+  {
+   "type": "start",
+   "position": [
+    -10,
+    -13
+   ],
+   "heading_deg": 119.2
+  },
+  {
+   "type": "square",
+   "position": [
+    -18,
+    0
+   ],
+   "heading_deg": 173.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -14,
+    12
+   ],
+   "heading_deg": -127.8
+  }
+ ]
+}

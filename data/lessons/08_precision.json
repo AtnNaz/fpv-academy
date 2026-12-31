@@ -1,0 +1,112 @@
+{
+  "id": "precision",
+  "order": 8,
+  "map": "hall",
+  "drone": "micro",
+  "mode": "angle",
+  "par_time_s": 85,
+  "title": {
+    "tr": "Hassas Uçuş",
+    "en": "Precision Flying"
+  },
+  "intro": {
+    "tr": "Küçük hedefler küçük hareketler ister. Hedefe yaklaşırken yavaşla, durduktan sonra ince düzeltmeler yap.",
+    "en": "Small targets need small movements. Slow down as you get close, then make fine corrections."
+  },
+  "goals": {
+    "tr": "Küçük kürelerde bekle\nDar alana in",
+    "en": "Hold inside small spheres\nLand in a small ring"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        0,
+        2,
+        -4
+      ],
+      "radius": 0.9,
+      "hold_s": 3,
+      "text": {
+        "tr": "Küçük kürenin içinde 3 saniye kal.",
+        "en": "Stay inside the small sphere for 3 seconds."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        -6,
+        1.4,
+        -8
+      ],
+      "radius": 0.9,
+      "hold_s": 3,
+      "text": {
+        "tr": "Daha alçak küreye geç.",
+        "en": "Move to the lower sphere."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        5,
+        3.5,
+        -10
+      ],
+      "radius": 0.9,
+      "hold_s": 3,
+      "text": {
+        "tr": "Yüksekteki küreye çık.",
+        "en": "Climb to the high sphere."
+      }
+    },
+    {
+      "type": "gate",
+      "gate": "square",
+      "at": [
+        0,
+        0,
+        -15
+      ],
+      "heading_deg": 0,
+      "text": {
+        "tr": "Kapının ortasından geç.",
+        "en": "Pass through the middle of the gate."
+      }
+    },
+    {
+      "type": "hold",
+      "at": [
+        4,
+        2,
+        -6
+      ],
+      "radius": 0.9,
+      "hold_s": 2,
+      "text": {
+        "tr": "Geri dön ve kürede bekle.",
+        "en": "Come back and hold in the sphere."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.2,
+      "text": {
+        "tr": "1 metrelik halkanın içine in ve motorları kapat.",
+        "en": "Land inside the one-metre ring and disarm."
+      }
+    }
+  ]
+}

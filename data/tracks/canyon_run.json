@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "id": "canyon_run",
+ "name": "TRACK_CANYON_RUN",
+ "map": "canyon",
+ "start": {
+  "position": [
+   9,
+   84
+  ],
+  "heading_deg": 18
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    4,
+    0,
+    72
+   ],
+   "heading_deg": -22.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -12,
+    0,
+    32
+   ],
+   "heading_deg": 3.6
+  },
+  {
+   "type": "arch",
+   "position": [
+    0,
+    0,
+    -14
+   ],
+   "heading_deg": 11.6
+  },
+  {
+   "type": "square",
+   "position": [
+    -28,
+    0,
+    -50
+   ],
+   "heading_deg": 60.7
+  },
+  {
+   "type": "tower",
+   "position": [
+    -72,
+    0,
+    -55
+   ],
+   "heading_deg": 105.2
+  },
+  {
+   "type": "square",
+   "position": [
+    -108,
+    0,
+    -28
+   ],
+   "heading_deg": 148.7
+  },
+  {
+   "type": "arch",
+   "position": [
+    -116,
+    0,
+    20
+   ],
+   "heading_deg": -171.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -92,
+    0,
+    68
+   ],
+   "heading_deg": -134.5
+  },
+  {
+   "type": "square",
+   "position": [
+    -42,
+    0,
+    92
+   ],
+   "heading_deg": -91.1
+  }
+ ]
+}

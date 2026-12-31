@@ -1,0 +1,292 @@
+{
+ "id": "airfield",
+ "name_key": "MAP_AIRFIELD",
+ "info_key": "MAP_AIRFIELD_INFO",
+ "spawn": {
+  "position": [
+   -22,
+   20
+  ],
+  "heading_deg": 0
+ },
+ "script": "res://scripts/environment/airfield/airfield_environment.gd",
+ "seed": 71,
+ "bounds_radius_m": 225,
+ "ceiling_m": 150,
+ "mission_radius_m": 110,
+ "far_hills": [
+  20,
+  100
+ ],
+ "level_yard": {
+  "center": [
+   30,
+   0
+  ],
+  "half_size": [
+   92,
+   200
+  ],
+  "paved": false
+ },
+ "hard_areas": [
+  [
+   0,
+   0,
+   14,
+   181
+  ],
+  [
+   62,
+   0,
+   34,
+   96
+  ],
+  [
+   21,
+   -60,
+   10,
+   7
+  ],
+  [
+   21,
+   70,
+   10,
+   7
+  ]
+ ],
+ "vegetation": {
+  "trees": 420,
+  "bushes": 70
+ },
+ "clear_areas": [
+  [
+   0,
+   -190,
+   24
+  ],
+  [
+   0,
+   -168,
+   24
+  ],
+  [
+   0,
+   -146,
+   24
+  ],
+  [
+   0,
+   -124,
+   24
+  ],
+  [
+   0,
+   -102,
+   24
+  ],
+  [
+   0,
+   -80,
+   24
+  ],
+  [
+   0,
+   -58,
+   24
+  ],
+  [
+   0,
+   -36,
+   24
+  ],
+  [
+   0,
+   -14,
+   24
+  ],
+  [
+   0,
+   8,
+   24
+  ],
+  [
+   0,
+   30,
+   24
+  ],
+  [
+   0,
+   52,
+   24
+  ],
+  [
+   0,
+   74,
+   24
+  ],
+  [
+   0,
+   96,
+   24
+  ],
+  [
+   0,
+   118,
+   24
+  ],
+  [
+   0,
+   140,
+   24
+  ],
+  [
+   0,
+   162,
+   24
+  ],
+  [
+   0,
+   184,
+   24
+  ],
+  [
+   70,
+   -80,
+   54
+  ],
+  [
+   70,
+   -20,
+   54
+  ],
+  [
+   70,
+   40,
+   54
+  ],
+  [
+   70,
+   90,
+   54
+  ]
+ ],
+ "paths": [
+  {
+   "width": 5,
+   "points": [
+    [
+     230,
+     96
+    ],
+    [
+     150,
+     84
+    ],
+    [
+     110,
+     78
+    ],
+    [
+     90,
+     78
+    ]
+   ]
+  }
+ ],
+ "birds": [
+  {
+   "at": [
+    -90,
+    24,
+    60
+   ],
+   "radius": 36,
+   "count": 12
+  }
+ ],
+ "flags": [
+  [
+   -9,
+   16
+  ],
+  [
+   9,
+   -46
+  ]
+ ],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    34
+   ],
+   "heading_deg": 4.5
+  },
+  {
+   "type": "square",
+   "position": [
+    0,
+    2
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "tower",
+   "position": [
+    0,
+    -30
+   ],
+   "heading_deg": -16.8
+  },
+  {
+   "type": "square",
+   "position": [
+    20,
+    -60
+   ],
+   "heading_deg": -56.2
+  },
+  {
+   "type": "arch",
+   "position": [
+    40,
+    -64
+   ],
+   "heading_deg": -129.3
+  },
+  {
+   "type": "square",
+   "position": [
+    40,
+    -18
+   ],
+   "heading_deg": 176.3
+  },
+  {
+   "type": "square",
+   "position": [
+    34,
+    28
+   ],
+   "heading_deg": 169.6
+  },
+  {
+   "type": "arch",
+   "position": [
+    24,
+    70
+   ],
+   "heading_deg": 131.5
+  },
+  {
+   "type": "square",
+   "position": [
+    6,
+    72
+   ],
+   "heading_deg": 52.7
+  }
+ ]
+}

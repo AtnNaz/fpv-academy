@@ -1,0 +1,16 @@
+{
+ "id": "salt",
+ "name_key": "MAP_SALT",
+ "info_key": "MAP_SALT_INFO",
+ "script": "res://scripts/environment/salt/salt_environment.gd",
+ "speed_only": true,
+ "spawn": {"position": [0, 960], "heading_deg": 0},
+ "bounds_half_size_m": [380, 1230],
+ "ceiling_m": 200,
+ "course": {"half_length": 1000, "trap_half_length": 100},
+ "birds": [
+  {"at": [-210, 16, 620], "radius": 42, "count": 16, "color": "f0a3a8"},
+  {"at": [230, 14, -420], "radius": 38, "count": 14, "color": "f0a3a8"}
+ ],
+ "sky": {"exposure": 1.0, "zenith": "2a63b4", "horizon": "b9d0e4", "clouds": 0.40, "fog": 0.00028, "fog_color": "b6cadc", "below": "a9b4bd", "sun": [-38, -52]}
+}

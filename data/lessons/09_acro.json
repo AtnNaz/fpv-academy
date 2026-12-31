@@ -1,0 +1,108 @@
+{
+  "id": "acro",
+  "order": 9,
+  "map": "park",
+  "drone": "freestyle",
+  "mode": "angle",
+  "par_time_s": 80,
+  "title": {
+    "tr": "ACRO Moduna Giriş",
+    "en": "Introduction to ACRO"
+  },
+  "intro": {
+    "tr": "ACRO modunda drone kendini düzeltmez: çubuk açıyı değil, dönüş hızını belirler. Çubuğu bırakınca drone o açıda kalır; düzelmek için ters yöne komut vermelisin. Yüksekte çalış.",
+    "en": "In ACRO the drone does not level itself: the stick sets the turning speed, not the angle. Let go and the drone keeps that angle; to level out you must steer back. Practise up high."
+  },
+  "goals": {
+    "tr": "ACRO'da dengeli kal\nBir tam takla at\nGüvenle in",
+    "en": "Stay balanced in ACRO\nComplete one full roll\nLand safely"
+  },
+  "steps": [
+    {
+      "type": "arm",
+      "text": {
+        "tr": "Motorları aç.",
+        "en": "Arm the motors."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 6,
+      "max": 14,
+      "hold_s": 2,
+      "text": {
+        "tr": "Güvenli irtifa için 8-10 metreye çık.",
+        "en": "Climb to 8-10 metres for a safe height."
+      }
+    },
+    {
+      "type": "mode",
+      "mode": "acro",
+      "text": {
+        "tr": "ACRO moduna geç.",
+        "en": "Switch to ACRO mode."
+      }
+    },
+    {
+      "type": "level",
+      "max_tilt_deg": 25,
+      "min": 4,
+      "max": 30,
+      "hold_s": 5,
+      "text": {
+        "tr": "Küçük düzeltmelerle 5 saniye dengede kal.",
+        "en": "Stay balanced for 5 seconds with small corrections."
+      }
+    },
+    {
+      "type": "altitude",
+      "min": 9,
+      "max": 30,
+      "hold_s": 1,
+      "text": {
+        "tr": "Takla için 12 metreye çık.",
+        "en": "Climb to 12 metres for the roll."
+      }
+    },
+    {
+      "type": "rotation",
+      "degrees": 330,
+      "text": {
+        "tr": "Roll'u bir yana tam it ve bırakmadan bir tam tur at.",
+        "en": "Push roll fully to one side and hold it for one full turn."
+      }
+    },
+    {
+      "type": "level",
+      "max_tilt_deg": 25,
+      "min": 2,
+      "max": 40,
+      "hold_s": 2,
+      "text": {
+        "tr": "Drone'u düzelt ve dengele.",
+        "en": "Level the drone and stabilise."
+      }
+    },
+    {
+      "type": "mode",
+      "mode": "angle",
+      "text": {
+        "tr": "ANGLE moduna dön.",
+        "en": "Switch back to ANGLE mode."
+      }
+    },
+    {
+      "type": "land",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "radius": 15.0,
+      "text": {
+        "tr": "Beyaz halkanın içine yumuşakça in ve motorları kapat.",
+        "en": "Land gently inside the white ring and disarm."
+      }
+    }
+  ]
+}

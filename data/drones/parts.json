@@ -1,0 +1,23 @@
+{
+  "_note": "Typical sizes, weights and limits of hobby parts. Estimates, not a manufacturer's data.",
+  "motors": {
+    "0802": {"mass_g": 2.0, "max_power_w": 14, "kv": [11000, 27000]},
+    "1103": {"mass_g": 3.6, "max_power_w": 48, "kv": [5500, 12000]},
+    "1204": {"mass_g": 5.5, "max_power_w": 95, "kv": [3500, 8000]},
+    "1404": {"mass_g": 9.0, "max_power_w": 200, "kv": [2400, 5500]},
+    "1507": {"mass_g": 14.5, "max_power_w": 340, "kv": [1800, 4500]},
+    "2004": {"mass_g": 17.0, "max_power_w": 380, "kv": [1000, 3500]},
+    "2207": {"mass_g": 33.0, "max_power_w": 950, "kv": [1300, 2800]},
+    "2806": {"mass_g": 48.0, "max_power_w": 1650, "kv": [850, 2000]},
+    "3115": {"mass_g": 110.0, "max_power_w": 2300, "kv": [350, 1200]}
+  },
+  "equipment": {
+    "action_cam": {"mass_g": 60, "drag_area_m2": 0.0016},
+    "gps": {"mass_g": 14, "drag_area_m2": 0.0003},
+    "antenna": {"mass_g": 11, "drag_area_m2": 0.0002},
+    "legs": {"mass_g": 32, "below_m": 0.032, "drag_area_m2": 0.0007},
+    "led_strip": {"mass_g": 9, "drag_area_m2": 0.0001},
+    "thermal_cam": {"mass_g": 125, "below_m": 0.045, "drag_area_m2": 0.0022},
+    "parcel": {"mass_g": 400, "below_m": 0.088, "drag_area_m2": 0.0085}
+  }
+}

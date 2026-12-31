@@ -1,0 +1,75 @@
+{
+ "id": "fault_wind",
+ "order": 20,
+ "course": "emergency",
+ "map": "park",
+ "drone": "trainer",
+ "mode": "angle",
+ "par_time_s": 80,
+ "title": {
+  "tr": "Ani Rüzgâr",
+  "en": "Sudden Wind"
+ },
+ "intro": {
+  "tr": "Rüzgâr drone'u yana iter. Ona karşı eğilerek yerinde kal ve iniş noktasına rüzgârın geldiği taraftan yaklaş. İnerken acele etme, hamle geçince in.",
+  "en": "Wind pushes the drone sideways. Lean into it to stay in place, and approach the landing spot from the side the wind comes from. Do not hurry: touch down between gusts."
+ },
+ "goals": {
+  "tr": "Rüzgârda yerinde kal\nRüzgâra karşı geri dön\nKontrollü in",
+  "en": "Hold your place in the wind\nFly back against it\nLand under control"
+ },
+ "steps": [
+  {
+   "type": "arm",
+   "text": {
+    "tr": "Motorları aç.",
+    "en": "Arm the motors."
+   }
+  },
+  {
+   "type": "hold",
+   "at": [
+    0,
+    6,
+    -28
+   ],
+   "radius": 3,
+   "hold_s": 2,
+   "text": {
+    "tr": "Kürenin içinde bekle.",
+    "en": "Wait inside the sphere."
+   }
+  },
+  {
+   "type": "hold",
+   "at": [
+    0,
+    6,
+    -28
+   ],
+   "radius": 4,
+   "hold_s": 5,
+   "fault": {
+    "type": "wind",
+    "speed": 9.0
+   },
+   "text": {
+    "tr": "Rüzgâr çıktı! Rüzgâra doğru eğilip 5 saniye yerinde kal.",
+    "en": "The wind is up! Lean into it and hold your place for 5 seconds."
+   }
+  },
+  {
+   "type": "land",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 4.0,
+   "text": {
+    "tr": "Geri dön, halkaya in ve motorları kapat.",
+    "en": "Fly back, land in the ring and disarm."
+   }
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+node_modules/
+out/
+# Finished films are large; they stay on disk and can be rebuilt from here.
+*.mp4
+*.sb-*

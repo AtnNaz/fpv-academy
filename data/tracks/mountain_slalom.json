@@ -1,0 +1,114 @@
+{
+ "version": 1,
+ "id": "mountain_slalom",
+ "name": "TRACK_MOUNTAIN_SLALOM",
+ "map": "mountain",
+ "start": {
+  "position": [
+   0,
+   52
+  ],
+  "heading_deg": 0
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    0,
+    38
+   ],
+   "heading_deg": 51.8
+  },
+  {
+   "type": "square",
+   "position": [
+    -12,
+    0,
+    8
+   ],
+   "heading_deg": -5.7
+  },
+  {
+   "type": "arch",
+   "position": [
+    9,
+    0,
+    -24
+   ],
+   "heading_deg": -0.6
+  },
+  {
+   "type": "square",
+   "position": [
+    -11,
+    0,
+    -56
+   ],
+   "heading_deg": 0.2
+  },
+  {
+   "type": "square",
+   "position": [
+    10,
+    0,
+    -90
+   ],
+   "heading_deg": -4.7
+  },
+  {
+   "type": "tower",
+   "position": [
+    -4,
+    0,
+    -124
+   ],
+   "heading_deg": -15.2
+  },
+  {
+   "type": "arch",
+   "position": [
+    17,
+    0,
+    -140
+   ],
+   "heading_deg": -114.4
+  },
+  {
+   "type": "square",
+   "position": [
+    20,
+    0,
+    -96
+   ],
+   "heading_deg": -179.8
+  },
+  {
+   "type": "square",
+   "position": [
+    17,
+    0,
+    -48
+   ],
+   "heading_deg": 179.4
+  },
+  {
+   "type": "arch",
+   "position": [
+    19,
+    0,
+    2
+   ],
+   "heading_deg": 177.4
+  },
+  {
+   "type": "square",
+   "position": [
+    14,
+    0,
+    40
+   ],
+   "heading_deg": 127.2
+  }
+ ]
+}

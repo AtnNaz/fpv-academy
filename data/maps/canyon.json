@@ -1,0 +1,432 @@
+{
+ "id": "canyon",
+ "name_key": "MAP_CANYON",
+ "info_key": "MAP_CANYON_INFO",
+ "spawn": {
+  "position": [
+   9,
+   84
+  ],
+  "heading_deg": 18
+ },
+ "script": "res://scripts/environment/canyon/canyon_environment.gd",
+ "seed": 31,
+ "bounds_radius_m": 235,
+ "ceiling_m": 150,
+ "theme": "desert",
+ "shape": "canyon",
+ "edge_height": 26,
+ "grass": 0,
+ "canyon": {
+  "width": 34,
+  "lines": [
+   [
+    [
+     -60,
+     256
+    ],
+    [
+     -40,
+     190
+    ],
+    [
+     10,
+     140
+    ],
+    [
+     10,
+     88
+    ],
+    [
+     -14,
+     30
+    ],
+    [
+     6,
+     -30
+    ],
+    [
+     54,
+     -70
+    ],
+    [
+     60,
+     -120
+    ],
+    [
+     10,
+     -165
+    ],
+    [
+     -30,
+     -210
+    ],
+    [
+     -20,
+     -256
+    ]
+   ],
+   [
+    [
+     6,
+     -30
+    ],
+    [
+     -50,
+     -62
+    ],
+    [
+     -104,
+     -40
+    ],
+    [
+     -118,
+     20
+    ],
+    [
+     -90,
+     72
+    ],
+    [
+     -40,
+     92
+    ],
+    [
+     10,
+     88
+    ]
+   ]
+  ]
+ },
+ "mission_radius_m": 115,
+ "vegetation": {
+  "trees": 0,
+  "bushes": 230,
+  "far_trees": 0,
+  "rock": "sandstone"
+ },
+ "extra_trees": [
+  [
+   "palm",
+   -120,
+   -2,
+   1
+  ],
+  [
+   "palm",
+   -126,
+   -8,
+   0.8
+  ],
+  [
+   "palm",
+   -110,
+   -9,
+   1.1
+  ],
+  [
+   "palm",
+   -128,
+   2,
+   0.95
+  ],
+  [
+   "palm",
+   -107,
+   4,
+   0.85
+  ],
+  [
+   "palm",
+   -124,
+   8,
+   1.15
+  ],
+  [
+   "palm",
+   -131,
+   -4,
+   0.75
+  ],
+  [
+   "palm",
+   -113,
+   9,
+   0.7
+  ]
+ ],
+ "sky": {
+  "zenith": "2a5fae",
+  "horizon": "dcc3a0",
+  "fog_color": "cfb08c",
+  "fog": 0.0009,
+  "color": "ffe4bd",
+  "energy": 2.0,
+  "exposure": 1.05,
+  "below": "8a6242",
+  "clouds": 0.36
+ },
+ "arches": [
+  [
+   10,
+   116,
+   4,
+   1.15
+  ],
+  [
+   56,
+   -98,
+   0,
+   1.0
+  ],
+  [
+   -6,
+   -176,
+   -50,
+   1.2
+  ]
+ ],
+ "spires": [
+  [
+   33,
+   -56,
+   20,
+   0.9
+  ],
+  [
+   -60,
+   -66,
+   80,
+   0.7
+  ],
+  [
+   -72,
+   88,
+   140,
+   0.8
+  ],
+  [
+   -36,
+   -206,
+   0,
+   1.1
+  ],
+  [
+   -46,
+   196,
+   60,
+   1.0
+  ]
+ ],
+ "bridge_z": 50,
+ "bridge_x": [
+  -52,
+  46
+ ],
+ "oasis": [
+  -118,
+  0
+ ],
+ "shed": [
+  34,
+  -84
+ ],
+ "shed_heading": 30,
+ "buildings": [
+  {
+   "type": "headframe",
+   "position": [
+    52,
+    -72
+   ],
+   "heading_deg": -30,
+   "pad_radius": 10
+  },
+  {
+   "type": "water_tower",
+   "position": [
+    -94,
+    56
+   ],
+   "heading_deg": 10,
+   "pad_radius": 5
+  },
+  {
+   "type": "oasis",
+   "position": [
+    -118,
+    0
+   ],
+   "heading_deg": 0,
+   "pad_radius": 9
+  }
+ ],
+ "paths": [
+  {
+   "width": 5,
+   "points": [
+    [
+     -40,
+     190
+    ],
+    [
+     10,
+     140
+    ],
+    [
+     10,
+     88
+    ],
+    [
+     -14,
+     30
+    ],
+    [
+     6,
+     -30
+    ],
+    [
+     54,
+     -70
+    ],
+    [
+     60,
+     -120
+    ],
+    [
+     10,
+     -165
+    ]
+   ]
+  },
+  {
+   "width": 4,
+   "points": [
+    [
+     6,
+     -30
+    ],
+    [
+     -50,
+     -62
+    ],
+    [
+     -100,
+     -40
+    ],
+    [
+     -108,
+     20
+    ],
+    [
+     -88,
+     70
+    ],
+    [
+     -40,
+     92
+    ],
+    [
+     10,
+     88
+    ]
+   ]
+  }
+ ],
+ "flags": [
+  [
+   -6,
+   8
+  ],
+  [
+   12,
+   52
+  ]
+ ],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    4,
+    72
+   ],
+   "heading_deg": -22.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -12,
+    32
+   ],
+   "heading_deg": 3.6
+  },
+  {
+   "type": "arch",
+   "position": [
+    0,
+    -14
+   ],
+   "heading_deg": 11.6
+  },
+  {
+   "type": "square",
+   "position": [
+    -28,
+    -50
+   ],
+   "heading_deg": 60.7
+  },
+  {
+   "type": "tower",
+   "position": [
+    -72,
+    -55
+   ],
+   "heading_deg": 105.2
+  },
+  {
+   "type": "square",
+   "position": [
+    -108,
+    -28
+   ],
+   "heading_deg": 148.7
+  },
+  {
+   "type": "arch",
+   "position": [
+    -116,
+    20
+   ],
+   "heading_deg": -171.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -92,
+    68
+   ],
+   "heading_deg": -134.5
+  },
+  {
+   "type": "square",
+   "position": [
+    -42,
+    92
+   ],
+   "heading_deg": -91.1
+  }
+ ],
+ "birds": [
+  {
+   "at": [
+    -40,
+    58,
+    10
+   ],
+   "radius": 60,
+   "count": 7,
+   "color": "3a2a20"
+  }
+ ]
+}

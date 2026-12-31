@@ -1,0 +1,11 @@
+{
+  "name": "RC (AETR)",
+  "throttle_mode": "full_range",
+  "channels": {
+    "roll":     { "axis": 0, "invert": false, "deadzone": 0.0, "expo": 0.0, "sensitivity": 1.0 },
+    "pitch":    { "axis": 1, "invert": false, "deadzone": 0.0, "expo": 0.0, "sensitivity": 1.0 },
+    "throttle": { "axis": 2, "invert": false, "deadzone": 0.0, "expo": 0.0, "sensitivity": 1.0 },
+    "yaw":      { "axis": 3, "invert": false, "deadzone": 0.0, "expo": 0.0, "sensitivity": 1.0 }
+  },
+  "actions": {}
+}

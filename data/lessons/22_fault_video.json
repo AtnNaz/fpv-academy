@@ -1,0 +1,87 @@
+{
+ "id": "fault_video",
+ "order": 22,
+ "course": "emergency",
+ "map": "park",
+ "drone": "trainer",
+ "mode": "angle",
+ "par_time_s": 95,
+ "title": {
+  "tr": "Görüntü Gidiyor",
+  "en": "Losing the Picture"
+ },
+ "intro": {
+  "tr": "Uzaklaştıkça görüntü sinyali zayıflar. Karlanma başlayınca ileri gitme: dur, yüksel ve geri dön. Yükseklik sinyali düzeltir çünkü arada engel kalmaz.",
+  "en": "The video signal weakens with distance. When the snow begins, do not go on: stop, climb and turn back. Height improves the signal because nothing stands in between."
+ },
+ "goals": {
+  "tr": "Sinyal zayıflayana kadar git\nYüksel ve geri dön\nGüvenle in",
+  "en": "Fly until the signal weakens\nClimb and turn back\nLand safely"
+ },
+ "steps": [
+  {
+   "type": "arm",
+   "text": {
+    "tr": "Motorları aç.",
+    "en": "Arm the motors."
+   }
+  },
+  {
+   "type": "reach",
+   "at": [
+    0,
+    7,
+    -35
+   ],
+   "radius": 4,
+   "text": {
+    "tr": "35 metre ilerideki küreye git.",
+    "en": "Fly to the sphere 35 metres ahead."
+   }
+  },
+  {
+   "type": "reach",
+   "at": [
+    0,
+    7,
+    -64
+   ],
+   "radius": 4,
+   "fault": {
+    "type": "video",
+    "from_m": 32,
+    "to_m": 72
+   },
+   "text": {
+    "tr": "Sıradaki küreye git. Görüntünün bozulmasına dikkat et.",
+    "en": "Fly to the next sphere. Watch the picture getting worse."
+   }
+  },
+  {
+   "type": "reach",
+   "at": [
+    0,
+    18,
+    -48
+   ],
+   "radius": 5,
+   "text": {
+    "tr": "Dur, 18 metreye yüksel ve geri dönmeye başla.",
+    "en": "Stop, climb to 18 metres and start to turn back."
+   }
+  },
+  {
+   "type": "land",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "radius": 4.0,
+   "text": {
+    "tr": "Başlangıca dön, halkaya in ve motorları kapat.",
+    "en": "Return to the start, land in the ring and disarm."
+   }
+  }
+ ]
+}

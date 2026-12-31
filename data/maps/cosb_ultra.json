@@ -1,0 +1,7 @@
+{
+ "id": "cosb_ultra",
+ "base": "cosb",
+ "name_key": "MAP_COSB_ULTRA",
+ "info_key": "MAP_COSB_ULTRA_INFO",
+ "script": "res://scripts/environment/cosb/cosb_ultra_environment.gd"
+}

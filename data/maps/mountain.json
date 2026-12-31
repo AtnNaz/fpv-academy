@@ -1,0 +1,434 @@
+{
+ "id": "mountain",
+ "name_key": "MAP_MOUNTAIN",
+ "info_key": "MAP_MOUNTAIN_INFO",
+ "spawn": {
+  "position": [
+   0,
+   52
+  ],
+  "heading_deg": 0
+ },
+ "script": "res://scripts/environment/mountain/mountain_environment.gd",
+ "seed": 12,
+ "bounds_radius_m": 235,
+ "ceiling_m": 170,
+ "theme": "snow",
+ "shape": "slope",
+ "edge_height": 9,
+ "far_hills": [
+  90,
+  380
+ ],
+ "grass": 0,
+ "snowfall": true,
+ "vegetation": {
+  "trees": 700,
+  "mix": {
+   "pine": 9,
+   "birch": 1
+  },
+  "bushes": 90,
+  "far_trees": 5200,
+  "far_mix": {
+   "pine": 1
+  }
+ },
+ "sky": {
+  "zenith": "3f74b8",
+  "horizon": "c9d8e8",
+  "fog_color": "c3d0de",
+  "fog": 0.0016,
+  "energy": 1.5,
+  "ambient": 0.8,
+  "exposure": 0.78,
+  "below": "9fb0c2",
+  "clouds": 0.6
+ },
+ "flight_field": {
+  "center": [
+   0,
+   -50
+  ],
+  "half_size": [
+   26,
+   120
+  ]
+ },
+ "lift": {
+  "x": -46,
+  "from_z": 96,
+  "to_z": -182,
+  "pylons": 6
+ },
+ "snowmen": [
+  [
+   33,
+   60,
+   200
+  ],
+  [
+   -9,
+   72,
+   160
+  ],
+  [
+   60,
+   86,
+   240
+  ],
+  [
+   -70,
+   62,
+   120
+  ]
+ ],
+ "buildings": [
+  {
+   "type": "chalet",
+   "position": [
+    46,
+    72
+   ],
+   "heading_deg": 60,
+   "pad_radius": 9
+  },
+  {
+   "type": "chalet",
+   "position": [
+    64,
+    42
+   ],
+   "heading_deg": 80,
+   "pad_radius": 9
+  },
+  {
+   "type": "chalet",
+   "position": [
+    36,
+    104
+   ],
+   "heading_deg": 20,
+   "pad_radius": 9
+  },
+  {
+   "type": "chalet",
+   "position": [
+    -78,
+    70
+   ],
+   "heading_deg": -40,
+   "pad_radius": 9
+  },
+  {
+   "type": "lake",
+   "position": [
+    96,
+    -40
+   ],
+   "heading_deg": 0,
+   "pad_radius": 24
+  },
+  {
+   "type": "station",
+   "position": [
+    -46,
+    98
+   ],
+   "heading_deg": 0,
+   "pad_radius": 10
+  },
+  {
+   "type": "station",
+   "position": [
+    -46,
+    -184
+   ],
+   "heading_deg": 0,
+   "pad_radius": 10
+  }
+ ],
+ "paths": [
+  {
+   "width": 4,
+   "points": [
+    [
+     0,
+     150
+    ],
+    [
+     4,
+     100
+    ],
+    [
+     2,
+     72
+    ]
+   ]
+  },
+  {
+   "width": 3,
+   "points": [
+    [
+     2,
+     80
+    ],
+    [
+     30,
+     84
+    ],
+    [
+     52,
+     58
+    ],
+    [
+     74,
+     20
+    ],
+    [
+     84,
+     -10
+    ]
+   ]
+  },
+  {
+   "width": 3,
+   "points": [
+    [
+     -2,
+     78
+    ],
+    [
+     -30,
+     88
+    ],
+    [
+     -62,
+     72
+    ]
+   ]
+  }
+ ],
+ "clear_areas": [
+  [
+   -46,
+   -184,
+   9
+  ],
+  [
+   -46,
+   -170,
+   9
+  ],
+  [
+   -46,
+   -156,
+   9
+  ],
+  [
+   -46,
+   -142,
+   9
+  ],
+  [
+   -46,
+   -128,
+   9
+  ],
+  [
+   -46,
+   -114,
+   9
+  ],
+  [
+   -46,
+   -100,
+   9
+  ],
+  [
+   -46,
+   -86,
+   9
+  ],
+  [
+   -46,
+   -72,
+   9
+  ],
+  [
+   -46,
+   -58,
+   9
+  ],
+  [
+   -46,
+   -44,
+   9
+  ],
+  [
+   -46,
+   -30,
+   9
+  ],
+  [
+   -46,
+   -16,
+   9
+  ],
+  [
+   -46,
+   -2,
+   9
+  ],
+  [
+   -46,
+   12,
+   9
+  ],
+  [
+   -46,
+   26,
+   9
+  ],
+  [
+   -46,
+   40,
+   9
+  ],
+  [
+   -46,
+   54,
+   9
+  ],
+  [
+   -46,
+   68,
+   9
+  ],
+  [
+   -46,
+   82,
+   9
+  ],
+  [
+   -46,
+   96,
+   9
+  ]
+ ],
+ "flags": [
+  [
+   -20,
+   -10
+  ],
+  [
+   -20,
+   -74
+  ],
+  [
+   -18,
+   -108
+  ]
+ ],
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    38
+   ],
+   "heading_deg": 51.8
+  },
+  {
+   "type": "square",
+   "position": [
+    -12,
+    8
+   ],
+   "heading_deg": -5.7
+  },
+  {
+   "type": "arch",
+   "position": [
+    9,
+    -24
+   ],
+   "heading_deg": -0.6
+  },
+  {
+   "type": "square",
+   "position": [
+    -11,
+    -56
+   ],
+   "heading_deg": 0.2
+  },
+  {
+   "type": "square",
+   "position": [
+    10,
+    -90
+   ],
+   "heading_deg": -4.7
+  },
+  {
+   "type": "tower",
+   "position": [
+    -4,
+    -124
+   ],
+   "heading_deg": -15.2
+  },
+  {
+   "type": "arch",
+   "position": [
+    17,
+    -140
+   ],
+   "heading_deg": -114.4
+  },
+  {
+   "type": "square",
+   "position": [
+    20,
+    -96
+   ],
+   "heading_deg": -179.8
+  },
+  {
+   "type": "square",
+   "position": [
+    17,
+    -48
+   ],
+   "heading_deg": 179.4
+  },
+  {
+   "type": "arch",
+   "position": [
+    19,
+    2
+   ],
+   "heading_deg": 177.4
+  },
+  {
+   "type": "square",
+   "position": [
+    14,
+    40
+   ],
+   "heading_deg": 127.2
+  }
+ ],
+ "birds": [
+  {
+   "at": [
+    20,
+    46,
+    -40
+   ],
+   "radius": 52,
+   "count": 8
+  }
+ ]
+}

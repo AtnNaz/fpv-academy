@@ -1,0 +1,249 @@
+{
+ "version": 1,
+ "id": "bando_run",
+ "name": "TRACK_BANDO_RUN",
+ "map": "bando",
+ "start": {
+  "position": [
+   0,
+   20
+  ],
+  "heading_deg": 0
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    0,
+    0.0,
+    10
+   ],
+   "heading_deg": 0.0
+  },
+  {
+   "type": "square",
+   "position": [
+    3.0,
+    0.0,
+    -4.0
+   ],
+   "heading_deg": -15.6
+  },
+  {
+   "type": "square",
+   "position": [
+    9.2,
+    0.0,
+    -24
+   ],
+   "heading_deg": 0.0
+  },
+  {
+   "type": "arch",
+   "position": [
+    8.0,
+    0.2,
+    -29.9
+   ],
+   "heading_deg": 53.1
+  },
+  {
+   "type": "arch",
+   "position": [
+    -2.8,
+    0.2,
+    -34.6
+   ],
+   "heading_deg": 24.2
+  },
+  {
+   "type": "square",
+   "position": [
+    -3,
+    0.2,
+    -44
+   ],
+   "heading_deg": -11.3
+  },
+  {
+   "type": "square",
+   "position": [
+    8,
+    5.8,
+    -52.5
+   ],
+   "heading_deg": -84.3
+  },
+  {
+   "type": "square",
+   "position": [
+    23.6,
+    10.7,
+    -47.6
+   ],
+   "heading_deg": -141.3
+  },
+  {
+   "type": "arch",
+   "position": [
+    29.7,
+    11.1,
+    -39.9
+   ],
+   "heading_deg": -156.4
+  },
+  {
+   "type": "arch",
+   "position": [
+    36.54,
+    7.65,
+    -24.56
+   ],
+   "heading_deg": -156.4
+  },
+  {
+   "type": "arch",
+   "position": [
+    42.59,
+    4.08,
+    -10.69
+   ],
+   "heading_deg": -156.4
+  },
+  {
+   "type": "square",
+   "position": [
+    50.9,
+    0.0,
+    8.6
+   ],
+   "heading_deg": -160.7
+  },
+  {
+   "type": "square",
+   "position": [
+    49.6,
+    0.2,
+    17.6
+   ],
+   "heading_deg": 151.2
+  },
+  {
+   "type": "square",
+   "position": [
+    41,
+    0.2,
+    25.8
+   ],
+   "heading_deg": 95.7
+  },
+  {
+   "type": "square",
+   "position": [
+    33.2,
+    0.0,
+    21.8
+   ],
+   "heading_deg": -2.9
+  },
+  {
+   "type": "square",
+   "position": [
+    33.8,
+    0.0,
+    -10.6
+   ],
+   "heading_deg": 8.5
+  },
+  {
+   "type": "square",
+   "position": [
+    23.5,
+    0.8,
+    -18
+   ],
+   "heading_deg": 88.9
+  },
+  {
+   "type": "square",
+   "position": [
+    -1.5,
+    0.6,
+    -8.8
+   ],
+   "heading_deg": 121.0
+  },
+  {
+   "type": "square",
+   "position": [
+    -9,
+    0.2,
+    -2.5
+   ],
+   "heading_deg": 121.0
+  },
+  {
+   "type": "square",
+   "position": [
+    -28.5,
+    0.0,
+    7
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "arch",
+   "position": [
+    -39,
+    0.55,
+    6
+   ],
+   "heading_deg": 63.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -41.7,
+    0.0,
+    -2.6
+   ],
+   "heading_deg": -2.9
+  },
+  {
+   "type": "square",
+   "position": [
+    -37.4,
+    0.0,
+    -20.4
+   ],
+   "heading_deg": -19.3
+  },
+  {
+   "type": "square",
+   "position": [
+    -27,
+    0.2,
+    -15.5
+   ],
+   "heading_deg": -153.4
+  },
+  {
+   "type": "square",
+   "position": [
+    -17.5,
+    0.0,
+    5
+   ],
+   "heading_deg": -163.3
+  },
+  {
+   "type": "square",
+   "position": [
+    -10,
+    0.0,
+    24.2
+   ],
+   "heading_deg": -84.3
+  }
+ ]
+}

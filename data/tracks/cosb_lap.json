@@ -1,0 +1,123 @@
+{
+ "version": 1,
+ "id": "cosb_lap",
+ "name": "TRACK_COSB_LAP",
+ "map": "cosb",
+ "start": {
+  "position": [
+   -22.5,
+   100
+  ],
+  "heading_deg": -90
+ },
+ "gates": [
+  {
+   "type": "start",
+   "position": [
+    -13,
+    0,
+    100
+   ],
+   "heading_deg": -89.1
+  },
+  {
+   "type": "square",
+   "position": [
+    25,
+    0,
+    99.5
+   ],
+   "heading_deg": -65.1
+  },
+  {
+   "type": "arch",
+   "position": [
+    41,
+    0,
+    81
+   ],
+   "heading_deg": -20.4
+  },
+  {
+   "type": "square",
+   "position": [
+    41,
+    0,
+    29
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "tower",
+   "position": [
+    41,
+    0,
+    -21
+   ],
+   "heading_deg": 4.5
+  },
+  {
+   "type": "arch",
+   "position": [
+    37,
+    0,
+    -46
+   ],
+   "heading_deg": 46.4
+  },
+  {
+   "type": "square",
+   "position": [
+    8,
+    0,
+    -49.19999999999999
+   ],
+   "heading_deg": 87.0
+  },
+  {
+   "type": "square",
+   "position": [
+    -22,
+    0,
+    -49
+   ],
+   "heading_deg": 113.0
+  },
+  {
+   "type": "arch",
+   "position": [
+    -43.5,
+    0,
+    -27
+   ],
+   "heading_deg": 157.8
+  },
+  {
+   "type": "square",
+   "position": [
+    -43.5,
+    0,
+    25
+   ],
+   "heading_deg": -180.0
+  },
+  {
+   "type": "tower",
+   "position": [
+    -43.5,
+    0,
+    75
+   ],
+   "heading_deg": -175.0
+  },
+  {
+   "type": "square",
+   "position": [
+    -39,
+    0,
+    100.5
+   ],
+   "heading_deg": -129.4
+  }
+ ]
+}
