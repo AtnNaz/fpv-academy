@@ -41,7 +41,7 @@ AutoPilot                        flies a drone through its sticks
 | Drone designer | `scripts/drone/drone_design.gd`, parts in `data/drones/parts.json`, screen in `scripts/ui/drone_designer.gd` |
 | Replay | `scripts/replay/`: `FlightRecorder` writes a `FlightRecording` (file), `ReplayPlayer` moves a `ReplayDrone` along it and films it; controls in `scripts/ui/replay_panel.gd` |
 | AnalyticsManager | `scripts/main/flight_session.gd` and `scripts/systems/profile_manager.gd` |
-| Class race | `scripts/network/`: `LanRoom` (connection, messages, stages), `LanFinder` (search by broadcast), `RemotePilot` (drone of another computer); screen `scripts/ui/lan_menu.gd` |
+| Class race | `scripts/network/`: `LanRoom` (connection, messages, stages), `LanFinder` (search by broadcast), `RemotePilot` (drone of another computer); screens `scripts/ui/lan_menu.gd` and, for the final order, `scripts/ui/standings_screen.gd` |
 | Picture loss | `scripts/systems/video_link.gd` |
 | Updates | `scripts/systems/updater.gd`, screen `scripts/ui/update_screen.gd`, settings page `SET_UPDATE` |
 | SaveManager, SettingsManager | `scripts/systems/` (autoloads) |
@@ -81,6 +81,9 @@ room passes that on 30 times a second and sorts the result. The others are drawn
 two reports. All messages are type-checked, objects are never decoded, and only the owner can start
 a race. The countdown allows for the time a message needs. `RaceManager.start_shared()` waits
 until the room calls `begin()`. Versions must be equal. `tests/suite_lan.gd` races three real copies.
+When the race is over, `LanRoom.get_result()` copies the order and `StandingsScreen` shows it on every computer of the
+room. It is a copy because pilots who leave the room disappear from the live list. A computer that is loading just then
+shows it once it is back in the room, and an owner who only watches never loads the map.
 
 **Picture loss:** `VideoLink` looks from the starting point to the drone and adds up 14 dB for everything solid in
 the way, 0.6 dB per metre of it, and 1.3 dB per metre of tree crown. Distance does not count, and the noise stops at
