@@ -1026,7 +1026,8 @@ func _enter_menu(keep_map := false) -> void:
 	_update_mouse()
 
 
-func open_editor(track: TrackData, map: String) -> void:
+## keep_steps: back from a test flight, what was done before can still be undone.
+func open_editor(track: TrackData, map: String, keep_steps := false) -> void:
 	await _prepare(map, false)
 	state = State.EDITOR
 	get_tree().paused = false
@@ -1039,7 +1040,7 @@ func open_editor(track: TrackData, map: String) -> void:
 		work.title = "" if track.builtin else track.title
 	_edited_track = work
 	editor.set_active(true)
-	editor.open(work, environment.current)
+	editor.open(work, environment.current, keep_steps)
 	drone.reset_to(work.get_start(environment.current))
 	editor_panel.open()
 	_update_mouse()
@@ -1055,7 +1056,7 @@ func _return_to_editor() -> void:
 	_testing_from_editor = false
 	var unsaved := editor.dirty
 	var id := _edited_track.id
-	await open_editor(_edited_track, _edited_track.map)
+	await open_editor(_edited_track, _edited_track.map, true)
 	editor.track.id = id
 	editor.dirty = unsaved
 

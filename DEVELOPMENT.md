@@ -203,7 +203,7 @@ either when the game starts or by the Blender scripts. The map previews are scre
 - Traffic, boats, mine carts and cable cars follow fixed paths and do not avoid the drone.
 - Laps on random tracks and on the track of the day are not stored.
 - In the car park, missions stay on the lowest level.
-- The track editor and the map designer need a mouse. The track editor has no undo.
+- The track editor and the map designer need a mouse.
 - Own maps are outdoors, 470 m across, with at most 500 objects. Nothing moves on them
   except windmills and wind turbines. Sculpting too steep a hill stretches the ground.
 - Designed drones use typical part data, not measurements of real products.

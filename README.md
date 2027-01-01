@@ -75,7 +75,7 @@ real RC transmitter. The interface is Turkish, with English available in the set
   flight time and handling follow from the parts
 - **Drone Workshop:** fifteen drones, from a 27 g whoop to a 4.7 kg farm drone, whose settings change the
   simulated physics
-- **Track editor** with validation and instant testing
+- **Track editor** with validation, undo and instant testing
 
 ## Maps
 

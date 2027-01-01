@@ -35,6 +35,93 @@ func _texts() -> void:
 	_check("every text exists in both languages with equal placeholders", bad.is_empty(), ", ".join(bad))
 
 
+func _press(editor: TrackEditor, key: Key, shift := false) -> void:
+	var event := InputEventKey.new()
+	event.physical_keycode = key
+	event.pressed = true
+	event.shift_pressed = shift
+	event.ctrl_pressed = OS.get_name() != "macOS"
+	event.meta_pressed = OS.get_name() == "macOS"
+	editor._unhandled_input(event)
+
+
+func _undo_in_the_editor(editor: TrackEditor, env: SimEnvironment) -> void:
+	var before := JSON.stringify(editor.track.to_dict())
+	editor.open(editor.track, env)
+	_check("a track that was just opened has nothing to undo", not editor.can_undo() and not editor.can_redo() and not editor.dirty)
+	editor.select(0)
+	editor.raise_selected(-1.0)
+	_check("lowering a gate on the ground is no step", not editor.can_undo() and not editor.dirty)
+	editor._camera.look_at_from_position(Vector3(0, 30, 10), Vector3(0, 0, -20))
+	await _ticks(3)
+	# One of everything, then all the way back and forth again.
+	editor.rotate_selected(30)
+	editor.raise_selected(2.0)
+	editor.change_type("tower")
+	editor.reorder_selected(1)
+	editor.delete_selected()
+	editor.add_gate(Vector3(5, 0, -30))
+	editor.select(-1)
+	editor.rotate_selected(45)
+	editor.set_tool(TrackEditor.Tool.PLACE_START)
+	editor.click(editor._camera.unproject_position(Vector3(6, env.get_ground_height(6, -8), -8)))
+	editor.set_tool(TrackEditor.Tool.SELECT)
+	var after := JSON.stringify(editor.track.to_dict())
+	var steps := editor._undo.size()
+	for i in steps:
+		editor.undo()
+	_check("every change of a track can be undone", steps == 8 and JSON.stringify(editor.track.to_dict()) == before and not editor.can_undo()
+		and editor._nodes.size() == editor.track.gates.size(), "%d steps" % steps)
+	for i in steps:
+		_press(editor, KEY_Z, true) if i % 2 == 0 else _press(editor, KEY_Y)
+	_check("  ...and done again with the keys", JSON.stringify(editor.track.to_dict()) == after and not editor.can_redo())
+	_press(editor, KEY_Z)
+	_check("  ...one step back with Ctrl+Z", editor.can_redo() and editor._undo.size() == steps - 1)
+	# A drag takes many small moves, but is one step.
+	for i in editor._undo.size():
+		editor.undo()
+	var from := editor._camera.unproject_position(GateZone.get_center(editor.track.gates[0].type, editor.track.gates[0].get_transform(env)))
+	editor.click(from)
+	for i in 10:
+		editor._drag_to(from + Vector2(12, 6) * (i + 1))
+	editor.undo()
+	_check("nothing is undone during a drag", not editor.can_undo() and JSON.stringify(editor.track.to_dict()) != before)
+	editor.release()
+	_check("a drag is one step", editor._undo.size() == 1 and not editor.can_redo())
+	var panel := EditorPanel.new()
+	panel.bind_editor(editor)
+	add_child(panel)
+	panel.open()
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_check("the panel offers to undo it", not panel._undo.disabled and panel._redo.disabled)
+	panel._undo.pressed.emit()
+	_check("  ...and the gate is back", JSON.stringify(editor.track.to_dict()) == before and panel._undo.disabled and not panel._redo.disabled)
+	var screen := panel.get_viewport_rect().size
+	var low := 0.0
+	var right := 0.0
+	var help_left := screen.x
+	for c: Control in panel.find_children("*", "Control", true, false):
+		if c.is_visible_in_tree():
+			low = maxf(low, c.get_global_rect().end.y)
+			right = maxf(right, c.get_global_rect().end.x)
+			if c is Label and "Ctrl+Z" in tr(c.text):
+				help_left = c.get_global_rect().position.x
+	# The test window is higher than a real one; only the list gives way.
+	var list_height := panel._list.size.y - (screen.y - 1080.0)
+	_check("everything fits on the screen", low <= screen.y and right <= screen.x and help_left > 430.0 and list_height > 140.0,
+		"help from %.0f, list %.0f high at 1080" % [help_left, list_height])
+	editor.changed.disconnect(panel.refresh)
+	panel.queue_free()
+	# After a test flight the steps are still there.
+	editor.open(TrackData.from_dict(editor.track.to_dict()), env, true)
+	_check("the steps survive a test flight", editor.can_redo())
+	for i in TrackEditor.UNDO_STEPS + 20:
+		editor.rotate_selected(15)
+	_check("the number of steps is limited", editor._undo.size() == TrackEditor.UNDO_STEPS)
+	editor.open(TrackData.from_dict(JSON.parse_string(before)), env)
+
+
 func _tracks_and_editor() -> void:
 	var manager := EnvironmentManager.new()
 	manager.use_conditions = false
@@ -81,6 +168,7 @@ func _tracks_and_editor() -> void:
 		and Vector2(editor.track.gates[1].position.x, editor.track.gates[1].position.z).distance_to(Vector2(12, -12)) < 0.3)
 	editor.delete_selected()
 	_check("delete removes the gate", editor.track.gates.size() == 3)
+	await _undo_in_the_editor(editor, env)
 
 	editor.track.title = "Test parkuru ğüşİ"
 	_check("custom track saves", editor.track.save_custom())
