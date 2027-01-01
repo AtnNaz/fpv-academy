@@ -47,6 +47,7 @@ var drone_designer := DroneDesigner.new()
 var map_editor_panel := MapEditorPanel.new()
 var replay_panel := ReplayPanel.new()
 var lan_menu := LanMenu.new()
+var standings_screen := StandingsScreen.new()
 var update_screen := UpdateScreen.new()
 
 var _loading: CanvasLayer
@@ -57,6 +58,8 @@ var _mission_map := ""
 var _mission_seed := 0
 var _cup: Championship
 var _room_plan := {}               # a race of the room that waits to be loaded
+var _room_result: Array[Dictionary] = []   # of the last race of the room, until it was shown
+var _room_notice := ""             # why the room closed while its result was on screen
 var _last_flight: FlightRecording   # of the result on screen, null if there is none
 var _intro_playing := false
 var _update_offered := false       # once per start
@@ -258,7 +261,7 @@ func _build_interface() -> void:
 	map_editor_panel.bind_editor(map_editor)
 	replay_panel.bind_player(player)
 	for screen: Control in [hud, replay_panel, editor_panel, map_editor_panel, main_menu, pause_menu, map_menu, academy_menu, race_menu, lan_menu, mission_menu,
-			workshop_menu, design_menu, drone_designer, stats_menu, result_screen, settings_menu, controller_menu, update_screen]:
+			workshop_menu, design_menu, drone_designer, stats_menu, result_screen, standings_screen, settings_menu, controller_menu, update_screen]:
 		screen.hide()
 		layer.add_child(screen)
 
@@ -354,6 +357,7 @@ func _build_interface() -> void:
 			return
 		start_lesson(TrainingManager.get_next(training.lesson)))
 	result_screen.menu_requested.connect(_leave_result)
+	standings_screen.leave_requested.connect(_leave_standings)
 	result_screen.replay_requested.connect(_replay_last_flight)
 	stats_menu.replay_requested.connect(_replay_saved)
 	replay_panel.exit_requested.connect(_close_replay)
@@ -440,8 +444,9 @@ func start_race(track: TrackData) -> void:
 
 ## A race of the room. The map is loaded first; the room starts the countdown when all are ready.
 func start_room_race(plan: Dictionary) -> void:
-	for screen: Control in [main_menu, lan_menu, result_screen]:
+	for screen: Control in [main_menu, lan_menu, result_screen, standings_screen]:
 		screen.hide()
+	_room_result.clear()
 	_cup = null
 	var track := TrackData.from_dict(plan["track"])
 	track.builtin = plan["builtin"]
@@ -471,6 +476,8 @@ func _open_room_screen() -> void:
 	await _enter_menu(true)
 	main_menu.hide()
 	lan_menu.open()
+	if not _room_result.is_empty():
+		_show_standings()          # the race ended on the way here
 
 
 ## A track drawn for this race only; the track of the day is the same for everyone.
@@ -797,12 +804,7 @@ func _get_room_remark() -> String:
 	var own := room.get_own()
 	if own == null:
 		return ""
-	if room.stage != LanRoom.Stage.LOBBY:
-		return tr("LAN_OTHERS_FLY")
-	var place := room.get_standings().find(own) + 1
-	if own.place != LanRoom.Place.FINISHED:
-		return tr("LAN_ENDED")
-	return tr("RESULT_WON") if place == 1 else tr("RESULT_PLACE") % [place, room.get_standings().size()]
+	return tr("LAN_OTHERS_FLY")
 
 
 func _get_room_rows() -> Array:
@@ -818,20 +820,48 @@ func _refresh_room_result() -> void:
 		result_screen.refresh(_get_room_remark(), _get_room_rows())
 
 
-## Everybody has arrived, or the owner of the room ended the race.
+## Everybody has arrived, or the owner of the room ended the race. Every computer of the
+## room shows the final order; one that is loading does so when it is back in the room.
 func _on_room_race_ended() -> void:
-	if not race.shared:
-		return
-	if state in [State.FLYING, State.PAUSED]:
-		_record_flight()
-		_show_room_result("---")
+	_room_result = room.get_result()
+	if race.shared:
+		if state in [State.FLYING, State.PAUSED]:
+			_record_flight()
+			_enter_result()
+			drone.set_armed(false)
+		if state == State.RESULT:
+			_show_standings()
+	elif lan_menu.visible:
+		_show_standings()
+
+
+func _show_standings() -> void:
+	for screen: Control in [pause_menu, settings_menu, controller_menu, result_screen, lan_menu]:
+		screen.hide()
+	_room_notice = ""
+	var title := str(room.plan.get("title", ""))      # empty for who came during the race
+	standings_screen.present(tr(title) if room.plan.get("builtin", false) else title, _room_result)
+	_room_result = []
+
+
+func _leave_standings() -> void:
+	standings_screen.hide()
+	if race.shared:
+		await _open_room_screen()
 	else:
-		_refresh_room_result()
+		lan_menu.open()
+	if _room_notice != "" and lan_menu.visible:
+		lan_menu.show_notice(_room_notice)
+	_room_notice = ""
 
 
 ## The owner is gone: back to the screen of the rooms, which says why.
 func _on_room_closed(reason: String) -> void:
 	_room_plan = {}
+	_room_result = []
+	if standings_screen.visible:
+		_room_notice = reason      # the order stays until it has been read
+		return
 	if not race.shared:
 		return
 	if state in [State.FLYING, State.PAUSED]:

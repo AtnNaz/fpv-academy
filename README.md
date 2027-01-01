@@ -218,6 +218,8 @@ on another one.
    the address shown in the room.
 4. The owner chooses track and laps and starts. Every computer loads the map, then the countdown
    begins on all of them together.
+5. When everybody has arrived, or the owner ends the race, the final order opens on every computer, also for
+   those who gave up or only watched.
 
 On the first use Windows and macOS ask whether FPV Academy may use the local network; allow it.
 Some school networks keep their computers apart from each other. Then neither the list nor the address
