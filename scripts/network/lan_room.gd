@@ -219,7 +219,8 @@ func prepare(track: TrackData, laps: int, same_drone: bool) -> void:
 	_send_roster()
 	_send(0, [PREPARE, message])
 	plan = message
-	race_prepared.emit(plan)
+	if slots.has(0):
+		race_prepared.emit(plan)       # who only watches stays in the room
 
 
 func end_race() -> void:
@@ -291,6 +292,15 @@ func get_standings() -> Array[Pilot]:
 			return b.place == Place.GONE
 		return a.passed > b.passed if a.passed != b.passed else a.id < b.id)
 	return list
+
+
+## The order as it stands, to keep: pilots who leave the room disappear from it.
+func get_result() -> Array[Dictionary]:
+	var result: Array[Dictionary] = []
+	for p in get_standings():
+		result.append({"name": p.name, "color": p.color(), "own": p.id == own_id, "finished": p.place == Place.FINISHED,
+			"total": p.total, "best": p.best, "passed": p.passed})
+	return result
 
 
 # --- what every pilot reports --------------------------------------------------------------

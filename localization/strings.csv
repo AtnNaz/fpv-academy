@@ -316,6 +316,12 @@ LAN_PAUSE_NOTE,"Yarış sürüyor, diğer pilotlar uçmaya devam ediyor.","The r
 LAN_WAITING_OTHERS,Diğer pilotlar bekleniyor,Waiting for the other pilots
 LAN_OTHERS_FLY,Diğerleri uçuyor. Sıralama değişebilir.,Others are still flying. The order may change.
 LAN_ENDED,Yarış bitti,The race is over
+LAN_RESULT,Yarış Sonucu,Race Result
+LAN_OWN_PLACE,%d. oldun,You came in place %d
+LAN_WINNER,Kazanan: %s,Winner: %s
+LAN_NOT_FINISHED,bitiremedi (%d kapı),not finished (%d gates)
+COL_PILOT,PİLOT,PILOT
+COL_GAP,FARK,GAP
 LAN_PLACE_LOBBY,odada,in the room
 LAN_PLACE_LOADING,harita yükleniyor,loading the map
 LAN_PLACE_READY,hazır,ready

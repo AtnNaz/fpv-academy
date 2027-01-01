@@ -264,6 +264,11 @@ func _start_app() -> Node:
 	return app
 
 
+## A cell of the final order.
+func _standing(app: Node, row: int, column: int) -> String:
+	return app.standings_screen._table.get_child((row + 1) * StandingsScreen.COLUMNS.size() + column).text
+
+
 func _in_the_app() -> void:
 	var app := await _start_app()
 	app.main_menu.hide()
@@ -346,9 +351,14 @@ func _in_the_app() -> void:
 	guest.report_finish(9, 41.5, 40.0)
 	await _until(func() -> bool: return app.room.pilots[1].place == LanRoom.Place.FINISHED)
 	app.end_flight()
-	await _until(func() -> bool: return menu.visible, 20.0)
-	_check("leaving the race leads back to the room", menu.visible and app.room.is_open() and not app.result_screen.visible and not app.race.shared)
+	await _until(func() -> bool: return app.standings_screen.visible, 20.0)
+	_check("leaving the race leads back to the room", app.state == app.State.MENU and app.room.is_open() and not app.result_screen.visible and not app.race.shared)
 	_check("  ...where the result stands", menu._table.get_child(1).text == "Ali" and menu._table.get_child(2).text == "0:41.50", menu._table.get_child(2).text)
+	_check("  ...and the final order opens there too", app.standings_screen.visible and not menu.visible)
+	_check("  ...with the winner, and who gave up below", app.standings_screen._headline.text == app.tr("LAN_WINNER") % "Ali" and _standing(app, 0, 2) == "0:41.50"
+		and _standing(app, 1, 0) == "–", app.standings_screen._headline.text)
+	app.standings_screen.leave_requested.emit()
+	_check("  ...and leads back to the room", menu.visible and not app.standings_screen.visible and app.room.is_open())
 	# Another race, finished properly this time.
 	menu._start.pressed.emit()
 	await _until(func() -> bool: return app.race.state == RaceManager.State.WAITING, 30.0)
@@ -363,10 +373,31 @@ func _in_the_app() -> void:
 	guest.report_finish(9, 999.0, 900.0)
 	await _until(func() -> bool: return app.room.stage == LanRoom.Stage.LOBBY)
 	await get_tree().process_frame
-	_check("  ...and who has won when all are in", app.result_screen._remark.text == app.tr("RESULT_WON"), app.result_screen._remark.text)
-	# As a guest: the owner starts while the result is still open, then disappears.
-	app.result_screen.menu_requested.emit()
+	_check("  ...and the final order when all are in", app.standings_screen.visible and not app.result_screen.visible
+		and app.standings_screen._headline.text == app.tr("RESULT_WON") and _standing(app, 1, 1) == "Ali" and _standing(app, 1, 3).begins_with("+"), app.standings_screen._headline.text)
+	app.standings_screen.leave_requested.emit()
 	await _until(func() -> bool: return menu.visible, 20.0)
+	# A teacher who only watches stays in the room, and ends the race for those still flying.
+	app.room.owner_flies = false
+	app.room.prepare(_track(), 1, false)
+	guest.report_loaded()
+	await _until(func() -> bool: return app.room.stage == LanRoom.Stage.RACING)
+	guest.report_progress(3)
+	await _until(func() -> bool: return app.room.pilots[1].passed == 3)
+	_check("who only watches stays in the room", menu.visible and not app.standings_screen.visible)
+	app.room.end_race()
+	_check("  ...and sees the final order too", app.standings_screen.visible and not menu.visible and app.standings_screen._headline.text == app.tr("LAN_ENDED")
+		and _standing(app, 0, 2) == app.tr("LAN_NOT_FINISHED") % 3, _standing(app, 0, 2))
+	var many: Array[Dictionary] = []
+	for i in LanRoom.MAX_PILOTS:
+		many.append({"name": "W".repeat(LanRoom.NAME_LENGTH), "color": "red", "own": i == 15, "finished": i < 15, "total": 3600.0 + i, "best": 3600.0, "passed": 999})
+	app.standings_screen.present("W".repeat(60), many)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	var table: Rect2 = app.standings_screen._table.get_global_rect()
+	_check("sixteen long names fit on the screen", table.end.x <= screen.end.x - 90.0 and table.end.y <= screen.end.y - 40.0, str(table))
+	app.standings_screen.leave_requested.emit()
+	# As a guest: the owner starts while the result is still open, then disappears.
 	app.room.leave()
 	menu._refresh()
 	await _until(func() -> bool: return not guest.is_open())
@@ -378,6 +409,22 @@ func _in_the_app() -> void:
 	guest.report_loaded()
 	await _until(func() -> bool: return app.race.state == RaceManager.State.RUNNING, 30.0)
 	_check("the owner's start takes the guest along", app.race.shared and app.environment.current_id == "hall" and app.drone.config.id == "racing")
+	# The owner ends the race and closes the room at once: the order stays until it has been read.
+	guest.end_race()
+	await _until(func() -> bool: return app.standings_screen.visible)
+	_check("the guest sees the final order when the owner ends the race", app.standings_screen.visible and app.state == app.State.RESULT and not app.hud.visible)
+	guest.leave()
+	await _until(func() -> bool: return not app.room.is_open())
+	_check("  ...even when the room closes", app.standings_screen.visible and app.standings_screen._table.get_child_count() == 15)
+	app.standings_screen.leave_requested.emit()
+	await _until(func() -> bool: return menu.visible, 20.0)
+	_check("  ...and then learns that it has closed", menu.visible and menu._notice.text == app.tr("LAN_CLOSED"), menu._notice.text)
+	guest.open("Ali", {})
+	menu._join("127.0.0.1")
+	await _until(func() -> bool: return app.room.is_open() and guest.pilots.size() == 2)
+	guest.prepare(_track("hall_sprint"), 1, true)
+	guest.report_loaded()
+	await _until(func() -> bool: return app.race.state == RaceManager.State.RUNNING, 30.0)
 	guest.leave()
 	await _until(func() -> bool: return menu.visible, 20.0)
 	_check("when the owner disappears the screen says why", menu.visible and not app.room.is_open() and menu._notice.text == app.tr("LAN_CLOSED") and app.state == app.State.MENU, menu._notice.text)
@@ -492,6 +539,9 @@ func _fly_as_copy() -> void:
 		await _ticks(1)
 	await _until(func() -> bool: return room.stage == LanRoom.Stage.LOBBY, 60.0)
 	await _real(0.5)
+	# Only a copy that shows the final order reports at all.
+	if not app.standings_screen.visible:
+		return
 	SaveManager.save_json(file, {"order": room.get_standings().map(func(p: LanRoom.Pilot) -> Array: return [p.name, snappedf(p.total, 0.001)]), "start": start[0], "own": own, "seen": seen})
 	await _real(1.0)
 	app.queue_free()
