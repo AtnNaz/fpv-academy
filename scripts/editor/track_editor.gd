@@ -4,7 +4,8 @@ extends Node3D
 ## and listens to `changed`.
 ##
 ## Mouse: left = place, select or drag; right (hold) = look around.
-## Keys: WASD move, Q/E rotate, R/F raise or lower, Delete remove, Shift faster.
+## Keys: WASD move, Q/E rotate, R/F raise or lower, Delete remove, Shift faster,
+## Ctrl+Z undo, Ctrl+Y redo.
 
 signal changed
 
@@ -15,6 +16,7 @@ const GROUND_LAYER := 1
 const ROTATION_STEP := 15.0
 const HEIGHT_STEP := 0.25
 const MAX_HEIGHT := 25.0
+const UNDO_STEPS := 60
 
 var track := TrackData.new()
 var selected := -1
@@ -31,6 +33,9 @@ var _marker := GuideMarker.new()
 var _path := MeshInstance3D.new()
 var _look := Vector2.ZERO        # yaw, pitch
 var _dragging := false
+var _undo: Array[Dictionary] = []
+var _redo: Array[Dictionary] = []
+var _kept := {}                  # the track after the last change, see _keep_change()
 
 
 func _ready() -> void:
@@ -65,13 +70,19 @@ func set_active(active: bool) -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 
-func open(new_track: TrackData, new_environment: SimEnvironment) -> void:
+## keep_steps: the same track again, after a test flight.
+func open(new_track: TrackData, new_environment: SimEnvironment, keep_steps := false) -> void:
 	track = new_track
 	environment = new_environment
 	environment.set_default_gates_enabled(false)
 	selected = -1
 	tool = Tool.SELECT
 	dirty = false
+	_dragging = false
+	if not keep_steps:
+		_undo.clear()
+		_redo.clear()
+	_kept = _get_state()
 	_rebuild()
 	var start := track.get_start(environment)
 	_look = Vector2(deg_to_rad(track.start_heading), -0.5)
@@ -97,6 +108,62 @@ static func blank_track(map: String, env: SimEnvironment) -> TrackData:
 	t.start_position = Vector2(spawn.origin.x, spawn.origin.z)
 	t.start_heading = rad_to_deg(spawn.basis.get_euler().y)
 	return t
+
+
+# --- undo ----------------------------------------------------------------------
+
+func can_undo() -> bool:
+	return not _undo.is_empty()
+
+
+func can_redo() -> bool:
+	return not _redo.is_empty()
+
+
+func undo() -> void:
+	_step(_undo, _redo)
+
+
+func redo() -> void:
+	_step(_redo, _undo)
+
+
+## Gates and start; typing a name is not undone.
+func _get_state() -> Dictionary:
+	return {"start": track.start_position, "heading": track.start_heading,
+		"gates": track.gates.map(func(g: TrackData.Gate) -> Array: return [g.type, g.position, g.heading])}
+
+
+## Call after a change: what was there before becomes a step, unless nothing is different.
+func _keep_change() -> void:
+	var state := _get_state()
+	if state == _kept:
+		return
+	_undo.append(_kept)
+	if _undo.size() > UNDO_STEPS:
+		_undo.pop_front()
+	_redo.clear()
+	_kept = state
+	dirty = true
+
+
+func _step(from: Array[Dictionary], to: Array[Dictionary]) -> void:
+	if from.is_empty() or _dragging:
+		return
+	to.append(_kept)
+	_kept = from.pop_back()
+	track.start_position = _kept["start"]
+	track.start_heading = _kept["heading"]
+	track.gates.clear()
+	for values: Array in _kept["gates"]:
+		var gate := TrackData.Gate.new()
+		gate.type = values[0]
+		gate.position = values[1]
+		gate.heading = values[2]
+		track.gates.append(gate)
+	selected = mini(selected, track.gates.size() - 1)
+	dirty = true
+	_rebuild()
 
 
 # --- commands ----------------------------------------------------------------
@@ -170,7 +237,7 @@ func set_tool(new_tool: Tool) -> void:
 
 
 func _changed_track() -> void:
-	dirty = true
+	_keep_change()
 	_rebuild()
 
 
@@ -274,7 +341,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			if event.pressed:
 				click(event.position)
 			else:
-				_dragging = false
+				release()
 	elif event is InputEventMouseMotion:
 		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 			_look.x -= event.relative.x * 0.003
@@ -283,13 +350,19 @@ func _unhandled_input(event: InputEvent) -> void:
 		elif _dragging and selected >= 0:
 			_drag_to(event.position)
 	elif event is InputEventKey and event.pressed:
-		match event.physical_keycode:
-			KEY_Q: rotate_selected(ROTATION_STEP)
-			KEY_E: rotate_selected(-ROTATION_STEP)
-			KEY_R: raise_selected(HEIGHT_STEP)
-			KEY_F: raise_selected(-HEIGHT_STEP)
-			KEY_DELETE, KEY_BACKSPACE: delete_selected()
-			_: return
+		if event.is_command_or_control_pressed():
+			match event.physical_keycode:
+				KEY_Z: redo() if event.shift_pressed else undo()
+				KEY_Y: redo()
+				_: return
+		else:
+			match event.physical_keycode:
+				KEY_Q: rotate_selected(ROTATION_STEP)
+				KEY_E: rotate_selected(-ROTATION_STEP)
+				KEY_R: raise_selected(HEIGHT_STEP)
+				KEY_F: raise_selected(-HEIGHT_STEP)
+				KEY_DELETE, KEY_BACKSPACE: delete_selected()
+				_: return
 		get_viewport().set_input_as_handled()
 
 
@@ -308,6 +381,14 @@ func click(screen: Vector2) -> void:
 	else:
 		track.start_position = Vector2(p.x, p.z)
 		_changed_track()
+
+
+## The whole drag is one step.
+func release() -> void:
+	if _dragging:
+		_dragging = false
+		_keep_change()
+		changed.emit()
 
 
 func _drag_to(screen: Vector2) -> void:

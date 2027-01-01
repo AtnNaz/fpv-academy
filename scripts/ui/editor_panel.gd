@@ -19,6 +19,8 @@ var _tracks := OptionButton.new()
 var _track_entries: Array[TrackData] = []
 var _details := UIStyle.label("", 20, UIStyle.MUTED)
 var _test: Button
+var _undo: Button
+var _redo: Button
 var _confirm := ConfirmationDialog.new()
 var _after_confirm := Callable()
 
@@ -81,6 +83,10 @@ func _ready() -> void:
 		for item: Array in row:
 			_button(h, item[0], item[1])
 	_button(box, "EDITOR_DELETE", func() -> void: editor.delete_selected())
+	var steps := HBoxContainer.new()
+	box.add_child(steps)
+	_undo = _button(steps, "MAPEDIT_UNDO", func() -> void: editor.undo())
+	_redo = _button(steps, "MAPEDIT_REDO", func() -> void: editor.redo())
 	_status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_status.custom_minimum_size = Vector2(380, 62)
 	box.add_child(_status)
@@ -162,6 +168,8 @@ func refresh() -> void:
 	if not visible or editor.environment == null:
 		return
 	_tools[editor.tool].set_pressed_no_signal(true)
+	_undo.disabled = not editor.can_undo()
+	_redo.disabled = not editor.can_redo()
 	_list.clear()
 	for i in editor.track.gates.size():
 		var g := editor.track.gates[i]

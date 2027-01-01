@@ -427,7 +427,9 @@ EDITOR_TEST,Dene,Test
 EDITOR_SAVED,Parkur kaydedildi.,Track saved.
 EDITOR_SAVE_FAILED,Kaydedilemedi. Disk alanını ve izinleri kontrol et.,Could not save. Check disk space and permissions.
 EDITOR_DETAILS,Yön %d°   ·   Yükseklik %.2f m,Heading %d°   ·   Height %.2f m
-EDITOR_HELP,"Sol tık: koy, seç, sürükle   ·   Sağ tık: etrafa bak   ·   WASD: gez   ·   Q / E: döndür   ·   R / F: yükselt, alçalt   ·   Delete: sil","Left click: place, select, drag   ·   Right click: look   ·   WASD: move   ·   Q / E: rotate   ·   R / F: raise, lower   ·   Delete: remove"
+EDITOR_HELP,"Sol tık: koy, seç, sürükle   ·   Sağ tık: etrafa bak   ·   WASD: gez   ·   Q / E: döndür   ·   R / F: yükselt, alçalt   ·   Delete: sil
+Ctrl+Z: geri al   ·   Ctrl+Y: yinele","Left click: place, select, drag   ·   Right click: look   ·   WASD: move   ·   Q / E: rotate   ·   R / F: raise, lower   ·   Delete: remove
+Ctrl+Z: undo   ·   Ctrl+Y: redo"
 TRACK_VALID,Parkur yarışa hazır.,The track is ready to race.
 TRACK_ERR_GATES,En az 3 kapı koy.,Place at least 3 gates.
 TRACK_ERR_START_BOUNDS,Başlangıç noktası uçuş alanının dışında.,The start is outside the flying area.
